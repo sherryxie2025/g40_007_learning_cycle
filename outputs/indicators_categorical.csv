@@ -1,0 +1,4 @@
+cycle_id,indicator,value,kind,end_status,note,n_records,latest_evidence
+G40_007,C1,yes,revise,D,2023-09-25 (REG2: registration (first submitted) of follow-on trial of the tool),,
+G40_007,R1,RCT,,,RANDOMIZED / PARALLEL,,
+G40_007,S1,yes,,,POST1=revise; POST2=revise; POST3=revise;continue; POST3_XREF=?; REG2=revise,5,2026-08-16

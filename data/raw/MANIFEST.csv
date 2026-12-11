@@ -1,0 +1,11 @@
+source_id,file,sha256,bytes,retrieved,url
+REG1,ctgov_NCT02865967.json,d09cbcbd94e01b2c37299dd6defa52484653c5ec2ef979d9f44acfd192cf23c9,11987,2026-12-11,https://clinicaltrials.gov/api/v2/studies/NCT02865967
+PAP1,pmc8328289_fulltext.xml,9b8faf62c03799e3ba5a60e9733495b3a43eb35bd77ebeff15848bd99b72c026,140280,2026-12-11,https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8328289/fullTextXML
+PAP1_META,europepmc_doi_pone.0255261.json,a84fbac033aa34ba71578215f420268e88663ba3ab37cd7c8108025424cf56f1,12413,2026-12-11,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1371/journal.pone.0255261&format=json&resultType=core
+SUP1,s1/pone.0255261.s001.docx,1921d3641c821d18ddd0b11f68891dc7589d472ae6309344f6baf1ac4bb2dab7,74495,2026-12-11,https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0255261.s001
+DEV_SEARCH,europepmc_juhn_asthma_2012_2016.json,bf9c12dc5d4f928367d6ac22bf3c1bb7fd195b35d1e67c065884edf655aab278,36859,2026-12-11,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=AUTH:%22Juhn%20YJ%22%20AND%20asthma%20AND%20PUB_YEAR:[2012%20TO%202016]&format=json&pageSize=100
+POST1,europepmc_pmid_38224482.json,005a343c09442f077ec6e5f066cc403ba0e7e0bb356fd2b76f492f2aac1e333b,8860,2026-12-11,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38224482%20AND%20SRC:MED&format=json&resultType=core
+POST2,europepmc_pmid_41453519.json,a021d30879470b65597f9065ad349d8d6c25d5b4ff2a4bdf2a8d88b3b7c4f740,17536,2026-12-11,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41453519%20AND%20SRC:MED&format=json&resultType=core
+REG2,ctgov_NCT06062433.json,aa726b1a8259bf93231beec577f9fbe1da53fdb2aa4e404e090e60ca88a0788e,33676,2026-12-11,https://clinicaltrials.gov/api/v2/studies/NCT06062433
+POST3,europepmc_pmid_42128801.json,dff20b68383ced18f3f87504103e36ecdc65d04493d1dbde1e97a9b7b18cae30,20284,2026-12-11,https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42128801%20AND%20SRC:MED&format=json&resultType=core
+POST3_XREF,crossref_S0027968426000647.json,b784079ba824ddb76f63d553af6f4b888c057cdfd8c5ba22e7483d7c9540b413,51123,2026-12-11,https://api.crossref.org/works?filter=alternative-id:S0027968426000647&rows=5

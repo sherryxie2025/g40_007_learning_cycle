@@ -1,0 +1,5 @@
+cycle_id,indicator,value,precision_lo,precision_hi,envelope_lo,envelope_hi,n_source_pairs,end_status,note
+G40_007,T1,,,,,,0,u/D,"not computable: develop_validate=u, deploy_start=D"
+G40_007,T2,364,364,364,353,517,6,D/D,2016-12-13 -> 2017-12-12
+G40_007,T3,1329,1329,1329,1310,1340,6,D/D,2017-12-12 -> 2021-08-02
+G40_007,T4,27,12,42,-14,42,2,D/D,2016-07-20 -> 2016-08-16

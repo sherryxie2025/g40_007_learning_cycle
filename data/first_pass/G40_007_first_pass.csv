@@ -1,0 +1,25 @@
+field,value
+paper_id,G40_007
+title,Artificial intelligence-assisted clinical decision support for childhood asthma management
+country,USA
+tool,Asthma-Guidance and Prediction System (A-GPS)
+registry,NCT02865967
+fulltext,full
+n_events,11
+obs_develop_validate,D
+obs_approve,D
+obs_deploy_or_start,D
+obs_evaluation_end,D
+obs_publish,D
+obs_post_evaluation,D
+C2_transitions_dated,6
+T1_dev_to_deploy_d,1261
+T2_eval_start_to_eval_end_d,158
+T3_end_to_publish_d,1329
+T4_registration_lag_d,-146
+C1_loop_closed,yes
+R1_design,"RCT parallel (stratified, pragmatic)"
+S1_sustained,unknown
+extensions,
+multi_object,yes
+confidence,high

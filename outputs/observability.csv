@@ -1,0 +1,7 @@
+cycle_id,step,event_type,status,date_point,precision,source_id,date_basis,n_candidates
+G40_007,1,develop_validate,u,,,SUP1,supplement states model was trained and validated; no date given,2
+G40_007,2,review,D,2016-07-08,day,PAP1,IRB approval date stated in paper,1
+G40_007,3,deploy_start,D,2016-12-13,day,PAP1,trial period start stated in paper,2
+G40_007,4,evaluation_end,D,2017-12-12,day,PAP1,trial period end stated in paper,3
+G40_007,5,disseminate,D,2021-08-02,day,PAP1,journal e-publication date,2
+G40_007,6,reassess,D,2023-09-25,day,REG2,registration (first submitted) of follow-on trial of the tool,5

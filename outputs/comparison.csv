@@ -1,0 +1,14 @@
+item,kind,pipeline,reference,reviewer1,reviewer2,first_pass,pipeline_vs_reference,first_pass_vs_reference,explanation
+develop_validate,event,u,u,u,u,D,agree,observability,both u: not dated in public records
+review,event,D 2016-07-08,D 2016-07-08,D,D,D,agree,agree,|diff| = 0 d
+deploy_start,event,D 2016-12-13,D 2016-12-13,D,D,D,agree,agree,|diff| = 0 d
+evaluation_end,event,D 2017-12-12,D 2017-12-12,D,D,D,agree,agree,|diff| = 0 d
+disseminate,event,D 2021-08-02,D 2021-08-02,D,D,D,agree,agree,|diff| = 0 d
+reassess,event,D 2023-09-25,D 2026-8,D,D,D,definition,agree,"reference anchors on POST3_XREF (pipeline candidate rank 5); pipeline rule picks the earliest record, 2023-09-25"
+T1,interval_days,,,,,1261,agree,observability,both not computable; reviewers left T1 blank (develop date not found)
+T2,interval_days,"364 (precision [364, 364]; source envelope [353, 517])",364,158 (old def.),158 (old def.),158,agree,definition,|diff| = 0 d; derived from reviewers' dates 2016-12-13 -> 2017-12-12; tab row is old T2 = 158
+T3,interval_days,"1329 (precision [1329, 1329]; source envelope [1310, 1340])",1329,1329,1329,1329,agree,agree,|diff| = 0 d
+T4,interval_days,"27 (precision [12, 42]; source envelope [-14, 42])",,-120,-146,-146,definition,definition,reviewers disagree (-120 vs -146); -120: definition (reference reproduced by registration (registry first posted date) minus paper-stated start = -120 d) | -146: definition (reference reproduced by registration (registry first submitted date) minus paper-stated start = -146 d)
+C1,categorical,yes,yes,yes,yes,yes,agree,agree,2023-09-25 (REG2: registration (first submitted) of follow-on trial of the tool)
+S1,categorical,yes,unknown,unknown,unknown,unknown,more_evidence,agree,pipeline evidence: POST1=revise; POST2=revise; POST3=revise;continue; POST3_XREF=?; REG2=revise
+R1,categorical,RCT,(not coded in tab),,,"RCT parallel (stratified, pragmatic)",not_in_reference,agree,registry design fields: RANDOMIZED / PARALLEL

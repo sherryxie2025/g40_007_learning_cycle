@@ -1,0 +1,14 @@
+paper_id,step,sheet_value,reviewer1_value,reviewer2_value,your_source,your_date_basis,match,notes,log_time
+G40_007,obs_develop_validate,D,u,u,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0255261,not found,sheet has date and I don't,Received: 2021-04-06; published: 2021-08-02; developed: ?,50 mins
+G40_007,obs_approve,D,D,D,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0255261,2016-07-08,exact,"This study (IRB number:15–004435) was approved by the Mayo Clinic Institutional Review Board (IRB) on July 8, 2016.",
+G40_007,obs_deploy_or_start,D,D,D,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0255261,2016-12-13,exact,"The study was designed as a single-center pragmatic RCT with a stratified randomization design for one year (Dec 13, 2016, to Dec 12, 2017) which assessed the effectiveness of A-GPS on asthma outcomes (Figs 1 and 2).",
+G40_007,obs_evaluation_end,D,D,D,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0255261,2017-12-12,exact,"The study was designed as a single-center pragmatic RCT with a stratified randomization design for one year (Dec 13, 2016, to Dec 12, 2017) which assessed the effectiveness of A-GPS on asthma outcomes (Figs 1 and 2).",
+G40_007,obs_publish,D,D,D,https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0255261,2021-08-02,exact,"Published: August 2, 2021",
+G40_007,obs_post_evaluation,D,D,D,https://www.sciencedirect.com/science/article/pii/S0027968426000647,2026-8,exact,,
+G40_007,T1_dev_to_deploy_d,1261,,,,,different,,
+G40_007,T2_approval_to_start_d,158,158,158,,,exact,,
+G40_007,T3_end_to_publish_d,1329,1329,1329,,,exact,,
+G40_007,T4_registration_lag_d,-146,-120,-146,https://clinicaltrials.gov/study/NCT02865967,,within 30 days,First Posted(Different campare to Original File),
+G40_007,C1_loop_closed,yes,yes,yes,https://www.sciencedirect.com/science/article/pii/S0027968426000647,,exact,,
+G40_007,S1_sustained,unknown,unknown,unknown,,,exact,,
+G40_007,extensions,,,,,,exact,,

@@ -1,0 +1,12 @@
+object_id,cycle_id,object_type,label,external_id,attributes
+APPR_IRB_15–004435,G40_007,approval,Mayo Clinic Institutional Review Board approval,15–004435,
+ART_V1,G40_007,artifact,Asthma-Guidance and Prediction System (A-GPS) — trial version,,"{""model"": ""Naive Bayes exacerbation risk + NLP EHR summary"", ""version"": ""v1""}"
+ART_V2,G40_007,artifact,Asthma-Guidance and Prediction System (A-GPS) — revised platform,,"{""derived_from"": ""ART_V1"", ""version"": ""v2""}"
+EVAL_NCT02865967,G40_007,evaluation,Developing and Implementing Asthma-Guidance and Prediction System (a-GPS) for Better Asthma Management,NCT02865967,"{""allocation"": ""RANDOMIZED"", ""design_tier"": ""RCT"", ""enrollment"": 185, ""intervention_model"": ""PARALLEL"", ""role"": ""primary""}"
+EVAL_NCT06062433,G40_007,evaluation,A Study of Remote Asthma Management Using an Integrated Artificial Intelligence-assisted EHR Dashboard and Mobile Device Compared With Usual Asthma Care to Treat 6-17 Year Old Patients,NCT06062433,"{""design_tier"": ""RCT"", ""role"": ""follow_on""}"
+ORG_MAYO_CLINIC,G40_007,organization,Mayo Clinic,,
+PUB_10.1016/j.cct.2025.108209,G40_007,publication,Pediatric asthma management via integration of a remote spirometry device into an EHR-based artificial intelligence-powered clinical decision support system: A feasibility pragmatic clinical trial.,10.1016/j.cct.2025.108209,"{""role"": ""post_evaluation""}"
+PUB_10.1016/j.jnma.2026.04.001,G40_007,publication,"A lifecycle governance and learning health system framework for trustworthy, generalizable, and sustainable human-ai partnership in clinical practice: Lessons from the asthma-guidance and prediction system (A-GPS).",10.1016/j.jnma.2026.04.001,"{""role"": ""post_evaluation""}"
+PUB_10.1371/journal.pone.0255261,G40_007,publication,Artificial intelligence-assisted clinical decision support for childhood asthma management: A randomized clinical trial,10.1371/journal.pone.0255261,"{""role"": ""primary_results""}"
+PUB_10.2196/45391,G40_007,publication,Clinical Needs Assessment of a Machine Learning-Based Asthma Management Tool: User-Centered Design Approach.,10.2196/45391,"{""role"": ""post_evaluation""}"
+SITE_1,G40_007,site,"Mayo Clinic pediatric primary care, Rochester",,

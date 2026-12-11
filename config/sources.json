@@ -1,0 +1,80 @@
+{
+  "case_id": "G40_007",
+  "tool": "Asthma-Guidance and Prediction System (A-GPS)",
+  "tool_pattern": "A-GPS|Asthma[- ]Guidance (and|&) Predict",
+  "primary_registry": "REG1",
+  "primary_paper": "PAP1",
+  "retrieved": "2026-12-11",
+  "sources": [
+    {
+      "source_id": "REG1",
+      "kind": "registry",
+      "file": "ctgov_NCT02865967.json",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT02865967",
+      "description": "ClinicalTrials.gov record of the evaluated RCT"
+    },
+    {
+      "source_id": "PAP1",
+      "kind": "paper",
+      "file": "pmc8328289_fulltext.xml",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8328289/fullTextXML",
+      "description": "Seol et al., PLoS One 2021, primary results paper (JATS full text)"
+    },
+    {
+      "source_id": "PAP1_META",
+      "kind": "bibliographic",
+      "file": "europepmc_doi_pone.0255261.json",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=DOI:10.1371/journal.pone.0255261&format=json&resultType=core",
+      "description": "Europe PMC metadata for the primary results paper"
+    },
+    {
+      "source_id": "SUP1",
+      "kind": "paper_supplement",
+      "file": "s1/pone.0255261.s001.docx",
+      "url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0255261.s001",
+      "description": "S1 File: The Design and Implementation of A-GPS"
+    },
+    {
+      "source_id": "DEV_SEARCH",
+      "kind": "bibliographic_search",
+      "file": "europepmc_juhn_asthma_2012_2016.json",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=AUTH:%22Juhn%20YJ%22%20AND%20asthma%20AND%20PUB_YEAR:[2012%20TO%202016]&format=json&pageSize=100",
+      "description": "Search for a dated A-GPS development/validation paper before the trial (senior author, 2012-2016)"
+    },
+    {
+      "source_id": "POST1",
+      "kind": "bibliographic",
+      "file": "europepmc_pmid_38224482.json",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:38224482%20AND%20SRC:MED&format=json&resultType=core",
+      "description": "Zheng et al., JMIR Form Res 2024: user-centred redesign of the A-GPS prototype"
+    },
+    {
+      "source_id": "POST2",
+      "kind": "bibliographic",
+      "file": "europepmc_pmid_41453519.json",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:41453519%20AND%20SRC:MED&format=json&resultType=core",
+      "description": "Myers et al., Contemp Clin Trials 2025/26: protocol of A-GPS + AsthmaTuner trial"
+    },
+    {
+      "source_id": "REG2",
+      "kind": "registry",
+      "file": "ctgov_NCT06062433.json",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT06062433",
+      "description": "ClinicalTrials.gov record of the follow-on trial of the revised A-GPS"
+    },
+    {
+      "source_id": "POST3",
+      "kind": "bibliographic",
+      "file": "europepmc_pmid_42128801.json",
+      "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:42128801%20AND%20SRC:MED&format=json&resultType=core",
+      "description": "Wi et al., J Natl Med Assoc 2026: A-GPS lifecycle governance and LHS framework"
+    },
+    {
+      "source_id": "POST3_XREF",
+      "kind": "bibliographic",
+      "file": "crossref_S0027968426000647.json",
+      "url": "https://api.crossref.org/works?filter=alternative-id:S0027968426000647&rows=5",
+      "description": "Crossref record behind the reference sheet's ScienceDirect link (PII S0027968426000647)"
+    }
+  ]
+}
