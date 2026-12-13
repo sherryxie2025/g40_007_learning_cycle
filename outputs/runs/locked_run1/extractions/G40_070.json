@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "PubMed abstract",
+      "basis": "system validated in the clinical study; no build date stated",
+      "quote": "Our study results validate our system's ability to provide accurate personalized BP models and identify the top features which can vary greatly between individuals."
+    },
+    "review": {
+      "status": "u",
+      "date": null,
+      "source": "full text [Clinical Study Cohort and System Architecture]",
+      "basis": "IRB approval for this study; undated",
+      "quote": "Our clinical study (protocol #181405) was reviewed and approved by UC San Diego Human Research Protections Program, which operates Institutional Review Boards (IRBs) at UC San Diego.",
+      "outcome": "approved"
+    },
+    "deploy_start": {
+      "status": "u",
+      "date": null,
+      "source": "PubMed abstract",
+      "basis": "clinical study started; no start date stated",
+      "quote": "we performed a clinical study, applying our system to 25 patients with elevated BP or stage I hypertension for three consecutive months."
+    },
+    "evaluation_end": {
+      "status": "u",
+      "date": null,
+      "source": "PubMed abstract",
+      "basis": "study period ended after three months; no end date stated",
+      "quote": "we performed a clinical study, applying our system to 25 patients with elevated BP or stage I hypertension for three consecutive months."
+    },
+    "reassess": {
+      "status": "-",
+      "date": null,
+      "source": "",
+      "basis": "no dated public record in the bundle clearly shows a revise/continue/retire decision for this same tool after the evaluation",
+      "quote": "",
+      "kind": null,
+      "scope": null
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "The bundle shows a randomized controlled experiment for the recommendation component, but no exact study dates. A later UCSD registry candidate is similar in topic, but the bundle does not establish it is the same tool."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 3949,
+    "output_tokens": 2442
+  }
+}

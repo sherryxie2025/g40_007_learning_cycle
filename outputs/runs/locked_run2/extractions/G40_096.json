@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "PubMed abstract",
+      "basis": "tool was deployed/evaluated, so it must have been built and validated beforehand; bundle does not state when",
+      "quote": "implementation of a machine learning model that predicts surgical case duration"
+    },
+    "review": {
+      "status": "-",
+      "date": null,
+      "source": "paper G40_096",
+      "basis": "no ethics/IRB approval, exemption, or FDA decision stated in the bundle",
+      "quote": "",
+      "outcome": null
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2018-04-07",
+      "source": "PubMed abstract",
+      "basis": "study enrollment started on the first stated inclusion date",
+      "quote": "Patients ... who were scheduled more than 1 day before surgery between April 7, 2018, and June 25, 2018, were included."
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2018-06-25",
+      "source": "PubMed abstract",
+      "basis": "last stated study inclusion date",
+      "quote": "Patients ... who were scheduled more than 1 day before surgery between April 7, 2018, and June 25, 2018, were included."
+    },
+    "reassess": {
+      "status": "-",
+      "date": null,
+      "source": "bundle search results",
+      "basis": "no dated later public record of revision, continued use, or retirement for this same tool",
+      "quote": "",
+      "kind": null,
+      "scope": null
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "The bundle identifies a randomized clinical trial of an in-house machine-learning surgical case duration model, but it does not report an ethics/IRB approval date or any later dated reassessment of the same tool."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 3743,
+    "output_tokens": 1383
+  }
+}

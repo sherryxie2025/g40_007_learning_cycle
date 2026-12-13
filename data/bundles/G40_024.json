@@ -1,0 +1,148 @@
+{
+  "paper_id": "G40_024",
+  "title": "System for High-Intensity Evaluation During Radiation Therapy (SHIELD-RT): A Prospective R",
+  "tool": "SHIELD-RT ML acute-care risk model (Duke)",
+  "search_terms": [
+    "SHIELD-RT",
+    "SHIELD RT",
+    "SHIELD-RT model"
+  ],
+  "pubmed_title_match": 1.0,
+  "pubmed": {
+    "pmid": "32886536",
+    "title": "System for High-Intensity Evaluation During Radiation Therapy (SHIELD-RT): A Prospective Randomized Study of Machine Learning-Directed Clinical Evaluations During Radiation and Chemoradiation.",
+    "journal": "Journal of clinical oncology : official journal of the American Society of Clinical Oncology",
+    "abstract": "PURPOSE: Patients undergoing outpatient radiotherapy (RT) or chemoradiation (CRT) frequently require acute care (emergency department evaluation or hospitalization). Machine learning (ML) may guide interventions to reduce this risk. There are limited prospective studies investigating the clinical impact of ML in health care. The objective of this study was to determine whether ML can identify high-risk patients and direct mandatory twice-weekly clinical evaluation to reduce acute care visits during treatment. PATIENTS AND METHODS: During this single-institution randomized quality improvement study (ClinicalTrials.gov identifier: NCT04277650), 963 outpatient adult courses of RT and CRT started from January 7 to June 30, 2019, were evaluated by an ML algorithm. Among these, 311 courses identified by ML as high risk (> 10% risk of acute care during treatment) were randomized to standard once-weekly clinical evaluation (n = 157) or mandatory twice-weekly evaluation (n = 154). Both arms allowed additional evaluations on the basis of clinician discretion. The primary end point was the rate of acute care visits during RT. Model performance was evaluated using receiver operating characteristic area under the curve (AUC) and decile calibration plots. RESULTS: Twice-weekly evaluation reduced rates of acute care during treatment from 22.3% to 12.3% (difference, -10.0%; 95% CI, -18.3 to -1.6; relative risk, 0.556; 95% CI, 0.332 to 0.924; P = .02). Low-risk patients had a 2.7% acute care rate. Model discrimination was good in high- and low-risk patients undergoing standard once-weekly evaluation (AUC, 0.851). CONCLUSION: In this prospective randomized study, ML accurately triaged patients undergoing RT and CRT, directing clinical management with reduced acute care rates versus standard of care. This prospective study demonstrates the potential benefit of ML in health care and offers opportunities to enhance care quality and reduce health care costs.",
+    "article_date_electronic": "2020-09-04",
+    "journal_issue_date": "2020-11-01",
+    "history": {
+      "pubmed": "2020-09-05",
+      "entrez": "2020-09-04"
+    },
+    "doi": "10.1200/JCO.20.01688",
+    "pmcid": null,
+    "databank_ids": [
+      "NCT04277650"
+    ],
+    "crossref_online": null
+  },
+  "fulltext_note": "no PMCID",
+  "fulltext_snippets": [],
+  "registries": [
+    {
+      "nct": "NCT04277650",
+      "brief_title": "System for High-Intensity Evaluation During Radiotherapy",
+      "first_submitted": "2020-02-18",
+      "first_posted": "2020-02-20",
+      "start": "2018-09-07",
+      "start_type": "ACTUAL",
+      "primary_completion": "2019-06-30",
+      "primary_completion_type": "ACTUAL",
+      "completion": "2019-06-30",
+      "completion_type": "ACTUAL",
+      "overall_status": "COMPLETED",
+      "study_type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "intervention_model": "PARALLEL",
+      "sponsor": "Duke University",
+      "interventions": [
+        "Machine learning algorithm"
+      ],
+      "description_snippets": [
+        "This quality improvement project will evaluate the implementation of a previously described intervention (twice per week on-treatment clinical evaluations) in a feasible fashion using a previously described machine learning algorithm identifying patients identified at high risk for an emergency visit or hospitalization during radiation therapy. "
+      ],
+      "role": "listed for this paper"
+    }
+  ],
+  "followon_registry_candidates": [
+    {
+      "nct": "NCT05122247",
+      "title": "Machine Learning to Predict Acute Care During Cancer Therapy",
+      "start": "2022-01-03",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "Duke University"
+    },
+    {
+      "nct": "NCT06587100",
+      "title": "Wearable Activity Tracking to Curb Hospitalizations",
+      "start": "2025-04-07",
+      "start_type": "ACTUAL",
+      "status": "RECRUITING",
+      "sponsor": "University of California, San Francisco"
+    }
+  ],
+  "fda_510k_candidates": [],
+  "later_paper_candidates": [
+    {
+      "pmid": "31289285",
+      "pmcid": "PMC6616381",
+      "title": "In vitro characterization of sonothrombolysis and echocontrast agents to treat ischemic stroke.",
+      "first_publication_date": "2019-07-09",
+      "abstract_start": "The development of adjuvant techniques to improve thrombolytic efficacy is important for advancing ischemic stroke therapy. We characterized octafluoropropane and recombinant tissue plasminogen activator (rt-PA)-loaded echogenic liposomes (OFP t-ELIP) using differential interference and fluorescence microscopy, attenuation spectroscopy, and electrozone sensing. The loading of rt-PA in OFP t-ELIP was assessed using sp"
+    },
+    {
+      "pmid": "32630058",
+      "pmcid": "PMC7412260",
+      "title": "HIV-1 Persistence and Chronic Induction of Innate Immune Responses in Macrophages.",
+      "first_publication_date": "2020-06-30",
+      "abstract_start": "A hallmark of HIV-1 infection is chronic inflammation, which plays a significant role in disease pathogenesis. Acute HIV infection induces robust inflammatory responses, which are insufficient to prevent or eliminate virus in mucosal tissues. While establishment of viral set-point is coincident with downregulation of acute innate responses, systemic inflammatory responses persist during the course of chronic HIV infe"
+    },
+    {
+      "pmid": "34700418",
+      "pmcid": null,
+      "title": "Machine Learning Algorithm Prospectively Predicts Survival for High-Risk Patients Undergoing Radiotherapy: A Survival Analysis of SHIELD-RT.",
+      "first_publication_date": "2021-11-01",
+      "abstract_start": " Purpose/objective(s) Mortality prediction is critical to appropriate cancer care planning. This has become a topic of interest, with machine learning (ML) tools demonstrating accurate binary predictions for mortality at specific time points. There are limited prospective data validating the clinical utility of health care ML tools. We previously developed a ML algorithm which predicts risk of acute care (ER visits o"
+    },
+    {
+      "pmid": "35071828",
+      "pmcid": "PMC8767256",
+      "title": "American Society of Clinical Oncology 2021 Annual Meeting Highlights for Radiation Oncologists.",
+      "first_publication_date": "2021-11-04",
+      "abstract_start": "The annual meeting of the American Society of Clinical Oncology is the largest multidisciplinary oncology-focused conference in the world. With more than 4900 total abstracts in 2021 alone, it is difficult for individuals to evaluate all the results. This article presents a review of 32 selected abstracts across all disease sites, focusing on those of greatest relevance to radiation oncologists."
+    },
+    {
+      "pmid": "35711426",
+      "pmcid": "PMC9196042",
+      "title": "A Wipe-Based Stool Collection and Preservation Kit for Microbiome Community Profiling.",
+      "first_publication_date": "2022-05-30",
+      "abstract_start": "While a range of methods for stool collection exist, many require complicated, self-directed protocols and stool transfer. In this study, we introduce and validate a novel, wipe-based approach to fecal sample collection and stabilization for metagenomics analysis. A total of 72 samples were collected across four different preservation types: freezing at -20°C, room temperature storage, a commercial DNA preservation k"
+    },
+    {
+      "pmid": "35746782",
+      "pmcid": "PMC9230587",
+      "title": "Strategies That Facilitate Extraction-Free SARS-CoV-2 Nucleic Acid Amplification Tests.",
+      "first_publication_date": "2022-06-15",
+      "abstract_start": "The COVID-19 pandemic has resulted in an unprecedented global demand for in vitro diagnostic reagents. Supply shortages and hoarding have impacted testing capacity which has led to inefficient COVID-19 case identification and transmission control, predominantly in developing countries. Traditionally, RNA extraction is a prerequisite for conducting SARS-CoV-2 nucleic acid amplification tests (NAAT); however, simplifie"
+    },
+    {
+      "pmid": "35771564",
+      "pmcid": "PMC9247860",
+      "title": "Development and Validation of a Machine Learning Algorithm Predicting Emergency Department Use and Unplanned Hospitalization in Patients With Head and Neck Cancer.",
+      "first_publication_date": "2022-08-01",
+      "abstract_start": " Importance Patient-reported symptom burden was recently found to be associated with emergency department use and unplanned hospitalization (ED/Hosp) in patients with head and neck cancer. It was hypothesized that symptom scores could be combined with administrative health data to accurately risk stratify patients. Objective To develop and validate a machine learning approach to predict future ED/Hosp in patients wit"
+    },
+    {
+      "pmid": "36180836",
+      "pmcid": "PMC9526253",
+      "title": "Implementation of machine learning in the clinic: challenges and lessons in prospective deployment from the System for High Intensity EvaLuation During Radiation Therapy (SHIELD-RT) randomized controlled study.",
+      "first_publication_date": "2022-09-30",
+      "abstract_start": " Background Artificial intelligence (AI) and machine learning (ML) have resulted in significant enthusiasm for their promise in healthcare. Despite this, prospective randomized controlled trials and successful clinical implementation remain limited. One clinical application of ML is mitigation of the increased risk for acute care during outpatient cancer therapy. We previously reported the results of the System for H"
+    },
+    {
+      "pmid": "36764680",
+      "pmcid": "PMC9923272",
+      "title": "Healthcare provider evaluation of machine learning-directed care: reactions to deployment on a randomised controlled study.",
+      "first_publication_date": "2023-02-01",
+      "abstract_start": " Objectives Clinical artificial intelligence and machine learning (ML) face barriers related to implementation and trust. There have been few prospective opportunities to evaluate these concerns. System for High Intensity EvaLuation During Radiotherapy (NCT03775265) was a randomised controlled study demonstrating that ML accurately directed clinical evaluations to reduce acute care during cancer radiotherapy. We char"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "A maturation defective HIV-1 activates cGAS",
+      "first_publication_date": "2023-04-14",
+      "abstract_start": " Background  Detection of viruses by host pattern recognition receptors induces the expression of type I interferon (IFN) and IFN-stimulated genes (ISGs), which suppress viral replication. Retroviruses such as HIV-1 are subject to sensing by both RNA and DNA sensors, and whether there are any particular features of the viral genome or reverse transcripts that facilitate or enhance this sensing is currently unknown.  "
+    }
+  ]
+}

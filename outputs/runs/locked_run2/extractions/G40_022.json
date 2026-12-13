@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "PubMed abstract",
+      "basis": "validated deep learning algorithm used for CAC screening",
+      "quote": "using a validated deep learning algorithm with radiologist confirmation"
+    },
+    "review": {
+      "status": "-",
+      "date": null,
+      "source": "bundle",
+      "basis": "no dated IRB/ethics/governance approval or pre-start FDA decision for this study in bundle",
+      "quote": "",
+      "outcome": null
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2021-03-30",
+      "source": "registry NCT04789278",
+      "basis": "study start date",
+      "quote": "start 2021-03-30 (ACTUAL)"
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2022-01-15",
+      "source": "registry NCT04789278",
+      "basis": "primary completion date",
+      "quote": "primary completion 2022-01-15 (ACTUAL)"
+    },
+    "reassess": {
+      "status": "D",
+      "date": "2023-04-25",
+      "source": "FDA K230223",
+      "basis": "post-evaluation FDA 510(k) decision",
+      "quote": "K230223 iCAC Device | Bunkerhill, Inc. | received 2023-01-26 | decision 2023-04-25 Substantially Equivalent",
+      "kind": "revise",
+      "scope": "product/vendor"
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "The later FDA device listing names the tool as Bunkerhill iCAC / iCAC Device; treated as the same algorithm productized after the NOTIFY-1 evaluation. No dated review/approval for this specific study was present in the bundle."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 4520,
+    "output_tokens": 2912
+  }
+}

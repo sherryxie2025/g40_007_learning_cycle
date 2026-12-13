@@ -1,0 +1,13 @@
+{
+  "terms": [
+    "GI Genius",
+    "GI Genius CADe",
+    "CB-17-08"
+  ],
+  "model": "gpt-5.4-mini-2026-03-17",
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 822,
+    "output_tokens": 86
+  }
+}

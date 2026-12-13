@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "PubMed abstract / registry NCT04555135",
+      "basis": "The evaluated CADe tool necessarily existed before this trial, but the bundle does not date its build or validation.",
+      "quote": "evaluating the impact of CADe on polyp detection ... (EndoVigilant)"
+    },
+    "review": {
+      "status": "-",
+      "date": null,
+      "source": "none in bundle",
+      "basis": "No IRB/ethics/governance approval or FDA decision for this study is stated in the bundle.",
+      "quote": "",
+      "outcome": null
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2020-09-28",
+      "source": "registry NCT04555135",
+      "basis": "Actual study start / first enrollment.",
+      "quote": "start 2020-09-28 (ACTUAL)"
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2021-09-24",
+      "source": "registry NCT04555135",
+      "basis": "Actual primary completion date / last study follow-up.",
+      "quote": "primary completion 2021-09-24 (ACTUAL)"
+    },
+    "reassess": {
+      "status": "-",
+      "date": null,
+      "source": "none in bundle",
+      "basis": "No dated post-evaluation record showing revision, continued use, or retirement of EndoVigilant was evidenced in the bundle.",
+      "quote": "",
+      "kind": null,
+      "scope": null
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "The bundle provides no dated review/ethics decision. The later paper snippets are not specific enough to verify that they concern EndoVigilant, so they were not used for reassessment."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 3637,
+    "output_tokens": 1892
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "registry NCT04000087",
+      "basis": "the tool existed for this trial, so it had been built/validated beforehand, but no build/validation date is stated",
+      "quote": "This is a randomized controlled trial (RCT) to test a novel artificial intelligence (AI)-enabled electrocardiogram (ECG)-based screening tool"
+    },
+    "review": {
+      "status": "-",
+      "date": null,
+      "source": "none in bundle",
+      "basis": "no ethics/IRB approval or FDA decision for this study is stated in the bundle",
+      "quote": "",
+      "outcome": null
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2019-06-26",
+      "source": "registry NCT04000087",
+      "basis": "actual study start date",
+      "quote": "start 2019-06-26 (ACTUAL)"
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2020-03-31",
+      "source": "registry NCT04000087",
+      "basis": "actual primary completion date",
+      "quote": "primary completion 2020-03-31 (ACTUAL)"
+    },
+    "reassess": {
+      "status": "-",
+      "date": null,
+      "source": "none in bundle",
+      "basis": "no dated post-evaluation decision to revise, continue, or retire this tool is evidenced in the bundle",
+      "quote": "",
+      "kind": null,
+      "scope": null
+    },
+    "design_tier": "cluster RCT",
+    "extensions": [],
+    "notes": ""
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 2851,
+    "output_tokens": 1713
+  }
+}

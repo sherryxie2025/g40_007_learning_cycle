@@ -1,0 +1,181 @@
+{
+  "paper_id": "G40_011",
+  "title": "Artificial Intelligence Algorithm Improves Radiologist Performance in Skeletal Age Assessm",
+  "tool": "Deep-learning bone age model (2017 RSNA Pediatric Bone Age Challenge winner)",
+  "search_terms": [
+    "BoneXpert",
+    "RSNA bone age",
+    "Pediatric Bone Age"
+  ],
+  "pubmed_title_match": 1.0,
+  "pubmed": {
+    "pmid": "34581608",
+    "title": "Artificial Intelligence Algorithm Improves Radiologist Performance in Skeletal Age Assessment: A Prospective Multicenter Randomized Controlled Trial.",
+    "journal": "Radiology",
+    "abstract": "Background Previous studies suggest that use of artificial intelligence (AI) algorithms as diagnostic aids may improve the quality of skeletal age assessment, though these studies lack evidence from clinical practice. Purpose To compare the accuracy and interpretation time of skeletal age assessment on hand radiograph examinations with and without the use of an AI algorithm as a diagnostic aid. Materials and Methods In this prospective randomized controlled trial, the accuracy of skeletal age assessment on hand radiograph examinations was performed with (n = 792) and without (n = 739) the AI algorithm as a diagnostic aid. For examinations with the AI algorithm, the radiologist was shown the AI interpretation as part of their routine clinical work and was permitted to accept or modify it. Hand radiographs were interpreted by 93 radiologists from six centers. The primary efficacy outcome was the mean absolute difference between the skeletal age dictated into the radiologists' signed report and the average interpretation of a panel of four radiologists not using a diagnostic aid. The secondary outcome was the interpretation time. A linear mixed-effects regression model with random center- and radiologist-level effects was used to compare the two experimental groups. Results Overall mean absolute difference was lower when radiologists used the AI algorithm compared with when they did not (5.36 months vs 5.95 months; P = .04). The proportions at which the absolute difference exceeded 12 months (9.3% vs 13.0%, P = .02) and 24 months (0.5% vs 1.8%, P = .02) were lower with the AI algorithm than without it. Median radiologist interpretation time was lower with the AI algorithm than without it (102 seconds vs 142 seconds, P = .001). Conclusion Use of an artificial intelligence algorithm improved skeletal age assessment accuracy and reduced interpretation times for radiologists, although differences were observed between centers. Clinical trial registration no. NCT03530098 © RSNA, 2021 Online supplemental material is available for this article. See also the editorial by Rubin in this issue.",
+    "article_date_electronic": "2021-09-28",
+    "journal_issue_date": "2021-12",
+    "history": {
+      "pubmed": "2021-09-29",
+      "entrez": "2021-09-28"
+    },
+    "doi": "10.1148/radiol.2021204021",
+    "pmcid": null,
+    "databank_ids": [],
+    "crossref_online": null
+  },
+  "fulltext_note": "no PMCID",
+  "fulltext_snippets": [],
+  "registries": [
+    {
+      "nct": "NCT03530098",
+      "brief_title": "Validation of an Artificial Intelligence-based Algorithm for Skeletal Age Assessment",
+      "first_submitted": "2018-05-07",
+      "first_posted": "2018-05-21",
+      "start": "2018-07-12",
+      "start_type": "ACTUAL",
+      "primary_completion": "2019-08-31",
+      "primary_completion_type": "ACTUAL",
+      "completion": "2019-08-31",
+      "completion_type": "ACTUAL",
+      "overall_status": "COMPLETED",
+      "study_type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "intervention_model": "PARALLEL",
+      "sponsor": "Stanford University",
+      "interventions": [
+        "BoneAgeModel"
+      ],
+      "description_snippets": [
+        "In this prospective real-time study, the investigators will send de-identified hand radiographs to the Artificial Intelligence algorithm and surface the output of this algorithm to the radiologist, who will incorporate this information with their normal workflows to make an estimation of the bone age.",
+        "All radiologists involved in the study will be trained to recognize the surfaced prediction to be the output of the Artificial Intelligence algorithm.",
+        "This study is organized as a multi-institutional randomized control trial with two arms - experiment (receiving the Artificial Intelligence algorithm's output) and control (no intervention).",
+        "The investigators plan to use statistical tests such as the t-test to determine any statistically-significant difference in skeletal age estimation between the two groups.",
+        "The investigators have recruited and analyzed data from a sample size of 1600 exams."
+      ],
+      "role": "listed for this paper"
+    }
+  ],
+  "followon_registry_candidates": [
+    {
+      "nct": "NCT03695237",
+      "title": "A Study to Evaluate Leuprolide Acetate 45 mg 6-Month Formulation in Children With Central Precocious Puberty (CPP)",
+      "start": "2018-10-24",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "AbbVie"
+    },
+    {
+      "nct": "NCT06294990",
+      "title": "Klinefelter Syndrome and Testosterone Treatment in Puberty",
+      "start": "2024-08-15",
+      "start_type": "ACTUAL",
+      "status": "RECRUITING",
+      "sponsor": "Lise Aksglæde"
+    },
+    {
+      "nct": "NCT06117124",
+      "title": "The BoDI (Bone Density Investigation) Study",
+      "start": "2025-08",
+      "start_type": "ESTIMATED",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Sussex Community NHS Foundation Trust"
+    }
+  ],
+  "fda_510k_candidates": [
+    {
+      "k_number": "K262390",
+      "decision_date": "2026-09-22",
+      "date_received": "2026-07-13",
+      "device_name": "BoneXpert",
+      "applicant": "Visiana",
+      "decision": "Substantially Equivalent"
+    }
+  ],
+  "later_paper_candidates": [
+    {
+      "pmid": "31863193",
+      "pmcid": null,
+      "title": "Bone age determination using only the index finger: a novel approach using a convolutional neural network compared with human radiologists.",
+      "first_publication_date": "2019-12-20",
+      "abstract_start": " Background Recently developed convolutional neural network (CNN) models determine bone age more accurately than radiologists. Objective The purpose of this study was to determine whether a CNN and radiologists can accurately predict bone age from radiographs using only the index finger rather than the whole hand. Materials and methods We used a public anonymized dataset provided by the Radiological Society of North "
+    },
+    {
+      "pmid": "32190035",
+      "pmcid": "PMC7072110",
+      "title": "Fully Automated Bone Age Assessment on Large-Scale Hand X-Ray Dataset.",
+      "first_publication_date": "2020-03-03",
+      "abstract_start": "Bone age assessment (BAA) is an essential topic in the clinical practice of evaluating the biological maturity of children. Because the manual method is time-consuming and prone to observer variability, it is attractive to develop computer-aided and automated methods for BAA. In this paper, we present a fully automatic BAA method. To eliminate noise in a raw X-ray image, we start with using U-Net to precisely segment"
+    },
+    {
+      "pmid": "32274267",
+      "pmcid": "PMC7127473",
+      "title": "Artificial intelligence system can achieve comparable results to experts for bone age assessment of Chinese children with abnormal growth and development.",
+      "first_publication_date": "2020-04-01",
+      "abstract_start": " Objective Bone age (BA) is a crucial indicator for revealing the growth and development of children. This study tested the performance of a fully automated artificial intelligence (AI) system for BA assessment of Chinese children with abnormal growth and development. Materials and methods A fully automated AI system based on the Greulich and Pyle (GP) method was developed for Chinese children by using 8,000 BA radio"
+    },
+    {
+      "pmid": "31388865",
+      "pmcid": "PMC7165206",
+      "title": "Assessing the Bone Age of Children in an Automatic Manner Newborn to 18 Years Range.",
+      "first_publication_date": "2020-04-01",
+      "abstract_start": "Bone age assessment (BAA) is a radiological process to identify the growth disorders in children. Although this is a frequent task for radiologists, it is cumbersome. The objective of this study is to assess the bone age of children from newborn to 18 years old in an automatic manner through computer vision methods including histogram of oriented gradients (HOG), local binary pattern (LBP), and scale invariant featur"
+    },
+    {
+      "pmid": "32984219",
+      "pmcid": "PMC7479062",
+      "title": "Prevalence of Osteopathologies in Children and Adolescents After Diagnosis of Acute Lymphoblastic Leukemia.",
+      "first_publication_date": "2020-08-26",
+      "abstract_start": " Background:  Impaired bone health is a late effect of childhood malignancies which can be difficult to detect in juvenile survivors. It may, however, lead to compromised quality of life, or even permanent disability later in life due to osteoporosis, pain or fractures if left untreated. Acute lymphoblastic leukemia (ALL) is the most frequent childhood malignancy with an over 85% five-year survival. ALL and its treat"
+    },
+    {
+      "pmid": "33194904",
+      "pmcid": "PMC7661798",
+      "title": "Overgrowth Syndromes-Evaluation, Diagnosis, and Management.",
+      "first_publication_date": "2020-10-30",
+      "abstract_start": "Abnormally excessive growth results from perturbation of a complex interplay of genetic, epigenetic, and hormonal factors that orchestrate human growth. Overgrowth syndromes generally present with inherent health concerns and, in some instances, an increased risk of tumor predisposition that necessitate prompt diagnosis and appropriate referral. In this review, we introduce some of the more common overgrowth syndrome"
+    },
+    {
+      "pmid": "33243992",
+      "pmcid": "PMC7691500",
+      "title": "Training confounder-free deep learning models for medical applications.",
+      "first_publication_date": "2020-11-26",
+      "abstract_start": "The presence of confounding effects (or biases) is one of the most critical challenges in using deep learning to advance discovery in medical imaging studies. Confounders affect the relationship between input data (e.g., brain MRIs) and output variables (e.g., diagnosis). Improper modeling of those relationships often results in spurious and biased associations. Traditional machine learning and statistical models min"
+    },
+    {
+      "pmid": "33345157",
+      "pmcid": "PMC7739788",
+      "title": "Biological Maturity Status in Elite Youth Soccer Players: A Comparison of Pragmatic Diagnostics With Magnetic Resonance Imaging.",
+      "first_publication_date": "2020-12-15",
+      "abstract_start": "The influence of biological maturity status (BMS) on talent identification and development within elite youth soccer is critically debated. During adolescence, maturity-related performance differences within the same age group may cause greater chances of being selected for early maturing players. Therefore, coaches need to consider players' BMS. While standard methods for assessing BMS in adolescents are expensive a"
+    },
+    {
+      "pmid": "33633550",
+      "pmcid": "PMC7901945",
+      "title": "The Importance of Childhood for Adult Health and Development-Study Protocol of the Zurich Longitudinal Studies.",
+      "first_publication_date": "2021-01-28",
+      "abstract_start": "Evidence is accumulating that individual and environmental factors in childhood and adolescence should be considered when investigating adult health and aging-related processes. The data required for this is gathered by comprehensive long-term longitudinal studies. This article describes the protocol of the Zurich Longitudinal Studies (ZLS), a set of three comprehensive cohort studies on child growth, health, and dev"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Near Adult Heights and Predictions of Prospective Adult Heights using Automated and Conventional Greulich-Pyle Bone Age Determinations in children with chronic endocrine diseases",
+      "first_publication_date": "2021-04-12",
+      "abstract_start": " Abstract   Calculation of prospective adult heights (PAH) is associated with considerable bone age interrater variability. Therefore, the new PAH method based on automated bone age (BA) determination (BoneXpert™) was compared to the conventional PAH method by Bayley- Pinneau (BP) based on BA determination according to Greulich and Pyle (GP) and to observed near adult heights. Heights and near adult heights were meas"
+    },
+    {
+      "pmid": "33851261",
+      "pmcid": "PMC8043435",
+      "title": "Artificial intelligence development in pediatric body magnetic resonance imaging: best ideas to adapt from adults.",
+      "first_publication_date": "2021-04-13",
+      "abstract_start": "Emerging manifestations of artificial intelligence (AI) have featured prominently in virtually all industries and facets of our lives. Within the radiology literature, AI has shown great promise in improving and augmenting radiologist workflow. In pediatric imaging, while greatest AI inroads have been made in musculoskeletal radiographs, there are certainly opportunities within thoracoabdominal MRI for AI to add sign"
+    },
+    {
+      "pmid": "34012111",
+      "pmcid": "PMC8134559",
+      "title": "Probing an AI regression model for hand bone age determination using gradient-based saliency mapping.",
+      "first_publication_date": "2021-05-19",
+      "abstract_start": "Understanding how a neural network makes decisions holds significant value for users. For this reason, gradient-based saliency mapping was tested on an artificial intelligence (AI) regression model for determining hand bone age from X-ray radiographs. The partial derivative (PD) of the inferred age with respect to input image intensity at each pixel served as a saliency marker to find sensitive areas contributing to "
+    }
+  ]
+}

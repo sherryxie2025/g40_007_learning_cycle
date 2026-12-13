@@ -1,0 +1,286 @@
+{
+  "paper_id": "G40_076",
+  "title": "Randomized controlled trial of an online machine learning-driven risk assessment and inter",
+  "tool": "Koko ML crisis classifiers + automated Barrier Reduction Intervention (BRI)",
+  "search_terms": [
+    "Koko",
+    "Koko ML",
+    "Koko crisis classifier"
+  ],
+  "pubmed_title_match": 1.0,
+  "pubmed": {
+    "pmid": "30883164",
+    "title": "Randomized controlled trial of an online machine learning-driven risk assessment and intervention platform for increasing the use of crisis services.",
+    "journal": "Journal of consulting and clinical psychology",
+    "abstract": "OBJECTIVE: Mental illness is a leading cause of disease burden; however, many barriers prevent people from seeking mental health services. Technological innovations may improve our ability to reach underserved populations by overcoming many existing barriers. We evaluated a brief, automated risk assessment and intervention platform designed to increase the use of crisis resources provided to those online and in crisis. METHOD: Participants, users of the digital mental health app Koko, were randomly assigned to treatment or control conditions upon accessing the app and were included in the study after their posts were identified by machine learning classifiers as signaling a current mental health crisis. Participants in the treatment condition received a brief Barrier Reduction Intervention (BRI) designed to increase the use of crisis service referrals provided on the app. Participants were followed up several hours later to assess the use of crisis services. RESULTS: Only about one quarter of participants in a crisis (21.8%) reported being \"very likely\" to use clinical referrals provided to them, with the most commonly endorsed barriers being they \"just want to chat\" or their \"thoughts are too intense.\" Among participants providing follow-up data (41.3%), receipt of the BRI was associated with a 23% increase in the use of crisis services. CONCLUSION: These findings suggest that a brief, automated BRI can be efficacious on digital platforms, even among individuals experiencing acute psychological distress. The potential to increase help seeking and service utilization with such procedures holds promise for those in need of psychiatric services. TRIAL REGISTRATION: clinicaltrials.gov identifier: NCT03633825. (PsycINFO Database Record (c) 2019 APA, all rights reserved).",
+    "article_date_electronic": null,
+    "journal_issue_date": "2019-04",
+    "history": {
+      "entrez": "2019-03-19",
+      "pubmed": "2019-03-19"
+    },
+    "doi": "10.1037/ccp0000389",
+    "pmcid": null,
+    "databank_ids": [
+      "NCT03633825"
+    ],
+    "crossref_online": [
+      "2019-04",
+      "published-online"
+    ]
+  },
+  "fulltext_note": "no PMCID",
+  "fulltext_snippets": [],
+  "registries": [
+    {
+      "nct": "NCT03633825",
+      "brief_title": "Brief Online Help-seeking Barrier Reduction Intervention",
+      "first_submitted": "2018-08-14",
+      "first_posted": "2018-08-16",
+      "start": "2017-08-10",
+      "start_type": "ACTUAL",
+      "primary_completion": "2017-09-20",
+      "primary_completion_type": "ACTUAL",
+      "completion": "2017-09-20",
+      "completion_type": "ACTUAL",
+      "overall_status": "COMPLETED",
+      "study_type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "intervention_model": "PARALLEL",
+      "sponsor": "Harvard University",
+      "interventions": [
+        "Brief help-seeking barrier reduction intervention"
+      ],
+      "description_snippets": [],
+      "role": "listed for this paper"
+    }
+  ],
+  "followon_registry_candidates": [
+    {
+      "nct": "NCT00603278",
+      "title": "A Randomized Study To Evaluate The Efficacy And Safety Of An Investigational Drug In Adolescent And Adult Subjects With Asthma Uncontrolled on Low-Dose ICS Therapy.",
+      "start": "2007-12",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "GlaxoSmithKline"
+    },
+    {
+      "nct": "NCT00603382",
+      "title": "A Randomized Study To Evaluate The Efficacy And Safety Of An Investigational Drug In Adolescent And Adult Subjects With Asthma Uncontrolled on Non-steroidal Therapy.",
+      "start": "2007-12-01",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "GlaxoSmithKline"
+    },
+    {
+      "nct": "NCT00605540",
+      "title": "Chronic Obstructive Pulmonary Disease Markers and Prognosis",
+      "start": "2008-01",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "UPECLIN HC FM Botucatu Unesp"
+    },
+    {
+      "nct": "NCT00849017",
+      "title": "Safety and Efficacy Study of Albiglutide in Type 2 Diabetes",
+      "start": "2009-01",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "GlaxoSmithKline"
+    },
+    {
+      "nct": "NCT00839527",
+      "title": "A Study to Determine the Safety and Efficacy of Albiglutide in Subjects With Type 2 Diabetes",
+      "start": "2009-02",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "GlaxoSmithKline"
+    },
+    {
+      "nct": "NCT01017952",
+      "title": "A Study to Evaluate Annual Rate of Exacerbations and Safety of 3 Dosage Strengths of Fluticasone Furoate (FF)/GW642444 Inhalation Powder in Subjects With Chronic Obstructive Pulmonary Disease (COPD)",
+      "start": "2009-09-25",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "GlaxoSmithKline"
+    },
+    {
+      "nct": "NCT01110200",
+      "title": "Chronic Obstructive Pulmonary Disease (COPD) Post-hospitalization Study",
+      "start": "2010-04-30",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "GlaxoSmithKline"
+    },
+    {
+      "nct": "NCT01237548",
+      "title": "The Evaluation of the Acute Effect of Water-Pipe Smoking on the Endothelial Function and the Respiratory System",
+      "start": "2011-01",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "Rambam Health Care Campus"
+    },
+    {
+      "nct": "NCT01635088",
+      "title": "Onset and Duration of Mometasone by Oscillometry and Spirometry",
+      "start": "2011-06",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "California Allergy and Asthma Medical Group, Inc."
+    },
+    {
+      "nct": "NCT01475721",
+      "title": "SAS115359: A 6-month Study to Assess the Safety and Benefit of Inhaled Fluticasone Propionate/Salmeterol Combination Compared With Inhaled Fluticasone Propionate in the Treatment of Adolescents and Adults (12 Years of Age and Older) With Asthma.",
+      "start": "2011-11-18",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "GlaxoSmithKline"
+    },
+    {
+      "nct": "NCT01808339",
+      "title": "To Investigate the Effects of Altering the Time of Day of Dosing (Morning or Evening) With Fluticasone Furoate 100 Micrograms Once Daily Administered Via a Dry Powder Inhaler in Subjects With Asthma",
+      "start": "2013-03",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "GlaxoSmithKline"
+    },
+    {
+      "nct": "NCT01833026",
+      "title": "COPD Assessment and Management Bundle Versus Usual Care",
+      "start": "2013-03",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "University of Illinois Chicago"
+    },
+    {
+      "nct": "NCT01829464",
+      "title": "TAK-875 (Fasiglifam) in Combination With Sitagliptin in Adults With Type 2 Diabetes",
+      "start": "2013-05",
+      "start_type": null,
+      "status": "TERMINATED",
+      "sponsor": "Takeda"
+    },
+    {
+      "nct": "NCT02039999",
+      "title": "An Investigation Into the Mechanism of Inhalation Cough Challenge",
+      "start": "2015-02",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "Hull University Teaching Hospitals NHS Trust"
+    },
+    {
+      "nct": "NCT03655392",
+      "title": "Clinical, Functional and Inflammatory Evaluation in Asthmatic Patients After a Simple Short-Term Educational Program",
+      "start": "2015-07-01",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "University of Sao Paulo"
+    }
+  ],
+  "fda_510k_candidates": [
+    {
+      "k_number": "K914272",
+      "decision_date": "1992-07-02",
+      "date_received": "1991-09-24",
+      "device_name": "KOKO SPIROMETER",
+      "applicant": "Ferraris Respiratory, Inc.",
+      "decision": "Substantially Equivalent"
+    },
+    {
+      "k_number": "K934475",
+      "decision_date": "1993-10-21",
+      "date_received": "1993-09-14",
+      "device_name": "KOKO FILTER II",
+      "applicant": "Pulmonary Data Services Inst., Inc.",
+      "decision": "Substantially Equivalent"
+    },
+    {
+      "k_number": "K010009",
+      "decision_date": "2001-06-01",
+      "date_received": "2001-01-02",
+      "device_name": "KOKO PEAK KP; KOKO PEAK KP+",
+      "applicant": "Pds Healthcare Products, Inc.",
+      "decision": "Substantially Equivalent"
+    },
+    {
+      "k_number": "K051572",
+      "decision_date": "2005-11-17",
+      "date_received": "2005-06-14",
+      "device_name": "KOKO LEGEND",
+      "applicant": "Pulmonary Data Services, Inc.",
+      "decision": "Substantially Equivalent"
+    }
+  ],
+  "later_paper_candidates": [
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "One in seven has severe pain: A point-prevalence study of hospitalised patients across Africa",
+      "first_publication_date": "2026-01-08",
+      "abstract_start": "Acute pain in hospitalised patients is common, yet African data are scarce. We conducted a prospective point-prevalence study of hospitalised adult patients across Africa to determine acute pain prevalence and severity, and investigate associations of pain with critical illness and 7-day mortality. On a single day, investigators assessed patients’ worst pain in the preceding 24 hours using a 0–10 visual-numerical sca"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "A Cloud-Enabled IoT Framework for Smart Irrigation, Environmental Monitoring and Intrusion-Aware Plant Protection",
+      "first_publication_date": "2026-05-25",
+      "abstract_start": " Abstract   This IoT-driven agricultural monitoring and watering system tackles the limitations of conventional plant care. By combining IoT devices, sensors, and automated controls, it aims to help plants grow, save water and improve agricultural production generally. The system is composed of a Node MCU ESP-8266 as a master processor and a cloud-based analytical data platform. Together, they help it to closely moni"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "National Emergency Routine Immunization Coordinating Centre an emergency response to address routine immunization gaps in Nigeria: a mixed-method retrospective study",
+      "first_publication_date": "2026-07-15",
+      "abstract_start": " Abstract   Background. Immunization plays an important role in preventing millions of deaths globally. Yet Nigeria faces persistent challenges in achieving sub-optimal coverage. To address these challenges, Nigerian established the National Emergency Routine Immunization Coordination Center (NERICC), aimed at enhancing routine immunization coverage and address the systematic challenges. This study describes the esta"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Molecular Markers of Antimalarial Resistance in Children with Uncomplicated Plasmodium falciparum at Two Sites in Liberia in 2022-2023",
+      "first_publication_date": "2026-08-03",
+      "abstract_start": " Abstract     Background  : Between 2022-2023, as part of a therapeutic efficacy study in Liberia, children were recruited from two rural health facilities in Saclepea and Sinje. Participants were treated with artemisinin-based combination therapy and monitored for 28 days. Following treatment, samples were analyzed to identify molecular markers of antimalarial drug resistance.  Methods  : Blood from participants was"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "A Geology-Based Assessment of Mining Lease Adequacy and Land-Use Efficiency: A 3D Geological Modeling Case Study of a Manganese Deposit in the Eastern Ghats Mobile Belt, India",
+      "first_publication_date": "2026-09-11",
+      "abstract_start": " Abstract   Mining lease boundaries are often set by administrative considerations, with little regard for the orebody's geometry and the spatial requirements of mineral extraction. This can be particularly problematic in structurally complex manganese deposits, where variable orebody geometry and significant waste generation affect both mine development and land requirements. A geology-based approach has been develo"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Single-cell multi-ancestry regulatory map of systemic lupus erythematosus",
+      "first_publication_date": "2026-09-21",
+      "abstract_start": "Integrating genomic and single-cell transcriptomic profiles from patient cohorts can uncover regulatory effects underlying genetic associations with disease. Here we present SLEmap, a multi-ancestry single-cell expression quantitative trait locus (sc-eQTL) map generated from peripheral blood mononuclear cells from 281 patients with systemic lupus erythematosus (SLE). We identified 18,608 independent eQTLs in 5,656 ge"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "The anterior insular cortex mediates higher-order threat learning and memory",
+      "first_publication_date": "2026-10-11",
+      "abstract_start": " SUMMARY  Learning about potential threats is indispensable for survival, and its deficits underlie numerous neuropsychiatric disorders. Human brain imaging suggests the anterior insular cortex (AIC) as a key neural correlate of threat learning, yet its mechanistic role remains unclear. Leveraging multimodal systems neuroscience approaches, we demonstrate that AIC excitatory neurons, specifically layer 5 pyramidal ne"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Adolescent prodromal phenotypes of psychiatric disorders: insights from a novel DISC1-perturbed monkey model",
+      "first_publication_date": "2026-10-18",
+      "abstract_start": " ABSTRACT  Neurodevelopmental deficits frequently lead to mild but significant adolescent social and cognitive changes, representing prodromal manifestations of adult-onset psychiatric disorders in a cross-disease manner. Although experimental medicine utilizes animal models to address the mechanisms, rodent brains lack critical structures for human higher brain functions such as the dorsolateral prefrontal cortex. T"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Olfactory neuroepithelium biomarker platform: a proof from Alzheimer’s disease",
+      "first_publication_date": "2026-10-20",
+      "abstract_start": " Brief abstract  Unlike other diseases where target organs for biopsy are accessible, surrogate platforms are warranted for biomarkers of neuropsychiatric disorders due to the inaccessibility of the brain. We demonstrate a non-invasive platform combining a nasal soft-brush swab with single-cell Western blotting for neuron-specific protein analysis. Applied to Alzheimer’s disease targeting phosphorylated tau, this dem"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Novel (R)-Camphor-Derived Thiosemicarbazones and Thiazolidinones as Potential Antiparasitic Agents: Synthesis, Biological Evaluation, Molecular Docking, ADMET, and DFT Studies",
+      "first_publication_date": "2026-11-16",
+      "abstract_start": " Abstract    This study reports the synthesis of a novel series of (R)-camphor-based thiosemicarbazones and thiazolidinones derivatives. We obtained the compounds through heterocyclization and Knoevenagel-type condensation reactions, and characterized them by HRMS and NMR spectroscopy. Several derivatives exhibited promising  in vitro  antiparasitic activity against  Leishmania major  promastigotes and amastigotes, a"
+    }
+  ]
+}

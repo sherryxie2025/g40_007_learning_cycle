@@ -1,0 +1,141 @@
+{
+  "paper_id": "G40_046",
+  "title": "Long-term Effect of Machine Learning-Triggered Behavioral Nudges on Serious Illness Conver",
+  "tool": "Penn Medicine gradient-boosted 180-day mortality ML algorithm + behavioral nudges",
+  "search_terms": [
+    "Penn 180-day mortality",
+    "6-month mortality model",
+    "gradient-boosted mortality model"
+  ],
+  "pubmed_title_match": 1.0,
+  "pubmed": {
+    "pmid": "36633868",
+    "title": "Long-term Effect of Machine Learning-Triggered Behavioral Nudges on Serious Illness Conversations and End-of-Life Outcomes Among Patients With Cancer: A Randomized Clinical Trial.",
+    "journal": "JAMA oncology",
+    "abstract": "IMPORTANCE: Serious illness conversations (SICs) between oncology clinicians and patients are associated with improved quality of life and may reduce aggressive end-of-life care. However, most patients with cancer die without a documented SIC. OBJECTIVE: To test the impact of behavioral nudges to clinicians to prompt SICs on the SIC rate and end-of-life outcomes among patients at high risk of death within 180 days (high-risk patients) as identified by a machine learning algorithm. DESIGN, SETTING, AND PARTICIPANTS: This prespecified 40-week analysis of a stepped-wedge randomized clinical trial conducted between June 17, 2019, and April 20, 2020 (including 16 weeks of intervention rollout and 24 weeks of follow-up), included 20 506 patients with cancer representing 41 021 encounters at 9 tertiary or community-based medical oncology clinics in a large academic health system. The current analyses were conducted from June 1, 2021, to May 31, 2022. INTERVENTION: High-risk patients were identified using a validated electronic health record machine learning algorithm to predict 6-month mortality. The intervention consisted of (1) weekly emails to clinicians comparing their SIC rates for all patients against peers' rates, (2) weekly lists of high-risk patients, and (3) opt-out text messages to prompt SICs before encounters with high-risk patients. MAIN OUTCOMES AND MEASURES: The primary outcome was SIC rates for all and high-risk patient encounters; secondary end-of-life outcomes among decedents included inpatient death, hospice enrollment and length of stay, and intensive care unit admission and systemic therapy close to death. Intention-to-treat analyses were adjusted for clinic and wedge fixed effects and clustered at the oncologist level. RESULTS: The study included 20 506 patients (mean [SD] age, 60.0 [14.0] years) and 41 021 patient encounters: 22 259 (54%) encounters with female patients, 28 907 (70.5%) with non-Hispanic White patients, and 5520 (13.5%) with high-risk patients; 1417 patients (6.9%) died by the end of follow-up. There were no meaningful differences in demographic characteristics in the control and intervention periods. Among high-risk patient encounters, the unadjusted SIC rates were 3.4% (59 of 1754 encounters) in the control period and 13.5% (510 of 3765 encounters) in the intervention period. In adjusted analyses, the intervention was associated with increased SICs for all patients (adjusted odds ratio, 2.09 [95% CI, 1.53-2.87]; P < .001) and decreased end-of-life systemic therapy (7.5% [72 of 957 patients] vs 10.4% [24 of 231 patients]; adjusted odds ratio, 0.25 [95% CI, 0.11-0.57]; P = .001) relative to controls, but there was no effect on hospice enrollment or length of stay, inpatient death, or end-of-life ICU use. CONCLUSIONS AND RELEVANCE: In this randomized clinical trial, a machine learning-based behavioral intervention and behavioral nudges to clinicans led to an increase in SICs and reduction in end-of-life systemic therapy but no changes in other end-of-life outcomes among outpatients with cancer. These results suggest that machine learning and behavioral nudges can lead to long-lasting improvements in cancer care delivery. TRIAL REGISTRATION: ClinicalTrials.gov Identifier: NCT03984773.",
+    "article_date_electronic": null,
+    "journal_issue_date": "2023-03-01",
+    "history": {
+      "pubmed": "2023-01-13",
+      "entrez": "2023-01-12"
+    },
+    "doi": "10.1001/jamaoncol.2022.6303",
+    "pmcid": "PMC9857721",
+    "databank_ids": [
+      "NCT03984773"
+    ],
+    "crossref_online": null
+  },
+  "fulltext_note": "PMC9857721: open-access full text",
+  "fulltext_snippets": [
+    "[Importance] Serious illness conversations (SICs) between oncology clinicians and patients are associated with improved quality of life and may reduce aggressive end-of-life care.",
+    "[Design, Setting, and Participants] This prespecified 40-week analysis of a stepped-wedge randomized clinical trial conducted between June 17, 2019, and April 20, 2020 (including 16 weeks of intervention rollout and 24 weeks of follow-up), included 20 506 patients with cancer representing 41 021 encounters at 9 tertiary or community-based medical oncology clinics in a large academic health system.",
+    "[Design, Setting, and Participants] The current analyses were conducted from June 1, 2021, to May 31, 2022.",
+    "[Trial Registration] ClinicalTrials.gov Identifier: NCT03984773",
+    "[Introduction] Serious illness conversations (SICs) between oncology clinicians and patients with cancer focus on patients’ understanding of and priorities around their illness.1 These conversations are appropriate at any stage of cancer, improve mood and quality of life, and may reduce end-of-life systemic therapy use.2,3 However, most patients die without an SIC.4 Clinician factors, including inaccurate prognostication and perceptions that SICs are appropriate only close to death, contribute to this dearth of SICs.5 To address these factors, we conducted a stepped-wedge, cluster-randomized clinical trial that evaluated behavioral nudges to clinicians to prompt SICs among patients at high risk for death within 180 days (high-risk patients) identified by a machine learning algorithm.6 A prior analysis after 16 weeks showed significant increases in SICs among all and high-risk patients.",
+    "[Methods] The 16-week results of this trial were previously published.6 The trial protocol was approved by the University of Pennsylvania institutional review board (Supplement 1), which granted a waiver of informed consent owing to minimal risk.",
+    "[Methods] Patients with encounters at 1 of 9 tertiary and community-based medical oncology clinics between June 17, 2019, and April 20, 2020, without a prior documented SIC were eligible.",
+    "[Limitations] Second, our intervention’s impact on SIC and end-of-life outcomes may have been limited because it nudged time-constrained oncologists."
+  ],
+  "registries": [
+    {
+      "nct": "NCT03984773",
+      "brief_title": "Machine-Generated Mortality Estimates and Nudges to Promote Advance Care Planning Discussion Among Cancer Patients",
+      "first_submitted": "2019-06-10",
+      "first_posted": "2019-06-13",
+      "start": "2019-07-15",
+      "start_type": "ACTUAL",
+      "primary_completion": "2019-11-01",
+      "primary_completion_type": "ACTUAL",
+      "completion": "2020-04-19",
+      "completion_type": "ACTUAL",
+      "overall_status": "COMPLETED",
+      "study_type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "intervention_model": "PARALLEL",
+      "sponsor": "University of Pennsylvania",
+      "interventions": [
+        "Nudge"
+      ],
+      "description_snippets": [
+        "This study will use a stepped-wedge cluster randomized trial to evaluate the effect of a health system initiative using machine learning algorithms and behavioral nudges to prompt oncologists to have serious illness conversations with patients at high-risk of short-term mortality.",
+        "This study will use a stepped-wedge, cluster randomized trial to evaluate the effect of a health system initiative using machine learning algorithms and behavioral nudges to prompt oncologists to have serious illness conversations with patients at high-risk of short-term mortality."
+      ],
+      "role": "listed for this paper"
+    }
+  ],
+  "followon_registry_candidates": [],
+  "fda_510k_candidates": [],
+  "later_paper_candidates": [
+    {
+      "pmid": "35143823",
+      "pmcid": "PMC9424327",
+      "title": "Framework for Integrating Equity Into Machine Learning Models: A Case Study.",
+      "first_publication_date": "2022-02-07",
+      "abstract_start": "Predictive analytic models leveraging machine learning methods increasingly have become vital to health care organizations hoping to improve clinical outcomes and the efficiency of care delivery for all patients. Unfortunately, predictive models could harm populations that have experienced interpersonal, institutional, and structural biases. Models learn from historically collected data that could be biased. In addit"
+    },
+    {
+      "pmid": "36415964",
+      "pmcid": "PMC9957871",
+      "title": "Racial disparities among older adults with acute myocardial infarction: The SILVER-AMI study.",
+      "first_publication_date": "2022-11-23",
+      "abstract_start": " Background Despite an aging population, little is known about racial disparities in aging-specific functional impairments and mortality among older adults hospitalized for acute myocardial infarction (AMI). Methods We analyzed data from patients aged 75 years or older who were hospitalized for AMI at 94 US hospitals from 2013 to 2016. Functional impairments and geriatric conditions were assessed in-person during the"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Atorvastatin for Reduction of 28-day Mortality in Sever and Critical COVID-19 Patients: A Randomized Controlled Trial",
+      "first_publication_date": "2023-02-24",
+      "abstract_start": " Background:   COVID-19 is an abnormal host response to the SARS-CoV-2 infection, which is associated with endothelial dysfunction and multi-organ failure. Atorvastatin has been proposed to reduce COVID-19 severity and mortality.  Methods:   This randomized double-blind trial included 220 COVID-19 patients admitted to Mansoura University's isolation hospital in Egypt. One hundred and ten cases were given 40 mg of ato"
+    },
+    {
+      "pmid": "37536421",
+      "pmcid": null,
+      "title": "Examining predictors for 6-month mortality and healthcare utilization for patients admitted for heart failure in the acute care setting.",
+      "first_publication_date": "2023-08-01",
+      "abstract_start": " Background Acute heart failure (AHF) is a leading cause of mortality and hospitalization. Past studies reported increased healthcare spending in the last year of life in high-income countries, and this has been characterized as inappropriate healthcare resource utilization. The study aimed to examine potentially (in)appropriate healthcare utilization by comparing healthcare utilization patterns across predicted and "
+    },
+    {
+      "pmid": "37702595",
+      "pmcid": "PMC10621646",
+      "title": "Mean arterial pressure and mortality in patients with heart failure: a retrospective analysis of Zigong heart failure database.",
+      "first_publication_date": "2023-09-14",
+      "abstract_start": " Background It is commonly observed that a higher target of mean arterial pressure (MAP) is in previous studies. This study assessed the association of MAP with short-term mortality in heart failure (HF) patients. Methods A retrospective cohort study was conducted by using data from Hospitalized patients with heart failure: integrating electronic healthcare records and external outcome database (v1.2 ). The character"
+    },
+    {
+      "pmid": "38377051",
+      "pmcid": "PMC11236954",
+      "title": "Decreased Bed Mobility Function Is Associated With Postdischarge Mortality for Cancer Patients in Inpatient Rehabilitation.",
+      "first_publication_date": "2024-01-11",
+      "abstract_start": " Objective The establishment of rehabilitation goals for hospitalized cancer patients depends on accurate medical prognosis and matching goals to clinical timelines. Current tools for estimating prognosis are limited. We hypothesized that bed mobility is a predictor of mortality in cancer patients admitted to inpatient rehabilitation. Design In a retrospective cohort of 187 subjects with nonneurologic cancer admitted"
+    },
+    {
+      "pmid": "38389078",
+      "pmcid": "PMC10885389",
+      "title": "Atorvastatin for reduction of 28-day mortality in severe and critical COVID-19 patients: a randomized controlled trial.",
+      "first_publication_date": "2024-02-22",
+      "abstract_start": " Background COVID-19 is an abnormal host response to the SARS-CoV-2 infection, which is associated with endothelial dysfunction and multi-organ failure. Atorvastatin has been proposed to reduce COVID-19 severity and mortality in chronic and de-novo users. Methods This randomized double-blind trial included 220 COVID-19 patients admitted to Mansoura University's isolation hospital in Egypt. One hundred and ten cases w"
+    },
+    {
+      "pmid": "38652226",
+      "pmcid": "PMC11289069",
+      "title": "Assessment of a novel BLOOMY score for predicting mortality in hospitalised adults with bloodstream infection.",
+      "first_publication_date": "2024-04-23",
+      "abstract_start": " Purpose A German multicentre study BLOOMY was the first to use machine learning approach to develop mortality prediction scores for bloodstream infection (BSI) patients, but the scores have not been assessed in other cohorts. Our aim was to assess how the BLOOMY 14-day and 6-month scores estimate mortality in our cohort of 497 cases with BSI. Methods Clinical data, laboratory data, and patient outcome were gathered "
+    },
+    {
+      "pmid": "40659050",
+      "pmcid": "PMC12790408",
+      "title": "A Multi-Outcome Prognostic Model for Community-Dwelling Older Adults Admitted to Skilled Nursing Facilities for Post-Acute Care.",
+      "first_publication_date": "2025-07-24",
+      "abstract_start": " Objectives Nearly 20% of hospitalized older adults are discharged to a skilled nursing facility (SNF) for short-term rehabilitation. Many subsequently experience adverse outcomes, such as hospital readmissions, transitioning to long-term care rather than returning home, or death. To guide shared decision making, we developed a prognostic model for multiple outcomes for older adults admitted to SNFs. Design Retrospec"
+    },
+    {
+      "pmid": "42449317",
+      "pmcid": "PMC13647802",
+      "title": "Machine learning and traditional regression approaches to predict risk of cardiovascular events in patients with acute coronary syndrome.",
+      "first_publication_date": "2026-07-14",
+      "abstract_start": "We aimed to compare the prognostic value of Machine learning (ML) and traditional Cox regression method for predicting adverse clinical events in patients with acute coronary syndrome (ACS). In a prospective observational cohort of 2730 patients with ACS, we analyzed several candidate variables for median follow-up of 8.1 years from the Observation of Cardiovascular Events of ACS patients (OCEA) study. External valid"
+    }
+  ]
+}

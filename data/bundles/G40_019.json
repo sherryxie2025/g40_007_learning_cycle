@@ -1,0 +1,222 @@
+{
+  "paper_id": "G40_019",
+  "title": "Computer-Aided Detection Improves Adenomas per Colonoscopy for Screening and Surveillance",
+  "tool": "SKOUT (Iterative Scopes/Iterative Health)",
+  "search_terms": [
+    "SKOUT",
+    "Iterative Scopes",
+    "Iterative Health"
+  ],
+  "pubmed_title_match": 1.0,
+  "pubmed": {
+    "pmid": "35643173",
+    "title": "Computer-Aided Detection Improves Adenomas per Colonoscopy for Screening and Surveillance Colonoscopy: A Randomized Trial.",
+    "journal": "Gastroenterology",
+    "abstract": "BACKGROUND & AIMS: Colonoscopy for colorectal cancer screening is endoscopist dependent, and colonoscopy quality improvement programs aim to improve efficacy. This study evaluated the clinical benefit and safety of using a computer-aided detection (CADe) device in colonoscopy procedures. METHODS: This randomized study prospectively evaluated the use of a CADe device at 5 academic and community centers by US board-certified gastroenterologists (n = 22). Participants aged ≥40 scheduled for screening or surveillance (≥3 years) colonoscopy were included; exclusion criteria included incomplete procedure, diagnostic indication, inflammatory bowel disease, and familial adenomatous polyposis. Patients were randomized by endoscopist to the standard or CADe colonoscopy arm using computer-generated, random-block method. The 2 primary endpoints were adenomas per colonoscopy (APC), the total number of adenomas resected divided by the total number of colonoscopies; and true histology rate (THR), the proportion of resections with clinically significant histology divided by the total number of polyp resections. The primary analysis used a modified intention-to-treat approach. RESULTS: Between January and September 2021, 1440 participants were enrolled to be randomized. After exclusion of participants who did not meet the eligibility criteria, 677 in the standard arm and 682 in the CADe arm were included in a modified intention-to-treat analysis. APC increased significantly with use of the CADe device (standard vs CADe: 0.83 vs 1.05, P = .002; total number of adenomas, 562 vs 719). There was no decrease in THR with use of the CADe device (standard vs CADe: 71.7% vs 67.4%, P for noninferiority < .001; total number of non-neoplastic lesions, 284 vs 375). Adenoma detection rate was 43.9% and 47.8% in the standard and CADe arms, respectively (P = .065). CONCLUSIONS: For experienced endoscopists performing screening and surveillance colonoscopies in the United States, the CADe device statistically improved overall adenoma detection (APC) without a concomitant increase in resection of non-neoplastic lesions (THR). CLINICALTRIALS: gov registration: NCT04754347.",
+    "article_date_electronic": "2022-05-25",
+    "journal_issue_date": "2022-09",
+    "history": {
+      "received": "2022-02-18",
+      "revised": "2022-05-05",
+      "accepted": "2022-05-13",
+      "pubmed": "2022-06-02",
+      "entrez": "2022-06-01"
+    },
+    "doi": "10.1053/j.gastro.2022.05.028",
+    "pmcid": null,
+    "databank_ids": [
+      "NCT04754347"
+    ],
+    "crossref_online": null
+  },
+  "fulltext_note": "no PMCID",
+  "fulltext_snippets": [],
+  "registries": [
+    {
+      "nct": "NCT04754347",
+      "brief_title": "Computer Aided Detection of Polyps in Colonoscopy",
+      "first_submitted": "2021-02-10",
+      "first_posted": "2021-02-15",
+      "start": "2021-01-22",
+      "start_type": "ACTUAL",
+      "primary_completion": "2021-10-31",
+      "primary_completion_type": "ACTUAL",
+      "completion": "2021-10-31",
+      "completion_type": "ACTUAL",
+      "overall_status": "COMPLETED",
+      "study_type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "intervention_model": "PARALLEL",
+      "sponsor": "Iterative Scopes, Inc",
+      "interventions": [
+        "Computer Aided Detection device"
+      ],
+      "description_snippets": [
+        "One of the reasons for the development of interval colorectal cancers is polyps missed during colonoscopy."
+      ],
+      "role": "listed for this paper"
+    }
+  ],
+  "followon_registry_candidates": [
+    {
+      "nct": "NCT06216028",
+      "title": "Bone Marrow Aspirate Concentrate (BMAC) Treatment for Knee Osteoarthritis",
+      "start": "2024-09",
+      "start_type": "ESTIMATED",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "CELL Technologies Inc."
+    },
+    {
+      "nct": "NCT07242937",
+      "title": "How Cultural Background Affects Cognitive and Motor Learning Using Virtual Reality",
+      "start": "2024-10-14",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "Bahçeşehir University"
+    },
+    {
+      "nct": "NCT07256080",
+      "title": "Effects of Transcutaneous Auricular Vagus Nerve Stimulation on Cognitive Performance and Sex Differences",
+      "start": "2025-12",
+      "start_type": "ESTIMATED",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Bahçeşehir University"
+    }
+  ],
+  "fda_510k_candidates": [
+    {
+      "k_number": "K213686",
+      "decision_date": "2022-08-12",
+      "date_received": "2021-11-22",
+      "device_name": "SKOUT Software",
+      "applicant": "Iterative Scopes, Inc.",
+      "decision": "Substantially Equivalent"
+    },
+    {
+      "k_number": "K230658",
+      "decision_date": "2023-04-07",
+      "date_received": "2023-03-09",
+      "device_name": "SKOUT® system",
+      "applicant": "Iterative Scopes, Inc.",
+      "decision": "Substantially Equivalent"
+    },
+    {
+      "k_number": "K240781",
+      "decision_date": "2024-04-19",
+      "date_received": "2024-03-21",
+      "device_name": "SKOUT® system",
+      "applicant": "Iterative Scopes, Inc.",
+      "decision": "Substantially Equivalent"
+    },
+    {
+      "k_number": "K241508",
+      "decision_date": "2024-07-03",
+      "date_received": "2024-05-28",
+      "device_name": "SKOUT® system",
+      "applicant": "Iterative Scopes, Inc.",
+      "decision": "Substantially Equivalent"
+    },
+    {
+      "k_number": "K251126",
+      "decision_date": "2025-05-09",
+      "date_received": "2025-04-11",
+      "device_name": "SKOUT system",
+      "applicant": "Iterative Health",
+      "decision": "Substantially Equivalent"
+    },
+    {
+      "k_number": "K253664",
+      "decision_date": "2025-12-22",
+      "date_received": "2025-11-20",
+      "device_name": "SKOUT system",
+      "applicant": "Iterative Health",
+      "decision": "Substantially Equivalent"
+    }
+  ],
+  "later_paper_candidates": [
+    {
+      "pmid": "33369811",
+      "pmcid": "PMC8451894",
+      "title": "Using community-based participatory research to address STI/HIV disparities and social determinants of health among young GBMSM and transgender women of colour in North Carolina, USA.",
+      "first_publication_date": "2020-12-28",
+      "abstract_start": "Sexually transmitted infections (STIs) and HIV disproportionately affect young persons; gay, bisexual and other men who have sex with men (GBMSM) and transgender women; persons of colour; and the U.S. South. Complex issues contribute to these high STI/HIV rates. Our community-based participatory research (CBPR) partnership conducted a community-driven needs assessment to inform an intervention addressing STI/HIV disp"
+    },
+    {
+      "pmid": "32610772",
+      "pmcid": "PMC7947702",
+      "title": "It's Not the Model, It's the Way You Use It: Exploratory Early Health Economics Amid Complexity Comment on \"Problems and Promises of Health Technologies: The Role of Early Health Economic Modelling\".",
+      "first_publication_date": "2021-01-01",
+      "abstract_start": "In a review recently published in this journal, Grutters et al outline the scope and impact of their early health economic modelling of healthcare innovations. Their reflections shed light on ways that health economists can shift-away from traditional reimbursement decision-support, towards a broader role of facilitating the exploration of existing care pathways, and the design of options to implement or discontinue "
+    },
+    {
+      "pmid": "33514411",
+      "pmcid": "PMC7844985",
+      "title": "Clinical Translation of Cell Therapies in Stroke (CT2S) Checklist-a pragmatic tool to accelerate development of cell therapy products.",
+      "first_publication_date": "2021-01-29",
+      "abstract_start": " Background Cell therapies present an exciting potential but there is a long history of expensive translational failures in stroke research. Researchers engaged in cell therapy research would benefit from a practical framework that can help in planning research and development of investigational cell therapies into viable medical products. Methods We developed a checklist using a mixed methodology approach to evaluat"
+    },
+    {
+      "pmid": "33553591",
+      "pmcid": "PMC7857961",
+      "title": "Improvement in adenoma detection using a novel artificial intelligence-aided polyp detection device.",
+      "first_publication_date": "2021-02-03",
+      "abstract_start": " Background and study aims  Detecting colorectal neoplasia is the goal of high-quality screening and surveillance colonoscopy, as reflected by high adenoma detection rate (ADR) and adenomas per colonoscopy (APC). The aim of our study was to evaluate the performance of a novel artificial intelligence (AI)-aided polyp detection device, Skout, with the primary endpoints of ADR and APC in routine colonoscopy.  Patients a"
+    },
+    {
+      "pmid": "34011597",
+      "pmcid": "PMC8137212",
+      "title": "From screen time to the digital level of analysis: a scoping review of measures for digital media use in children and adolescents.",
+      "first_publication_date": "2021-05-19",
+      "abstract_start": " Objectives This scoping review aims to facilitate psychometric developments in the field of digital media usage and well-being in young people by (1) identifying core concepts in the area of \"screen time\" and digital media use in children, adolescents, and young adults, (2) synthesising existing research paradigms and measurement tools that quantify these dimensions, and (3) highlighting important areas of need to g"
+    },
+    {
+      "pmid": "34341945",
+      "pmcid": "PMC8492593",
+      "title": "An Innovative Health Literacy Approach Designed to Improve Patient Understanding of Medication Labeling.",
+      "first_publication_date": "2021-08-02",
+      "abstract_start": " Objective Limited health literacy negatively impacts understanding of medication-related information. We describe an innovative methodology designed to optimize user understanding of patient medication labeling through the systematic application of evidence-based health literacy principles, using the Patient Package Insert (PPI) for bezlotoxumab (ZINPLAVA™, Merck & Co., Inc., Kenilworth, NJ, USA) as an example. Meth"
+    },
+    {
+      "pmid": "34514287",
+      "pmcid": "PMC8421235",
+      "title": "Gut Microbiota-Informed Precision Nutrition in the Generally Healthy Individual: Are We There Yet?",
+      "first_publication_date": "2021-08-09",
+      "abstract_start": "Since next generation sequencing facilitated high-throughput and cost-efficient genomics analyses, the human gut metagenome has become an emerging frontier to explore toward precision nutrition. Significant progress has been made in identifying gut microbial features associated with a wide spectrum of human disease. However, other than a few microbiome-disease relations, there is a dearth of confirmed causal inferenc"
+    },
+    {
+      "pmid": "34489829",
+      "pmcid": "PMC8417064",
+      "title": "Lateral Preference and Inter-limb Asymmetry in Completing Technical Tasks During Official Professional Futsal Matches: The Role of Playing Position and Opponent Quality.",
+      "first_publication_date": "2021-08-19",
+      "abstract_start": "This study had the purpose of analyzing dominant and non-dominant limb performances (frequency of use and accuracy) during match-play technical actions with ball possession (receiving, passing, and shooting a ball) in professional futsal and also check for the possible influence of playing position and the quality of opponent. We have analyzed data pertaining to eight matches of the FIFA Futsal World Cup Thailand 201"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Risk of severe COVID-19 outcomes associated with immune-mediated inflammatory diseases and immune modifying therapies: a nationwide cohort study in the OpenSAFELY platform",
+      "first_publication_date": "2021-09-10",
+      "abstract_start": " ABSTRACT   Background  It is unclear if people with immune-mediated inflammatory diseases (IMIDs) (joint, bowel and skin) and on immune modifying therapy have increased risk of serious COVID-19 outcomes.  Methods  With the approval of NHS England we conducted a cohort study, using OpenSAFELY, analysingroutinely-collected primary care data linked to hospital admission, death and previously unavailable hospital prescr"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Antibody decay, T cell immunity and breakthrough infections following two SARS-CoV-2 vaccine doses in infliximab- and vedolizumab-treated patients",
+      "first_publication_date": "2021-11-11",
+      "abstract_start": "We report SARS-CoV-2 vaccine-induced immunity and risk of breakthrough infections in patients with inflammatory bowel disease treated with infliximab, a commonly used anti-TNF drug and those treated with vedolizumab, a gut-specific antibody targeting integrin a4b7 that does not impact systemic immunity. In infliximab-treated patients, the magnitude of anti-SARS-CoV2 antibodies was reduced 4-6-fold. One fifth of both "
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "COVID-19 Vaccine-Induced Antibody Responses are Impaired in IBD Patients Treated with Infliximab or Tofacitinib, but not Thiopurines, Ustekinumab or Vedolizumab",
+      "first_publication_date": "2021-12-20",
+      "abstract_start": "Background: We sought to determine whether COVID-19 vaccine-induced antibody responses were impacted by commonly used immunosuppressive drugs in IBD.   Methods: We prospectively recruited 483 adults (121 healthy controls and 362 IBD) following two doses of either ChAdOx1 nCoV-19, BNT162b2 or mRNA1273 vaccines (doses delivered between six to twelve weeks apart according to scheduling adopted in the United Kingdom). IB"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Humoral Immunogenicity of Three COVID-19 mRNA Vaccine Doses in Patients with Inflammatory Bowel Disease",
+      "first_publication_date": "2021-12-27",
+      "abstract_start": " Summary  Herein, we evaluated the humoral immunogenicity of a third COVID-19 mRNA vaccine dose in patients with IBD. All patients were seropositive and had higher antibody concentrations after the third dose than after completion of the two-dose primary series."
+    }
+  ]
+}

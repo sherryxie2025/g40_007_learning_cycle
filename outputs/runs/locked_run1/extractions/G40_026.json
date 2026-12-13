@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "PubMed 30907929",
+      "basis": "tool was evaluated in this study, implying prior build/validation",
+      "quote": "\"To evaluate the efficacy of Superpower Glass, an artificial intelligence-driven wearable behavioral intervention\""
+    },
+    "review": {
+      "status": "-",
+      "date": null,
+      "source": "bundle",
+      "basis": "no IRB/ethics approval, exemption, or FDA decision for this study stated in the bundle",
+      "quote": "",
+      "outcome": null
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2016-11-01",
+      "source": "PubMed 30907929",
+      "basis": "first participant enrolled",
+      "quote": "\"The first participant was enrolled on November 1, 2016\""
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2018-04-11",
+      "source": "PubMed 30907929",
+      "basis": "last appointment completed",
+      "quote": "\"the last appointment was completed on April 11, 2018\""
+    },
+    "reassess": {
+      "status": "D",
+      "date": "2019-09-04",
+      "source": "registry NCT04049981",
+      "basis": "follow-on study of the same tool started after evaluation ended",
+      "quote": "\"Investigation of Mechanisms of Action in Superpower Glass | start 2019-09-04 (ACTUAL)\"",
+      "kind": "continue",
+      "scope": "same site"
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "No dated governance/IRB decision was present in the bundle. The reassessment is inferred from a later follow-on registry record for Superpower Glass."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 3780,
+    "output_tokens": 1365
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "PAPER G40_031 (PubMed abstract)",
+      "basis": "The evaluated AI software was already a deployed commercial tool, so build/validation had to precede this study, but the bundle does not state when.",
+      "quote": "\"a commercial AI software solution was integrated into clinical workflow\""
+    },
+    "review": {
+      "status": "D",
+      "date": "2019-07-26",
+      "source": "FDA 510(k) candidates",
+      "basis": "FDA substantially equivalent decision for the AI-Rad Companion pulmonary module, which predates the study start and supports use in this evaluation.",
+      "quote": "\"K183271 AI-Rad Companion (Pulmonary) | Siemens Medical Solutions USA, Inc. | received 2018-11-23 | decision 2019-07-26 Substantially Equivalent\"",
+      "outcome": "approved"
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2021-01-19",
+      "source": "PAPER G40_031 (PubMed abstract)",
+      "basis": "First scan inclusion / study start date stated in the abstract.",
+      "quote": "\"patients ... who underwent out-patient chest CT between January 19, 2021, and January 28, 2021, were included\""
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2021-01-28",
+      "source": "PAPER G40_031 (PubMed abstract)",
+      "basis": "Last study inclusion date stated in the abstract.",
+      "quote": "\"between January 19, 2021, and January 28, 2021\""
+    },
+    "reassess": {
+      "status": "D",
+      "date": "2022-08-11",
+      "source": "FDA 510(k) candidates",
+      "basis": "Later public record after the study end showing a new FDA decision for the same AI-Rad Companion pulmonary tool family, indicating revision/continuation of the product.",
+      "quote": "\"K213713 AI-Rad Companion (Pulmonary) | Siemens Healthcare GmbH | received 2021-11-24 | decision 2022-08-11 Substantially Equivalent\"",
+      "kind": "revise",
+      "scope": "product/vendor"
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "The abstract does not name the exact FDA-cleared module. Review and reassess are anchored to the pulmonary AI-Rad Companion listing as the closest explicit match in the bundle."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 4187,
+    "output_tokens": 2651
+  }
+}

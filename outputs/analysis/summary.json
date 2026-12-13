@@ -1,0 +1,187 @@
+{
+  "observability": [
+    {
+      "event": "develop_validate",
+      "present_D_or_u": 29,
+      "dated_D": 2,
+      "no_evidence": 0,
+      "n": 29,
+      "share_present": 1.0,
+      "share_dated": 0.069
+    },
+    {
+      "event": "review",
+      "present_D_or_u": 26,
+      "dated_D": 7,
+      "no_evidence": 3,
+      "n": 29,
+      "share_present": 0.897,
+      "share_dated": 0.241
+    },
+    {
+      "event": "deploy_start",
+      "present_D_or_u": 29,
+      "dated_D": 26,
+      "no_evidence": 0,
+      "n": 29,
+      "share_present": 1.0,
+      "share_dated": 0.897
+    },
+    {
+      "event": "evaluation_end",
+      "present_D_or_u": 29,
+      "dated_D": 26,
+      "no_evidence": 0,
+      "n": 29,
+      "share_present": 1.0,
+      "share_dated": 0.897
+    },
+    {
+      "event": "disseminate",
+      "present_D_or_u": 29,
+      "dated_D": 29,
+      "no_evidence": 0,
+      "n": 29,
+      "share_present": 1.0,
+      "share_dated": 1.0
+    },
+    {
+      "event": "reassess",
+      "present_D_or_u": 17,
+      "dated_D": 10,
+      "no_evidence": 12,
+      "n": 29,
+      "share_present": 0.586,
+      "share_dated": 0.345
+    }
+  ],
+  "expression": [
+    {
+      "indicator": "T1",
+      "query_runs_unmodified": "yes",
+      "reference_cycles_with_value": "2/29",
+      "pipeline_run1_cycles_with_value": "1/29"
+    },
+    {
+      "indicator": "T2",
+      "query_runs_unmodified": "yes",
+      "reference_cycles_with_value": "26/29",
+      "pipeline_run1_cycles_with_value": "26/29"
+    },
+    {
+      "indicator": "T3",
+      "query_runs_unmodified": "yes",
+      "reference_cycles_with_value": "26/29",
+      "pipeline_run1_cycles_with_value": "26/29"
+    },
+    {
+      "indicator": "T4",
+      "query_runs_unmodified": "yes",
+      "reference_cycles_with_value": "25/29",
+      "pipeline_run1_cycles_with_value": "25/29"
+    },
+    {
+      "indicator": "C1",
+      "query_runs_unmodified": "yes",
+      "reference_cycles_with_value": "17/29",
+      "pipeline_run1_cycles_with_value": "14/29"
+    },
+    {
+      "indicator": "R1",
+      "query_runs_unmodified": "yes",
+      "reference_cycles_with_value": "n/a (design tier not part of the verification tab)",
+      "pipeline_run1_cycles_with_value": "29/29"
+    },
+    {
+      "indicator": "S1",
+      "query_runs_unmodified": "yes",
+      "reference_cycles_with_value": "17/29",
+      "pipeline_run1_cycles_with_value": "14/29"
+    }
+  ],
+  "representation": {
+    "reference_events_present": 159,
+    "extension_queue_items_manual": 6,
+    "extension_queue_items_pipeline_runs": {
+      "1": 1,
+      "2": 1,
+      "3": 0
+    }
+  },
+  "validity_tests": [
+    {
+      "hypothesis": "H1a: T3 (days) by trial completed (completed - not)",
+      "predicted_direction": "negative (shorter T3 with completed cycles)",
+      "n": 25,
+      "n_group1": 22,
+      "estimate": 66.5,
+      "bootstrap_95CI": [
+        -142.5,
+        415.0
+      ]
+    },
+    {
+      "hypothesis": "H1b: T3 (days) by results posted on registry (posted - not)",
+      "predicted_direction": "negative",
+      "n": 25,
+      "n_group1": 5,
+      "estimate": 40.0,
+      "bootstrap_95CI": [
+        -258.0,
+        404.0
+      ]
+    },
+    {
+      "hypothesis": "H2: C1=yes vs not, share of trials completed (risk difference)",
+      "predicted_direction": "positive",
+      "n": 25,
+      "n_group1": 16,
+      "estimate": 0.16,
+      "bootstrap_95CI": [
+        -0.118,
+        0.5
+      ]
+    },
+    {
+      "hypothesis": "H3: S1=yes vs not, share with an FDA record for the tool (risk difference)",
+      "predicted_direction": "positive",
+      "n": 29,
+      "n_group1": 17,
+      "estimate": 0.27,
+      "bootstrap_95CI": [
+        -0.019,
+        0.547
+      ]
+    }
+  ],
+  "outcome_counts": {
+    "registry_status": {
+      "COMPLETED": 22,
+      "UNKNOWN": 2,
+      "no registry": 4,
+      "TERMINATED": 1
+    },
+    "O1_trial_completed": {
+      "1": 22,
+      "0": 3,
+      "null": 4
+    },
+    "O2_results_posted_on_registry": {
+      "1": 5,
+      "0": 20,
+      "null": 4
+    },
+    "O3_FDA_record_for_tool": {
+      "0": 22,
+      "1": 7
+    },
+    "C1": {
+      "unknown": 12,
+      "yes": 17
+    },
+    "S1": {
+      "unknown": 12,
+      "yes": 17
+    }
+  }
+}

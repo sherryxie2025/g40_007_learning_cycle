@@ -1,0 +1,199 @@
+{
+  "paper_id": "G40_008",
+  "title": "Artificial intelligence application versus physical therapist for squat evaluation: a rand",
+  "tool": "Kaia Health app (computer-vision motion coach)",
+  "search_terms": [
+    "Kaia Health",
+    "Kaia app",
+    "Kaia Health app"
+  ],
+  "pubmed_title_match": 1.0,
+  "pubmed": {
+    "pmid": "34518568",
+    "title": "Artificial intelligence application versus physical therapist for squat evaluation: a randomized controlled trial.",
+    "journal": "Scientific reports",
+    "abstract": "Artificial intelligence technology is becoming more prevalent in health care as a tool to improve practice patterns and patient outcomes. This study assessed ability of a commercialized artificial intelligence (AI) mobile application to identify and improve bodyweight squat form in adult participants when compared to a physical therapist (PT). Participants randomized to AI group (n = 15) performed 3 squat sets: 10 unassisted control squats, 10 squats with performance feedback from AI, and 10 additional unassisted test squats. Participants randomized to PT group (n = 15) also performed 3 identical sets, but instead received performance feedback from PT. AI group intervention did not differ from PT group (log ratio of two odds ratios =  - 0.462, 95% confidence interval (CI) (- 1.394, 0.471), p = 0.332). AI ability to identify a correct squat generated sensitivity 0.840 (95% CI (0.753, 0.901)), specificity 0.276 (95% CI (0.191, 0.382)), PPV 0.549 (95% CI (0.423, 0.669)), NPV 0.623 (95% CI (0.436, 0.780)), and accuracy 0.565 95% CI (0.477, 0.649)). There was no statistically significant association between group allocation and improved squat performance. Current AI had satisfactory ability to identify correct squat form and limited ability to identify incorrect squat form, which reduced diagnostic capabilities.Trial Registration NCT04624594, 12/11/2020, retrospectively registered.",
+    "article_date_electronic": "2021-09-13",
+    "journal_issue_date": "2021-09-13",
+    "history": {
+      "received": "2021-06-01",
+      "accepted": "2021-08-18",
+      "entrez": "2021-09-14",
+      "pubmed": "2021-09-15"
+    },
+    "doi": "10.1038/s41598-021-97343-y",
+    "pmcid": "PMC8437936",
+    "databank_ids": [
+      "NCT04624594"
+    ],
+    "crossref_online": [
+      "2021-09-13",
+      "published-online"
+    ]
+  },
+  "fulltext_note": "PMC8437936: open-access full text",
+  "fulltext_snippets": [
+    "[Study design] The local institutional review board approved the study, and all participants provided written informed consent.",
+    "[Study design] Trial number NCT04624594 retrospectively registered on 12/11/2020 (See Supplementary Files 1 and 2).",
+    "[Participants] Person-to-person recruitment and flyers were used in October 2019.",
+    "[Ethics approval] Columbia University institutional review board approved study protocol AAAS7301 on October 15, 2019, which was performed in accordance with the standards defined in the 1964 Declaration of Helsinki.",
+    "[Acknowledgements] Thank you to Kaia Health for providing the Motion Coach application (December 2019 version) used in this study."
+  ],
+  "registries": [
+    {
+      "nct": "NCT04624594",
+      "brief_title": "AI Mobile Application Versus HCP for Bodyweight Squats",
+      "first_submitted": "2020-11-05",
+      "first_posted": "2020-11-12",
+      "start": "2019-10-15",
+      "start_type": "ACTUAL",
+      "primary_completion": "2019-12-30",
+      "primary_completion_type": "ACTUAL",
+      "completion": "2019-12-30",
+      "completion_type": "ACTUAL",
+      "overall_status": "COMPLETED",
+      "study_type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "intervention_model": "PARALLEL",
+      "sponsor": "Columbia University",
+      "interventions": [
+        "Artificial Intelligence Feedback",
+        "Physical Therapist Feedback"
+      ],
+      "description_snippets": [
+        "This study is a blinded randomized controlled trial comparing the ability of the digital coach (n=15) and a Physical Therapist (PT) human coach (n=15) to improve bodyweight squat form in 30 able-bodied volunteers age 20 - 35.",
+        "This project is important to validate the digital coach compared to a PT human coach in a small population using a bodyweight squat for its wide applicability to daily movement patterns."
+      ],
+      "role": "listed for this paper"
+    }
+  ],
+  "followon_registry_candidates": [
+    {
+      "nct": "NCT04299165",
+      "title": "Smartphone-App as Maintenance Program in COPD",
+      "start": "2019-08-09",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "Kaia Health Software"
+    },
+    {
+      "nct": "NCT04457843",
+      "title": "The Mobile COPD Status Test (mCST)",
+      "start": "2020-08-21",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "Schön Klinik Berchtesgadener Land"
+    },
+    {
+      "nct": "NCT04411108",
+      "title": "Motion Coaching Technology for Physical Therapy in Low Back Pain.",
+      "start": "2020-10-20",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "Kaia Health Software"
+    },
+    {
+      "nct": "NCT04290078",
+      "title": "The Kaia Back Pain Intervention for Self-management of Low Back Pain",
+      "start": "2020-12-01",
+      "start_type": "ACTUAL",
+      "status": "UNKNOWN",
+      "sponsor": "Kaia Health Software"
+    },
+    {
+      "nct": "NCT04615377",
+      "title": "The Kaia Hip and Knee Pain Intervention for Self-management of the Pain in Patients With Osteoarthritis.",
+      "start": "2021-01-07",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "Kaia Health Software"
+    }
+  ],
+  "fda_510k_candidates": [],
+  "later_paper_candidates": [
+    {
+      "pmid": "32547175",
+      "pmcid": "PMC7246313",
+      "title": "Less Pain, Better Sleep? The Effect of a Multidisciplinary Back Pain App on Sleep Quality in Individuals Suffering from Back Pain - a Secondary Analysis of App User Data.",
+      "first_publication_date": "2020-05-20",
+      "abstract_start": " Purpose Mobile health solutions are finding their way into health systems. The Kaia ﻿app has been shown to be able to reduce back pain in two studies. Since pain often comes along with disturbed sleep and both symptoms are strongly related we investigated whether the Kaia ﻿app training is associated with improved sleep quality. Methods User data of individuals with back pain were collected in two app versions (cohor"
+    },
+    {
+      "pmid": "32742066",
+      "pmcid": "PMC7382776",
+      "title": "Evaluation of mHealth Applications Related to Cardiovascular Diseases: a Systematic Review.",
+      "first_publication_date": "2020-06-01",
+      "abstract_start": " Introduction Currently, with the widespread penetration of mobile devices with Internet access, including smartphones, they can allow specific and/or complementary activities in the health field as well as in other commercial sectors. Aim This systematic review examined the impact of mHealth-based for cardiovascular research. The specific aims of the systematic review are to (1) classification of the studies accordi"
+    },
+    {
+      "pmid": "32653025",
+      "pmcid": "PMC7353698",
+      "title": "Impact of a smartphone application (KAIA COPD app) in combination with Activity Monitoring as a maintenance prOgram following PUlmonary Rehabilitation in COPD: the protocol for the AMOPUR Study, an international, multicenter, parallel group, randomized, controlled study.",
+      "first_publication_date": "2020-07-11",
+      "abstract_start": " Background Increasing physical activity (PA) is considered to be an important factor for the efficient management of chronic obstructive pulmonary disease (COPD). Successful methods required to achieve improvements in PA following pulmonary rehabilitation (PR), however, are rarely reported. Therefore, we will conduct this trial to evaluate the effectiveness of using a COPD management program delivered to the patient"
+    },
+    {
+      "pmid": "32664901",
+      "pmcid": "PMC7362543",
+      "title": "All-cause mortality in patients with long-term opioid therapy compared with non-opioid analgesics for chronic non-cancer pain: a database study.",
+      "first_publication_date": "2020-07-15",
+      "abstract_start": " Background Hitherto only studies with selected populations have found an increased all-cause mortality of some selected opioids compared to selected non-opioids for chronic non-cancer pain (CNCP). We have examined the all-cause mortality for CNCP associated with all established opioids compared to non-opioid analgesic therapy (anticonvulsants, antidepressants, dipyrone, non-steroidal agents). Methods The study used "
+    },
+    {
+      "pmid": "32765057",
+      "pmcid": "PMC7381830",
+      "title": "Digital Treatment of Back Pain versus Standard of Care: The Cluster-Randomized Controlled Trial, Rise-uP.",
+      "first_publication_date": "2020-07-17",
+      "abstract_start": " Purpose Non-specific low back pain (NLBP) causes an enormous burden to patients and tremendous costs for health care systems worldwide. Frequently, treatments are not oriented to existing guidelines. In the future, digital elements may be promising tools to support guideline-oriented treatment in a broader range of patients. The cluster-randomized controlled \"Rise-uP\" trial aims to support a General Practitioner (GP"
+    },
+    {
+      "pmid": "33163641",
+      "pmcid": "PMC7610227",
+      "title": "Effects of educational program based on Precede-Proceed model in promoting low back pain behaviors (EPPLBP) in health care workers Shahid Beheshti University of medical sciences: randomized trial.",
+      "first_publication_date": "2020-10-23",
+      "abstract_start": "The PRECEDE-PROCEED model is an adaptable planning model that could be served in public health issues. The purpose of this study is to investigate the effects of an educational program based on Precede-Proceed model on promoting Low Back Pain (LBP) behaviors among health care workers (HCWs). This Double-blinded randomized trial study was conducted on 112 from 120 HCWs aged from 30 to 55 years The eligible HCWs were r"
+    },
+    {
+      "pmid": "33112255",
+      "pmcid": "PMC7657727",
+      "title": "Attitudes and Expectations of Health Care Professionals Toward App-Based Therapy in Patients with Osteoarthritis of the Hip or Knee: Questionnaire Study.",
+      "first_publication_date": "2020-10-28",
+      "abstract_start": " Background The use of mobile health (mHealth) apps is becoming increasingly widespread. However, little is known about the attitudes, expectations, and basic acceptance of health care professionals toward such treatment options. As physical activity and behavior modification are crucial in osteoarthritis management, app-based therapy could be particularly useful for the self-management of this condition. Objective T"
+    },
+    {
+      "pmid": "33167300",
+      "pmcid": "PMC7694405",
+      "title": "Mobile Application-Based Interventions for Chronic Pain Patients: A Systematic Review and Meta-Analysis of Effectiveness.",
+      "first_publication_date": "2020-11-05",
+      "abstract_start": "Chronic pain is one of the major causes of disability in the general population. Even though there are effective treatment options available for reducing symptoms, these treatments often do not have consistent lasting effects. As the usage of mobile devices has increased enormously during the last few years, mobile application-based treatment options are widespread. Such app-based programs are not yet empirically pro"
+    },
+    {
+      "pmid": "33905171",
+      "pmcid": "PMC8046039",
+      "title": "The effectiveness of social media and in-person interventions for low back pain conditions in nursing personnel (SMILE).",
+      "first_publication_date": "2020-12-15",
+      "abstract_start": " Aim To compare two educational approaches to reduce low back pain in nurses. Design A community randomized controlled clinical trial. Methods Data were collected with two interventions and a control arm between August 2018 and January 2019. Participants were recruited from three hospitals. Hospital 1 received an in-person educational programme, Hospital 2 received via the website and Hospital 3 received nothing. Sta"
+    },
+    {
+      "pmid": "33346739",
+      "pmcid": "PMC7781802",
+      "title": "Accuracy of Monocular Two-Dimensional Pose Estimation Compared With a Reference Standard for Kinematic Multiview Analysis: Validation Study.",
+      "first_publication_date": "2020-12-21",
+      "abstract_start": " Background Expensive optoelectronic systems, considered the gold standard, require a laboratory environment and the attachment of markers, and they are therefore rarely used in everyday clinical practice. Two-dimensional (2D) human pose estimations for clinical purposes allow kinematic analyses to be carried out via a camera-based smartphone app. Since clinical specialists highly depend on the validity of informatio"
+    },
+    {
+      "pmid": null,
+      "pmcid": "PMC8640299",
+      "title": "Lifestyle Medicine 2021 Annual Conference Research Abstracts",
+      "first_publication_date": "2021-01-01",
+      "abstract_start": ""
+    },
+    {
+      "pmid": "33796334",
+      "pmcid": "PMC7970225",
+      "title": "Smartphone-guided secondary prevention for patients with coronary artery disease.",
+      "first_publication_date": "2021-01-01",
+      "abstract_start": " Introduction Coronary artery disease (CAD) is the leading cause of death worldwide. Lifestyle change is a crucial part of secondary prevention. Only 30% of CAD patients follow the corresponding guideline recommendations. The widespread adoption of smartphones offers the opportunity to integrate secondary prevention into the daily routine of CAD patients. Methods We developed an app to integrate secondary prevention "
+    }
+  ]
+}

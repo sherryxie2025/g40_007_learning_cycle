@@ -1,0 +1,174 @@
+{
+  "paper_id": "G40_053",
+  "title": "Deep Learning Computer-aided Polyp Detection Reduces Adenoma Miss Rate: A United States Mu",
+  "tool": "EndoScreener (Shanghai Wision AI)",
+  "search_terms": [
+    "EndoScreener",
+    "Wision AI",
+    "Shanghai Wision AI"
+  ],
+  "pubmed_title_match": 1.0,
+  "pubmed": {
+    "pmid": "34530161",
+    "title": "Deep Learning Computer-aided Polyp Detection Reduces Adenoma Miss Rate: A United States Multi-center Randomized Tandem Colonoscopy Study (CADeT-CS Trial).",
+    "journal": "Clinical gastroenterology and hepatology : the official clinical practice journal of the American Gastroenterological Association",
+    "abstract": "BACKGROUND & AIMS: Artificial intelligence-based computer-aided polyp detection (CADe) systems are intended to address the issue of missed polyps during colonoscopy. The effect of CADe during screening and surveillance colonoscopy has not previously been studied in a United States (U.S.) population. METHODS: We conducted a prospective, multi-center, single-blind randomized tandem colonoscopy study to evaluate a deep-learning based CADe system (EndoScreener, Shanghai Wision AI, China). Patients were enrolled across 4 U.S. academic medical centers from 2019 through 2020. Patients presenting for colorectal cancer screening or surveillance were randomized to CADe colonoscopy first or high-definition white light (HDWL) colonoscopy first, followed immediately by the other procedure in tandem fashion by the same endoscopist. The primary outcome was adenoma miss rate (AMR), and secondary outcomes included sessile serrated lesion (SSL) miss rate and adenomas per colonoscopy (APC). RESULTS: A total of 232 patients entered the study, with 116 patients randomized to undergo CADe colonoscopy first and 116 patients randomized to undergo HDWL colonoscopy first. After the exclusion of 9 patients, the study cohort included 223 patients. AMR was lower in the CADe-first group compared with the HDWL-first group (20.12% [34/169] vs 31.25% [45/144]; odds ratio [OR], 1.8048; 95% confidence interval [CI], 1.0780-3.0217; P = .0247). SSL miss rate was lower in the CADe-first group (7.14% [1/14]) vs the HDWL-first group (42.11% [8/19]; P = .0482). First-pass APC was higher in the CADe-first group (1.19 [standard deviation (SD), 2.03] vs 0.90 [SD, 1.55]; P = .0323). First-pass ADR was 50.44% in the CADe-first group and 43.64 % in the HDWL-first group (P = .3091). CONCLUSION: In this U.S. multicenter tandem colonoscopy randomized controlled trial, we demonstrate a decrease in AMR and SSL miss rate and an increase in first-pass APC with the use of a CADe-system when compared with HDWL colonoscopy alone.",
+    "article_date_electronic": "2021-09-14",
+    "journal_issue_date": "2022-07",
+    "history": {
+      "received": "2021-07-20",
+      "revised": "2021-09-02",
+      "accepted": "2021-09-05",
+      "pubmed": "2021-09-17",
+      "entrez": "2021-09-16"
+    },
+    "doi": "10.1016/j.cgh.2021.09.009",
+    "pmcid": null,
+    "databank_ids": [
+      "NCT03925337"
+    ],
+    "crossref_online": null
+  },
+  "fulltext_note": "no PMCID",
+  "fulltext_snippets": [],
+  "registries": [
+    {
+      "nct": "NCT03925337",
+      "brief_title": "Computer Aided Detection of Polyps in the Colon",
+      "first_submitted": "2019-04-20",
+      "first_posted": "2019-04-24",
+      "start": "2019-05-07",
+      "start_type": "ACTUAL",
+      "primary_completion": "2020-11-24",
+      "primary_completion_type": "ACTUAL",
+      "completion": "2021-05-12",
+      "completion_type": "ACTUAL",
+      "overall_status": "COMPLETED",
+      "study_type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "intervention_model": "PARALLEL",
+      "sponsor": "Beth Israel Deaconess Medical Center",
+      "interventions": [
+        "Computer Aided Diagnostic Software"
+      ],
+      "description_snippets": [
+        "The research software used in this study was programmed by a company in Shanghai, which develops artificial intelligence software for computer aided diagnostics.",
+        "The research software was developed using a large repository (database or databases) of polyp images where expert colonoscopists outlined polyps and suspicious lesions.",
+        "The software was subsequently developed and validated using several databases of images and video to operate in near real-time or within minutes of photographing the tissue.",
+        "Enrollment of study patients will cease when approximately 250 patients have been enrolled.",
+        "Study Design- Design will be a multi-center, prospective, unblinded randomized control trial.",
+        "Standard Clinical Procedure Typically, intravenous sedation using a combination of benzodiazepine and narcotic medications (with or without propofol under the supervision of a trained anesthesiologist) are used for colonoscopy.",
+        "Continuous pulse oximetry and blood pressure monitoring is used throughout the procedure.",
+        "During the standard clinical procedural protocol and for the study period, colonoscopists will have the benefit of a second monitor that will project the polyp detection algorithm in real-time over the video output of the colonoscopy.",
+        "Data Analysis - Normally distributed continuous variables will be summarized using means and standard deviations while non-normally distributed continuous variables will be summarized using medians and ranges."
+      ],
+      "role": "listed for this paper"
+    }
+  ],
+  "followon_registry_candidates": [
+    {
+      "nct": "NCT06345105",
+      "title": "Prospective Evalulation of Artificial Intelligence-assisted Monitoring of Effective Withdrawal Time Versus Standard Withdrawal Time on Adenoma Detected Per Colonoscopy",
+      "start": "2023-11-01",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "The University of Hong Kong"
+    }
+  ],
+  "fda_510k_candidates": [
+    {
+      "k_number": "K211326",
+      "decision_date": "2021-11-19",
+      "date_received": "2021-04-30",
+      "device_name": "EndoScreener",
+      "applicant": "Chengdu Wision Medical Device Co., Ltd.",
+      "decision": "Substantially Equivalent"
+    }
+  ],
+  "later_paper_candidates": [
+    {
+      "pmid": "31445040",
+      "pmcid": null,
+      "title": "Real-time automated diagnosis of precancerous lesions and early esophageal squamous cell carcinoma using a deep learning model (with videos).",
+      "first_publication_date": "2019-08-21",
+      "abstract_start": " Background and aims We developed a system for computer-assisted diagnosis (CAD) for real-time automated diagnosis of precancerous lesions and early esophageal squamous cell carcinomas (ESCCs) to assist the diagnosis of esophageal cancer. Methods A total of 6473 narrow-band imaging (NBI) images, including precancerous lesions, early ESCCs, and noncancerous lesions, were used to train the CAD system. We validated the "
+    },
+    {
+      "pmid": "32258840",
+      "pmcid": "PMC7125397",
+      "title": "Introducing computer-aided detection to the endoscopy suite.",
+      "first_publication_date": "2020-02-14",
+      "abstract_start": ""
+    },
+    {
+      "pmid": "32315365",
+      "pmcid": "PMC7173785",
+      "title": "Computer aided detection for laterally spreading tumors and sessile serrated adenomas during colonoscopy.",
+      "first_publication_date": "2020-04-21",
+      "abstract_start": " Background Evidence has shown that deep learning computer aided detection (CADe) system achieved high overall detection accuracy for polyp detection during colonoscopy. Aim The detection performance of CADe system on non-polypoid laterally spreading tumors (LSTs) and sessile serrated adenomas/polyps (SSA/Ps), with higher risk for malignancy transformation and miss rate, has not been exclusively investigated. Methods"
+    },
+    {
+      "pmid": "32486374",
+      "pmcid": "PMC7356873",
+      "title": "Frontiers of Robotic Colonoscopy: A Comprehensive Review of Robotic Colonoscopes and Technologies.",
+      "first_publication_date": "2020-05-31",
+      "abstract_start": "Flexible colonoscopy remains the prime mean of screening for colorectal cancer (CRC) and the gold standard of all population-based screening pathways around the world. Almost 60% of CRC deaths could be prevented with screening. However, colonoscopy attendance rates are affected by discomfort, fear of pain and embarrassment or loss of control during the procedure. Moreover, the emergence and global thread of new commu"
+    },
+    {
+      "pmid": "33015341",
+      "pmcid": "PMC7508643",
+      "title": "Physician sentiment toward artificial intelligence (AI) in colonoscopic practice: a survey of US gastroenterologists.",
+      "first_publication_date": "2020-09-22",
+      "abstract_start": " Background and study aims  Early studies have shown that artificial intelligence (AI) has the potential to augment the performance of gastroenterologists during endoscopy. Our aim was to determine how gastroenterologists view the potential role of AI in gastrointestinal endoscopy.  Methods   In this cross-sectional study, an online survey was sent to US gastroenterologists. The survey included questions about physic"
+    },
+    {
+      "pmid": "33132644",
+      "pmcid": "PMC7584058",
+      "title": "Use of artificial intelligence in improving adenoma detection rate during colonoscopy: Might both endoscopists and pathologists be further helped.",
+      "first_publication_date": "2020-10-01",
+      "abstract_start": "Colonoscopy remains the standard strategy for screening for colorectal cancer around the world due to its efficacy in both detecting adenomatous or pre-cancerous lesions and the capacity to remove them intra-procedurally. Computer-aided detection and diagnosis (CAD), thanks to the brand new developed innovations of artificial intelligence, and especially deep-learning techniques, leads to a promising solution to huma"
+    },
+    {
+      "pmid": "33088155",
+      "pmcid": "PMC7545398",
+      "title": "Artificial intelligence technologies for the detection of colorectal lesions: The future is now.",
+      "first_publication_date": "2020-10-01",
+      "abstract_start": "Several studies have shown a significant adenoma miss rate up to 35% during screening colonoscopy, especially in patients with diminutive adenomas. The use of artificial intelligence (AI) in colonoscopy has been gaining popularity by helping endoscopists in polyp detection, with the aim to increase their adenoma detection rate (ADR) and polyp detection rate (PDR) in order to reduce the incidence of interval cancers. "
+    },
+    {
+      "pmid": "33043826",
+      "pmcid": "PMC8939488",
+      "title": "<b>UEG</b> Week 2020 Poster Presentations.",
+      "first_publication_date": "2020-10-01",
+      "abstract_start": ""
+    },
+    {
+      "pmid": "33043112",
+      "pmcid": "PMC7541193",
+      "title": "Training a computer-aided polyp detection system to detect sessile serrated adenomas using public domain colonoscopy videos.",
+      "first_publication_date": "2020-10-07",
+      "abstract_start": " Background   Colorectal cancer (CRC) is a major public health burden worldwide, and colonoscopy is the most commonly used CRC screening tool. Still, there is variability in adenoma detection rate (ADR) among endoscopists. Recent studies have reported improved ADR using deep learning models trained on videos curated largely from private in-house datasets. Few have focused on the detection of sessile serrated adenomas"
+    },
+    {
+      "pmid": "33294821",
+      "pmcid": "PMC7691740",
+      "title": "Real-time computer aided colonoscopy versus standard colonoscopy for improving adenoma detection rate: A meta-analysis of randomized-controlled trials.",
+      "first_publication_date": "2020-11-21",
+      "abstract_start": " Background Recent prospective randomized controlled trials have evaluated deep convolutional neural network (CNN) based computer aided detection (CADe) of lesions in real-time colonoscopy. We conducted this meta-analysis to compare the adenoma detection rate (ADR) of deep CNN based CADe assisted colonoscopy to standard colonoscopy (SC) from randomized controlled trials (RCTs). Methods Multiple databases were searche"
+    },
+    {
+      "pmid": "33371110",
+      "pmcid": "PMC7748207",
+      "title": "Adenoma detection rate is not influenced by the time of day in computer-aided detection colonoscopy.",
+      "first_publication_date": "2020-12-01",
+      "abstract_start": " Abstract Because of endoscopist fatigue, the time of colonoscopy have been shown to influence adenoma detection rate (ADR). Computer-aided detection (CADe) provides simultaneous visual alerts on polyps during colonoscopy and thus to increase adenoma detection rate. This is attributable to the strengthening of endoscopists diagnostic level and alleviation of fatigue. The aim of the study was to investigate whether CA"
+    },
+    {
+      "pmid": "33384546",
+      "pmcid": "PMC7754556",
+      "title": "Artificial intelligence-aided colonoscopy: Recent developments and future perspectives.",
+      "first_publication_date": "2020-12-01",
+      "abstract_start": "Artificial intelligence (AI) systems, especially after the successful application of Convolutional Neural Networks, are revolutionizing modern medicine. Gastrointestinal Endoscopy has shown to be a fertile terrain for the development of AI systems aiming to aid endoscopists in various aspects of their daily activity. Lesion detection can be one of the two main aspects in which AI can increase diagnostic yield and abi"
+    }
+  ]
+}

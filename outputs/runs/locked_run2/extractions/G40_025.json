@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "PubMed abstract",
+      "basis": "ANN-guided titration implies a prebuilt/validated model",
+      "quote": "application of an artificial neural network (ANN) to CPAP titration"
+    },
+    "review": {
+      "status": "-",
+      "date": null,
+      "source": "bundle",
+      "basis": "No IRB/ethics/governance or FDA decision stated",
+      "quote": "",
+      "outcome": null
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2007-05",
+      "source": "registry NCT00497640",
+      "basis": "ACTUAL registry start date for the randomized study",
+      "quote": "CPAP Titration Using an Artificial Neural Network: A Randomized Controlled Study | start 2007-05 (ACTUAL)"
+    },
+    "evaluation_end": {
+      "status": "u",
+      "date": null,
+      "source": "PubMed abstract",
+      "basis": "study results reported but no completion/end date stated",
+      "quote": "RESULTS: Patients in the ANN-guided CPAP titration arm were able to achieve optimal CPAP at a shorter time interval compared to the conventional group"
+    },
+    "reassess": {
+      "status": "D",
+      "date": "2011-01",
+      "source": "registry candidate NCT01286636",
+      "basis": "later follow-on study start; treated as continued use of the same ANN sleep-apnea tool",
+      "quote": "Artificial Neural Network Directed Therapy of Severe Obstructive Sleep Apnea | start 2011-01 (None)",
+      "kind": "continue",
+      "scope": "same site"
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "No explicit ethics approval or evaluation end date is in the bundle. Reassessment is inferred from the later registry candidate title and same institution; the exact relationship to the CPAP pressure predictor is not explicitly stated."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 3850,
+    "output_tokens": 3182
+  }
+}

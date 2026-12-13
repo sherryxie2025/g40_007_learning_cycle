@@ -1,0 +1,339 @@
+event_id,cycle_id,event_type,candidate_rank,status,date_point,date_lo,date_hi,precision,outcome,source_id,source_kind,date_basis,evidence
+G40_001:develop_validate:1,G40_001,develop_validate,1,u,,,,,,paper abstract,paper,"AI tool was used in this trial, so it must have been built/validated beforehand, but no build/validation date is stated","For the AI-CBT-CP group, patient feedback via daily IVR calls was used by the AI engine to make weekly recommendations"
+G40_001:review:1,G40_001,review,1,-,,,,,,none in bundle,paper,No IRB/ethics/governance approval date or FDA authorization/clearance for this study is stated in the bundle,
+G40_001:deploy_start:1,G40_001,deploy_start,1,D,2017-07-24,2017-07-24,2017-07-24,day,,registry NCT02464449,registry,actual study start date,start 2017-07-24 (ACTUAL)
+G40_001:evaluation_end:1,G40_001,evaluation_end,1,D,2020-04-09,2020-04-09,2020-04-09,day,,paper abstract,paper,end of recruitment and data collection period,"recruitment and data collection from July 11, 2017-April 9, 2020"
+G40_001:reassess:1,G40_001,reassess,1,-,,,,,,none in bundle,paper,"No dated public record after evaluation end shows revision, continued use, or retirement of this same tool",
+G40_001:deploy_start:2,G40_001,deploy_start,2,D,2017-07-24,2017-07-24,2017-07-24,day,,NCT02464449,registry,registry start date (ACTUAL),
+G40_001:evaluation_end:2,G40_001,evaluation_end,2,D,2020-04-30,2020-04-30,2020-04-30,day,,NCT02464449,registry,registry primary completion (ACTUAL),
+G40_001:register:1,G40_001,register,1,D,2015-05-29,2015-05-29,2015-05-29,day,,NCT02464449,registry,registry First Submitted,
+G40_001:register:2,G40_001,register,2,D,2015-06-08,2015-06-08,2015-06-08,day,,NCT02464449,registry,registry First Posted,
+G40_001:disseminate:1,G40_001,disseminate,1,D,2022-08-08,2022-08-08,2022-08-08,day,,PubMed 35939288,paper,PubMed Entrez date (first appearance online in PubMed),
+G40_001:disseminate:2,G40_001,disseminate,2,D,2022-09-01,2022-09-01,2022-09-01,day,,PubMed 35939288,paper,journal issue date,
+G40_004:develop_validate:1,G40_004,develop_validate,1,u,,,,,,registry NCT02734875,registry,tool necessarily pre-existed the stepped-wedge deployment,This stepped wedge randomized intervention will apply machine learning algorithms in an electronic health record system to identify primary care patients with non-valvular atrial fibrillation (AF) who are at high risk of stroke and not on anticoagulation therapy.
+G40_004:review:1,G40_004,review,1,-,,,,,,bundle,paper,no IRB/ethics/governance or FDA decision stated for this study,
+G40_004:deploy_start:1,G40_004,deploy_start,1,D,2016-05-16,2016-05-01,2016-05-31,month,,registry NCT02734875,registry,actual study start date,start 2016-05 (ACTUAL)
+G40_004:evaluation_end:1,G40_004,evaluation_end,1,D,2017-08-16,2017-08-01,2017-08-31,month,,registry NCT02734875,registry,actual primary completion date,primary completion 2017-08 (ACTUAL)
+G40_004:reassess:1,G40_004,reassess,1,-,,,,,,bundle,paper,no dated follow-on revision/continuation/retirement record for this tool after evaluation end,
+G40_004:deploy_start:2,G40_004,deploy_start,2,D,2016-05-16,2016-05-01,2016-05-31,month,,NCT02734875,registry,registry start date (ACTUAL),
+G40_004:evaluation_end:2,G40_004,evaluation_end,2,D,2017-08-16,2017-08-01,2017-08-31,month,,NCT02734875,registry,registry primary completion (ACTUAL),
+G40_004:register:1,G40_004,register,1,D,2016-04-06,2016-04-06,2016-04-06,day,,NCT02734875,registry,registry First Submitted,
+G40_004:register:2,G40_004,register,2,D,2016-04-12,2016-04-12,2016-04-12,day,,NCT02734875,registry,registry First Posted,
+G40_004:disseminate:1,G40_004,disseminate,1,D,2019-06-26,2019-06-26,2019-06-26,day,,PubMed 31243156,paper,first online publication (PubMed ArticleDate Electronic),
+G40_004:disseminate:2,G40_004,disseminate,2,D,2019-06-26,2019-06-26,2019-06-26,day,,Crossref 10.1136/bmjqs-2019-009367,paper,Crossref published-online,
+G40_004:disseminate:3,G40_004,disseminate,3,D,2019-06-28,2019-06-28,2019-06-28,day,,PubMed 31243156,paper,PubMed Entrez date (first appearance online in PubMed),
+G40_004:disseminate:4,G40_004,disseminate,4,D,2019-10-16,2019-10-01,2019-10-31,month,,PubMed 31243156,paper,journal issue date,
+G40_007:develop_validate:1,G40_007,develop_validate,1,u,,,,,,full text [Study intervention],paper,"AI tool was used in the RCT, so it must have been built and validated beforehand; no build/validation date is stated",Intervention was a quarterly A-GPS report to clinicians including relevant clinical information for asthma management from EHRs and machine learning-based prediction for risk of asthma exacerbation (AE).
+G40_007:review:1,G40_007,review,1,D,2016-07-08,2016-07-08,2016-07-08,day,approved,full text [Study design and subjects],paper,Mayo Clinic IRB approval date for this study,"This study (IRB number:15–004435) was approved by the Mayo Clinic Institutional Review Board (IRB) on July 8, 2016."
+G40_007:deploy_start:1,G40_007,deploy_start,1,D,2016-12-13,2016-12-13,2016-12-13,day,,full text [Study design and subjects],paper,study start date,"This study was designed as a single-center pragmatic RCT with a stratified randomization design for one year (Dec 13, 2016, to Dec 12, 2017) which assessed the effectiveness of A-GPS on asthma outcomes (Figs 1 and 2)."
+G40_007:evaluation_end:1,G40_007,evaluation_end,1,D,2017-12-12,2017-12-12,2017-12-12,day,,full text [Study design and subjects],paper,study end date,"This study was designed as a single-center pragmatic RCT with a stratified randomization design for one year (Dec 13, 2016, to Dec 12, 2017) which assessed the effectiveness of A-GPS on asthma outcomes (Figs 1 and 2)."
+G40_007:reassess:1,G40_007,reassess,1,-,,,,,,bundle,paper,"No dated public record in the bundle clearly showing A-GPS was revised, continued, or retired after the evaluation ended",
+G40_007:deploy_start:2,G40_007,deploy_start,2,D,2016-08-16,2016-08-01,2016-08-31,month,,NCT02865967,registry,registry start date (ACTUAL),
+G40_007:evaluation_end:2,G40_007,evaluation_end,2,D,2017-12-16,2017-12-01,2017-12-31,month,,NCT02865967,registry,registry primary completion (ACTUAL),
+G40_007:register:1,G40_007,register,1,D,2016-07-20,2016-07-20,2016-07-20,day,,NCT02865967,registry,registry First Submitted,
+G40_007:register:2,G40_007,register,2,D,2016-08-15,2016-08-15,2016-08-15,day,,NCT02865967,registry,registry First Posted,
+G40_007:disseminate:1,G40_007,disseminate,1,D,2021-08-02,2021-08-02,2021-08-02,day,,PubMed 34339438,paper,first online publication (PubMed ArticleDate Electronic),
+G40_007:disseminate:2,G40_007,disseminate,2,D,2021-08-02,2021-08-02,2021-08-02,day,,Crossref 10.1371/journal.pone.0255261,paper,Crossref published-online,
+G40_007:disseminate:3,G40_007,disseminate,3,D,2021-08-02,2021-08-02,2021-08-02,day,,PubMed 34339438,paper,PubMed Entrez date (first appearance online in PubMed),
+G40_007:disseminate:4,G40_007,disseminate,4,D,2021-07-02,2021-01-01,2021-12-31,year,,PubMed 34339438,paper,journal issue date,
+G40_008:develop_validate:1,G40_008,develop_validate,1,u,,,,,,PubMed abstract / full text,paper,commercialized AI tool was already built and validated before this trial,"""commercialized artificial intelligence (AI) mobile application"""
+G40_008:review:1,G40_008,review,1,D,2019-10-15,2019-10-15,2019-10-15,day,approved,full text [Ethics approval],paper,IRB approval for this study,"""Columbia University institutional review board approved study protocol AAAS7301 on October 15, 2019"""
+G40_008:deploy_start:1,G40_008,deploy_start,1,D,2019-10-15,2019-10-15,2019-10-15,day,,registry NCT04624594,registry,actual study start / enrollment start,"""start 2019-10-15 (ACTUAL)"""
+G40_008:evaluation_end:1,G40_008,evaluation_end,1,D,2019-12-30,2019-12-30,2019-12-30,day,,registry NCT04624594,registry,actual primary completion date,"""primary completion 2019-12-30 (ACTUAL)"""
+G40_008:reassess:1,G40_008,reassess,1,D,2020-12-01,2020-12-01,2020-12-01,day,continue | scope: product/vendor,follow-on registry candidate NCT04290078,registry,later follow-on study of the Kaia product line after the evaluation ended,"""NCT04290078: The Kaia Back Pain Intervention for Self-management of Low Back Pain | start 2020-12-01 (ACTUAL)"""
+G40_008:deploy_start:2,G40_008,deploy_start,2,D,2019-10-15,2019-10-15,2019-10-15,day,,NCT04624594,registry,registry start date (ACTUAL),
+G40_008:evaluation_end:2,G40_008,evaluation_end,2,D,2019-12-30,2019-12-30,2019-12-30,day,,NCT04624594,registry,registry primary completion (ACTUAL),
+G40_008:register:1,G40_008,register,1,D,2020-11-05,2020-11-05,2020-11-05,day,,NCT04624594,registry,registry First Submitted,
+G40_008:register:2,G40_008,register,2,D,2020-11-12,2020-11-12,2020-11-12,day,,NCT04624594,registry,registry First Posted,
+G40_008:disseminate:1,G40_008,disseminate,1,D,2021-09-13,2021-09-13,2021-09-13,day,,PubMed 34518568,paper,first online publication (PubMed ArticleDate Electronic),
+G40_008:disseminate:2,G40_008,disseminate,2,D,2021-09-13,2021-09-13,2021-09-13,day,,Crossref 10.1038/s41598-021-97343-y,paper,Crossref published-online,
+G40_008:disseminate:3,G40_008,disseminate,3,D,2021-09-14,2021-09-14,2021-09-14,day,,PubMed 34518568,paper,PubMed Entrez date (first appearance online in PubMed),
+G40_008:disseminate:4,G40_008,disseminate,4,D,2021-09-13,2021-09-13,2021-09-13,day,,PubMed 34518568,paper,journal issue date,
+G40_011:develop_validate:1,G40_011,develop_validate,1,u,,,,,,registry NCT03530098,registry,AI tool necessarily existed before being used in the trial; no build/validation date stated,the investigators will send de-identified hand radiographs to the Artificial Intelligence algorithm
+G40_011:review:1,G40_011,review,1,-,,,,,,bundle,paper,no IRB/ethics/governance/FDA decision stated for this study,
+G40_011:deploy_start:1,G40_011,deploy_start,1,D,2018-07-12,2018-07-12,2018-07-12,day,,registry NCT03530098,registry,actual study start date,start 2018-07-12 (ACTUAL)
+G40_011:evaluation_end:1,G40_011,evaluation_end,1,D,2019-08-31,2019-08-31,2019-08-31,day,,registry NCT03530098,registry,primary completion date,primary completion 2019-08-31 (ACTUAL)
+G40_011:reassess:1,G40_011,reassess,1,-,,,,,,bundle,paper,"no dated post-evaluation decision to revise, continue, or retire this specific tool in the bundle",
+G40_011:deploy_start:2,G40_011,deploy_start,2,D,2018-07-12,2018-07-12,2018-07-12,day,,NCT03530098,registry,registry start date (ACTUAL),
+G40_011:evaluation_end:2,G40_011,evaluation_end,2,D,2019-08-31,2019-08-31,2019-08-31,day,,NCT03530098,registry,registry primary completion (ACTUAL),
+G40_011:register:1,G40_011,register,1,D,2018-05-07,2018-05-07,2018-05-07,day,,NCT03530098,registry,registry First Submitted,
+G40_011:register:2,G40_011,register,2,D,2018-05-21,2018-05-21,2018-05-21,day,,NCT03530098,registry,registry First Posted,
+G40_011:disseminate:1,G40_011,disseminate,1,D,2021-09-28,2021-09-28,2021-09-28,day,,PubMed 34581608,paper,first online publication (PubMed ArticleDate Electronic),
+G40_011:disseminate:2,G40_011,disseminate,2,D,2021-09-28,2021-09-28,2021-09-28,day,,PubMed 34581608,paper,PubMed Entrez date (first appearance online in PubMed),
+G40_011:disseminate:3,G40_011,disseminate,3,D,2021-12-16,2021-12-01,2021-12-31,month,,PubMed 34581608,paper,journal issue date,
+G40_012:develop_validate:1,G40_012,develop_validate,1,u,,,,,,full text [Interventions],paper,validated ML algorithm used in intervention,Mortality risk was determined by a previously validated ML algorithm
+G40_012:review:1,G40_012,review,1,u,,,,,approved,full text [Study Design],paper,IRB approval for this study,The trial protocol was approved by the University of Pennsylvania institutional review board
+G40_012:deploy_start:1,G40_012,deploy_start,1,D,2019-06-17,2019-06-17,2019-06-17,day,,full text [Study Design],paper,trial start date,"The trial included five 4-week wedges and was conducted from June 17 to November 1, 2019."
+G40_012:evaluation_end:1,G40_012,evaluation_end,1,D,2019-11-01,2019-11-01,2019-11-01,day,,full text [Study Design],paper,trial end date,"The trial included five 4-week wedges and was conducted from June 17 to November 1, 2019."
+G40_012:reassess:1,G40_012,reassess,1,-,,,,,,bundle review,paper,no clear dated follow-on decision for the same tool after evaluation end,
+G40_012:deploy_start:2,G40_012,deploy_start,2,D,2019-07-15,2019-07-15,2019-07-15,day,,NCT03984773,registry,registry start date (ACTUAL),
+G40_012:evaluation_end:2,G40_012,evaluation_end,2,D,2019-11-01,2019-11-01,2019-11-01,day,,NCT03984773,registry,registry primary completion (ACTUAL),
+G40_012:register:1,G40_012,register,1,D,2019-06-10,2019-06-10,2019-06-10,day,,NCT03984773,registry,registry First Submitted,
+G40_012:register:2,G40_012,register,2,D,2019-06-13,2019-06-13,2019-06-13,day,,NCT03984773,registry,registry First Posted,
+G40_012:disseminate:1,G40_012,disseminate,1,D,2020-12-10,2020-12-10,2020-12-10,day,,PubMed 33057696,paper,first online publication (PubMed ArticleDate Electronic),
+G40_012:disseminate:2,G40_012,disseminate,2,D,2020-12-10,2020-12-10,2020-12-10,day,,Crossref 10.1001/jamaoncol.2020.4759,paper,Crossref published-online,
+G40_012:disseminate:3,G40_012,disseminate,3,D,2020-10-15,2020-10-15,2020-10-15,day,,PubMed 33057696,paper,PubMed Entrez date (first appearance online in PubMed),
+G40_012:disseminate:4,G40_012,disseminate,4,D,2020-12-01,2020-12-01,2020-12-01,day,,PubMed 33057696,paper,journal issue date,
+G40_016:develop_validate:1,G40_016,develop_validate,1,u,,,,,,PubMed abstract,paper,"The AI nudge platform was used in the trial, so it must have been built and validated beforehand, but the bundle gives no date for that development/validation.","Nudge content, timing, frequency, and delivery route were personalized by CareCentra using machine learning of subject motivations and abilities..."
+G40_016:review:1,G40_016,review,1,-,,,,,,bundle,paper,No dated IRB/ethics/governance approval or FDA decision for this study is provided in the bundle.,
+G40_016:deploy_start:1,G40_016,deploy_start,1,D,2016-03-16,2016-03-01,2016-03-31,month,,registry NCT02490423,registry,Registry actual start date for the trial.,start 2016-03 (ACTUAL)
+G40_016:evaluation_end:1,G40_016,evaluation_end,1,D,2019-02-16,2019-02-16,2019-02-16,day,,registry NCT02490423,registry,Registry actual primary completion date for the trial.,primary completion 2019-02-16 (ACTUAL)
+G40_016:reassess:1,G40_016,reassess,1,-,,,,,,bundle,paper,"No later dated public record in the bundle shows revision, continuation, or retirement of this same CareCentra nudge tool after the evaluation ended.",
+G40_016:deploy_start:2,G40_016,deploy_start,2,D,2016-03-16,2016-03-01,2016-03-31,month,,NCT02490423,registry,registry start date (ACTUAL),
+G40_016:evaluation_end:2,G40_016,evaluation_end,2,D,2019-02-16,2019-02-16,2019-02-16,day,,NCT02490423,registry,registry primary completion (ACTUAL),
+G40_016:register:1,G40_016,register,1,D,2015-07-01,2015-07-01,2015-07-01,day,,NCT02490423,registry,registry First Submitted,
+G40_016:register:2,G40_016,register,2,D,2015-07-03,2015-07-03,2015-07-03,day,,NCT02490423,registry,registry First Posted,
+G40_016:disseminate:1,G40_016,disseminate,1,D,2021-11-17,2021-11-17,2021-11-17,day,,PubMed 34798073,paper,first online publication (PubMed ArticleDate Electronic),
+G40_016:disseminate:2,G40_016,disseminate,2,D,2021-11-19,2021-11-19,2021-11-19,day,,PubMed 34798073,paper,PubMed Entrez date (first appearance online in PubMed),
+G40_016:disseminate:3,G40_016,disseminate,3,D,2022-02-14,2022-02-01,2022-02-28,month,,PubMed 34798073,paper,journal issue date,
+G40_019:develop_validate:1,G40_019,develop_validate,1,u,,,,,,paper abstract,paper,tool was evaluated in this study; build/validation date not stated,This study evaluated the clinical benefit and safety of using a computer-aided detection (CADe) device in colonoscopy procedures.
+G40_019:review:1,G40_019,review,1,-,,,,,,none in bundle,paper,no dated IRB/ethics approval or pre-evaluation FDA decision for this study,
+G40_019:deploy_start:1,G40_019,deploy_start,1,D,2021-01-22,2021-01-22,2021-01-22,day,,registry NCT04754347,registry,ACTUAL study start,start 2021-01-22 (ACTUAL)
+G40_019:evaluation_end:1,G40_019,evaluation_end,1,D,2021-10-31,2021-10-31,2021-10-31,day,,registry NCT04754347,registry,ACTUAL primary completion date,primary completion 2021-10-31 (ACTUAL)
+G40_019:reassess:1,G40_019,reassess,1,D,2022-08-12,2022-08-12,2022-08-12,day,continue | scope: product/vendor,FDA K213686,fda,same-tool FDA clearance after evaluation end,decision 2022-08-12 Substantially Equivalent
+G40_019:deploy_start:2,G40_019,deploy_start,2,D,2021-01-22,2021-01-22,2021-01-22,day,,NCT04754347,registry,registry start date (ACTUAL),
+G40_019:evaluation_end:2,G40_019,evaluation_end,2,D,2021-10-31,2021-10-31,2021-10-31,day,,NCT04754347,registry,registry primary completion (ACTUAL),
+G40_019:register:1,G40_019,register,1,D,2021-02-10,2021-02-10,2021-02-10,day,,NCT04754347,registry,registry First Submitted,
+G40_019:register:2,G40_019,register,2,D,2021-02-15,2021-02-15,2021-02-15,day,,NCT04754347,registry,registry First Posted,
+G40_019:disseminate:1,G40_019,disseminate,1,D,2022-05-25,2022-05-25,2022-05-25,day,,PubMed 35643173,paper,first online publication (PubMed ArticleDate Electronic),
+G40_019:disseminate:2,G40_019,disseminate,2,D,2022-06-01,2022-06-01,2022-06-01,day,,PubMed 35643173,paper,PubMed Entrez date (first appearance online in PubMed),
+G40_019:disseminate:3,G40_019,disseminate,3,D,2022-09-15,2022-09-01,2022-09-30,month,,PubMed 35643173,paper,journal issue date,
+G40_020:develop_validate:1,G40_020,develop_validate,1,u,,,,,,PubMed abstract,paper,AI tool was used in this trial and therefore had to exist beforehand; bundle gives no build/validation date,with or without AI (deep learning computer aided diagnosis endoscopy)
+G40_020:review:1,G40_020,review,1,-,,,,,,bundle,paper,No dated ethics/IRB/governance approval for this study and no pre-evaluation FDA decision for the same tool,
+G40_020:deploy_start:1,G40_020,deploy_start,1,D,2020-02-17,2020-02-17,2020-02-17,day,,registry NCT03954548,registry,actual study start date,start 2020-02-17 (ACTUAL)
+G40_020:evaluation_end:1,G40_020,evaluation_end,1,D,2021-05-07,2021-05-07,2021-05-07,day,,registry NCT03954548,registry,actual primary completion date,primary completion 2021-05-07 (ACTUAL)
+G40_020:reassess:1,G40_020,reassess,1,D,2021-09-13,2021-09-13,2021-09-13,day,continue | scope: other site,follow-on registry candidate NCT04909671,registry,start date of later same-tool study after this evaluation ended,Evaluation of ArTificial Intelligence System (Gi-Genius) for adenoMa dEtection in Lynch Syndrome. | start 2021-09-13 (ACTUAL)
+G40_020:deploy_start:2,G40_020,deploy_start,2,D,2020-02-17,2020-02-17,2020-02-17,day,,NCT03954548,registry,registry start date (ACTUAL),
+G40_020:evaluation_end:2,G40_020,evaluation_end,2,D,2021-05-07,2021-05-07,2021-05-07,day,,NCT03954548,registry,registry primary completion (ACTUAL),
+G40_020:register:1,G40_020,register,1,D,2019-05-15,2019-05-15,2019-05-15,day,,NCT03954548,registry,registry First Submitted,
+G40_020:register:2,G40_020,register,2,D,2019-05-17,2019-05-17,2019-05-17,day,,NCT03954548,registry,registry First Posted,
+G40_020:disseminate:1,G40_020,disseminate,1,D,2022-03-15,2022-03-15,2022-03-15,day,,PubMed 35304117,paper,first online publication (PubMed ArticleDate Electronic),
+G40_020:disseminate:2,G40_020,disseminate,2,D,2022-03-19,2022-03-19,2022-03-19,day,,PubMed 35304117,paper,PubMed Entrez date (first appearance online in PubMed),
+G40_020:disseminate:3,G40_020,disseminate,3,D,2022-07-16,2022-07-01,2022-07-31,month,,PubMed 35304117,paper,journal issue date,
+G40_022:develop_validate:1,G40_022,develop_validate,1,u,,,,,,PubMed abstract,paper,algorithm described as validated; no build/validation date stated,a validated deep learning algorithm with radiologist confirmation
+G40_022:review:1,G40_022,review,1,-,,,,,,bundle,paper,no IRB/ethics/governance approval or FDA decision for this study is stated in the bundle,
+G40_022:deploy_start:1,G40_022,deploy_start,1,D,2021-03-30,2021-03-30,2021-03-30,day,,registry NCT04789278,registry,actual registry study start date,start 2021-03-30 (ACTUAL)
+G40_022:evaluation_end:1,G40_022,evaluation_end,1,D,2022-01-15,2022-01-15,2022-01-15,day,,registry NCT04789278,registry,actual primary completion date,primary completion 2022-01-15 (ACTUAL)
+G40_022:reassess:1,G40_022,reassess,1,D,2022-08-01,2022-08-01,2022-08-01,day,continue | scope: same site,registry NCT05394181,registry,follow-on study registry start date after evaluation end,NCT05394181 (also linked): Notify 2: An Evaluation of the Impact of Notification of Incidental Coronary Artery Calcium on Statin Rates | start 2022-08-01 (ESTIMATED)
+G40_022:deploy_start:2,G40_022,deploy_start,2,D,2021-03-30,2021-03-30,2021-03-30,day,,NCT04789278,registry,registry start date (ACTUAL),
+G40_022:evaluation_end:2,G40_022,evaluation_end,2,D,2022-01-15,2022-01-15,2022-01-15,day,,NCT04789278,registry,registry primary completion (ACTUAL),
+G40_022:register:1,G40_022,register,1,D,2021-02-26,2021-02-26,2021-02-26,day,,NCT04789278,registry,registry First Submitted,
+G40_022:register:2,G40_022,register,2,D,2021-03-09,2021-03-09,2021-03-09,day,,NCT04789278,registry,registry First Posted,
+G40_022:disseminate:1,G40_022,disseminate,1,D,2022-11-07,2022-11-07,2022-11-07,day,,PubMed 36342823,paper,first online publication (PubMed ArticleDate Electronic),
+G40_022:disseminate:2,G40_022,disseminate,2,D,2022-11-07,2022-11-07,2022-11-07,day,,PubMed 36342823,paper,PubMed Entrez date (first appearance online in PubMed),
+G40_022:disseminate:3,G40_022,disseminate,3,D,2023-02-28,2023-02-28,2023-02-28,day,,PubMed 36342823,paper,journal issue date,
+G40_024:develop_validate:1,G40_024,develop_validate,1,u,,,,,,registry NCT04277650,registry,the evaluated tool was described as already developed before this study,using a previously described machine learning algorithm
+G40_024:review:1,G40_024,review,1,-,,,,,,PubMed abstract; registry NCT04277650,registry,no IRB/ethics/FDA decision for this study is stated in the bundle,
+G40_024:deploy_start:1,G40_024,deploy_start,1,D,2019-01-07,2019-01-07,2019-01-07,day,,PubMed abstract,paper,first evaluated RT/CRT course started,"963 outpatient adult courses of RT and CRT started from January 7 to June 30, 2019, were evaluated"
+G40_024:evaluation_end:1,G40_024,evaluation_end,1,D,2019-06-30,2019-06-30,2019-06-30,day,,PubMed abstract,paper,last evaluated course date / end of study window,"963 outpatient adult courses of RT and CRT started from January 7 to June 30, 2019, were evaluated"
+G40_024:reassess:1,G40_024,reassess,1,u,,,,,continue | scope: same site,later paper PMID 36180836,paper,"later SHIELD-RT implementation/deployment paper suggests continued use, but no decision date is stated",Implementation of machine learning in the clinic: challenges and lessons in prospective deployment from the System for High Intensity EvaLuation During Radiation Therapy (SHIELD-RT) randomized controlled study.
+G40_024:deploy_start:2,G40_024,deploy_start,2,D,2018-09-07,2018-09-07,2018-09-07,day,,NCT04277650,registry,registry start date (ACTUAL),
+G40_024:evaluation_end:2,G40_024,evaluation_end,2,D,2019-06-30,2019-06-30,2019-06-30,day,,NCT04277650,registry,registry primary completion (ACTUAL),
+G40_024:register:1,G40_024,register,1,D,2020-02-18,2020-02-18,2020-02-18,day,,NCT04277650,registry,registry First Submitted,
+G40_024:register:2,G40_024,register,2,D,2020-02-20,2020-02-20,2020-02-20,day,,NCT04277650,registry,registry First Posted,
+G40_024:disseminate:1,G40_024,disseminate,1,D,2020-09-04,2020-09-04,2020-09-04,day,,PubMed 32886536,paper,first online publication (PubMed ArticleDate Electronic),
+G40_024:disseminate:2,G40_024,disseminate,2,D,2020-09-04,2020-09-04,2020-09-04,day,,PubMed 32886536,paper,PubMed Entrez date (first appearance online in PubMed),
+G40_024:disseminate:3,G40_024,disseminate,3,D,2020-11-01,2020-11-01,2020-11-01,day,,PubMed 32886536,paper,journal issue date,
+G40_025:develop_validate:1,G40_025,develop_validate,1,u,,,,,,PubMed abstract,paper,ANN-based CPAP titration tool was already in use in this randomized study; no build/validation date stated,the application of an artificial neural network (ANN) to CPAP titration
+G40_025:review:1,G40_025,review,1,-,,,,,,PubMed abstract,paper,No IRB/ethics/governance approval or exemption stated for this study,
+G40_025:deploy_start:1,G40_025,deploy_start,1,D,2007-05-16,2007-05-01,2007-05-31,month,,registry NCT00497640,registry,Actual study start date for the randomized ANN-guided CPAP titration trial,CPAP Titration Using an Artificial Neural Network: A Randomized Controlled Study | start 2007-05 (ACTUAL)
+G40_025:evaluation_end:1,G40_025,evaluation_end,1,u,,,,,,PubMed abstract,paper,"The evaluation clearly occurred, but no last-enrolment/follow-up/completion date is stated",One hundred fifteen patients were randomized 1:1 to either conventional CPAP titration (n = 58) or to an ANN-guided CPAP titration (n = 57).
+G40_025:reassess:1,G40_025,reassess,1,D,2011-01-16,2011-01-01,2011-01-31,month,continue | scope: same site,follow-on registry candidate NCT01286636,registry,Later follow-on registry record for a related ANN/OSA study; start date is the earliest dated post-evaluation record in the bundle,Artificial Neural Network Directed Therapy of Severe Obstructive Sleep Apnea | start 2011-01 (None) | WITHDRAWN | State University of New York at Buffalo
+G40_025:disseminate:1,G40_025,disseminate,1,D,2009-03-04,2009-03-04,2009-03-04,day,,PubMed 19259717,paper,first online publication (PubMed ArticleDate Electronic),
+G40_025:disseminate:2,G40_025,disseminate,2,D,2009-03-04,2009-03-04,2009-03-04,day,,Crossref 10.1007/s11325-009-0247-5,paper,Crossref published-online,
+G40_025:disseminate:3,G40_025,disseminate,3,D,2009-03-05,2009-03-05,2009-03-05,day,,PubMed 19259717,paper,PubMed Entrez date (first appearance online in PubMed),
+G40_025:disseminate:4,G40_025,disseminate,4,D,2009-11-15,2009-11-01,2009-11-30,month,,PubMed 19259717,paper,journal issue date,
+G40_026:develop_validate:1,G40_026,develop_validate,1,u,,,,,,later paper PMID 31304314,paper,"tool is described as having been developed, but no build/validation date is stated","we developed Superpower Glass, a machine-learning-assisted soft"
+G40_026:review:1,G40_026,review,1,-,,,,,,bundle (no IRB/ethics/FDA record),fda,no approval/exemption decision for this study appears in the bundle,
+G40_026:deploy_start:1,G40_026,deploy_start,1,D,2016-11-01,2016-11-01,2016-11-01,day,,PubMed abstract,paper,first participant enrollment,"The first participant was enrolled on November 1, 2016"
+G40_026:evaluation_end:1,G40_026,evaluation_end,1,D,2018-04-11,2018-04-11,2018-04-11,day,,PubMed abstract,paper,last appointment completed,"the last appointment was completed on April 11, 2018"
+G40_026:reassess:1,G40_026,reassess,1,D,2019-09-04,2019-09-04,2019-09-04,day,continue | scope: same site,registry NCT04049981,registry,follow-on study of the same tool started after the trial ended,Investigation of Mechanisms of Action in Superpower Glass | start 2019-09-04 (ACTUAL)
+G40_026:deploy_start:2,G40_026,deploy_start,2,D,2016-11-01,2016-11-01,2016-11-01,day,,NCT03569176,registry,registry start date (ACTUAL),
+G40_026:evaluation_end:2,G40_026,evaluation_end,2,D,2018-04-11,2018-04-11,2018-04-11,day,,NCT03569176,registry,registry primary completion (ACTUAL),
+G40_026:register:1,G40_026,register,1,D,2018-06-14,2018-06-14,2018-06-14,day,,NCT03569176,registry,registry First Submitted,
+G40_026:register:2,G40_026,register,2,D,2018-06-26,2018-06-26,2018-06-26,day,,NCT03569176,registry,registry First Posted,
+G40_026:disseminate:1,G40_026,disseminate,1,D,2019-03-26,2019-03-26,2019-03-26,day,,PubMed 30907929,paper,PubMed Entrez date (first appearance online in PubMed),
+G40_026:disseminate:2,G40_026,disseminate,2,D,2019-05-01,2019-05-01,2019-05-01,day,,PubMed 30907929,paper,journal issue date,
+G40_031:develop_validate:1,G40_031,develop_validate,1,u,,,,,,PubMed abstract,paper,"commercial AI tool was evaluated in this study, so build/validation necessarily predated deployment",a commercial AI software solution was integrated into clinical workflow for chest CT interpretation
+G40_031:review:1,G40_031,review,1,D,2019-07-26,2019-07-26,2019-07-26,day,approved,FDA 510(k) candidates,fda,FDA clearance of the same AI-Rad Companion pulmonary module before evaluation start,"K183271 AI-Rad Companion (Pulmonary) | Siemens Medical Solutions USA, Inc. | received 2018-11-23 | decision 2019-07-26 Substantially Equivalent"
+G40_031:deploy_start:1,G40_031,deploy_start,1,D,2021-01-19,2021-01-19,2021-01-19,day,,PubMed abstract,paper,first study scan / evaluation start date,"A total of 390 patients ... who underwent out-patient chest CT between January 19, 2021, and January 28, 2021, were included."
+G40_031:evaluation_end:1,G40_031,evaluation_end,1,D,2021-01-28,2021-01-28,2021-01-28,day,,PubMed abstract,paper,last study scan / evaluation end date,"who underwent out-patient chest CT between January 19, 2021, and January 28, 2021, were included."
+G40_031:reassess:1,G40_031,reassess,1,D,2022-08-11,2022-08-11,2022-08-11,day,revise | scope: product/vendor,FDA 510(k) candidates,fda,later FDA clearance for the same AI-Rad Companion pulmonary module after evaluation ended,K213713 AI-Rad Companion (Pulmonary) | Siemens Healthcare GmbH | received 2021-11-24 | decision 2022-08-11 Substantially Equivalent
+G40_031:disseminate:1,G40_031,disseminate,1,D,2022-06-15,2022-06-15,2022-06-15,day,,PubMed 35703413,paper,first online publication (PubMed ArticleDate Electronic),
+G40_031:disseminate:2,G40_031,disseminate,2,D,2022-06-15,2022-06-15,2022-06-15,day,,PubMed 35703413,paper,PubMed Entrez date (first appearance online in PubMed),
+G40_031:disseminate:3,G40_031,disseminate,3,D,2022-11-15,2022-11-01,2022-11-30,month,,PubMed 35703413,paper,journal issue date,
+G40_033:develop_validate:1,G40_033,develop_validate,1,u,,,,,,registry NCT03015454,registry,tool developed and validated before this prospective study,"A sepsis early warning predictive algorithm, InSight, has been developed and validated on a large, diverse patient cohort."
+G40_033:review:1,G40_033,review,1,u,,,,,approved,full text [Enrolment and study design],paper,UCSF IRB approval for this study,This study was approved by the UCSF Institutional Review Board with a waiver of informed consent for all patients.
+G40_033:deploy_start:1,G40_033,deploy_start,1,D,2016-12-16,2016-12-01,2016-12-31,month,,full text [Methods],paper,trial start in December 2016,We conducted a randomised controlled clinical trial ... from December 2016 to February 2017.
+G40_033:evaluation_end:1,G40_033,evaluation_end,1,D,2017-02-14,2017-02-01,2017-02-28,month,,full text [Methods],paper,trial end in February 2017,We conducted a randomised controlled clinical trial ... from December 2016 to February 2017.
+G40_033:reassess:1,G40_033,reassess,1,D,2017-07-16,2017-07-01,2017-07-31,month,continue | scope: product/vendor,registry candidate NCT03235193,registry,registry start date of follow-on Dascena sepsis study after the trial ended,NCT03235193: Predictive algoRithm for EValuation and Intervention in SEpsis | start 2017-07-01 (ACTUAL) | COMPLETED | Dascena
+G40_033:deploy_start:2,G40_033,deploy_start,2,D,2016-12-16,2016-12-01,2016-12-31,month,,NCT03015454,registry,registry start date (None),
+G40_033:evaluation_end:2,G40_033,evaluation_end,2,D,2017-02-14,2017-02-01,2017-02-28,month,,NCT03015454,registry,registry primary completion (ACTUAL),
+G40_033:register:1,G40_033,register,1,D,2016-12-31,2016-12-31,2016-12-31,day,,NCT03015454,registry,registry First Submitted,
+G40_033:register:2,G40_033,register,2,D,2017-01-10,2017-01-10,2017-01-10,day,,NCT03015454,registry,registry First Posted,
+G40_033:disseminate:1,G40_033,disseminate,1,D,2017-11-09,2017-11-09,2017-11-09,day,,PubMed 29435343,paper,first online publication (PubMed ArticleDate Electronic),
+G40_033:disseminate:2,G40_033,disseminate,2,D,2017-11-09,2017-11-09,2017-11-09,day,,Crossref 10.1136/bmjresp-2017-000234,paper,Crossref published-online,
+G40_033:disseminate:3,G40_033,disseminate,3,D,2018-02-14,2018-02-14,2018-02-14,day,,PubMed 29435343,paper,PubMed Entrez date (first appearance online in PubMed),
+G40_033:disseminate:4,G40_033,disseminate,4,D,2017-07-02,2017-01-01,2017-12-31,year,,PubMed 29435343,paper,journal issue date,
+G40_046:develop_validate:1,G40_046,develop_validate,1,u,,,,,,PMC9857721 full text [Methods/Introduction],paper,validated ML tool must have been built/validated before trial use,High-risk patients were identified using a validated electronic health record machine learning algorithm to predict 6-month mortality.
+G40_046:review:1,G40_046,review,1,u,,,,,approved,PMC9857721 full text [Methods],paper,IRB approval for this study is mentioned without a date,"The trial protocol was approved by the University of Pennsylvania institutional review board (Supplement 1), which granted a waiver of informed consent owing to minimal risk."
+G40_046:deploy_start:1,G40_046,deploy_start,1,D,2019-06-17,2019-06-17,2019-06-17,day,,"PubMed abstract / PMC9857721 full text [Design, Setting, and Participants]",paper,trial start date,"conducted between June 17, 2019, and April 20, 2020"
+G40_046:evaluation_end:1,G40_046,evaluation_end,1,D,2020-04-20,2020-04-20,2020-04-20,day,,"PubMed abstract / PMC9857721 full text [Design, Setting, and Participants]",paper,trial end date,"conducted between June 17, 2019, and April 20, 2020"
+G40_046:reassess:1,G40_046,reassess,1,-,,,,,,bundle search results,paper,"no dated post-evaluation decision to revise, continue, or retire this tool",
+G40_046:deploy_start:2,G40_046,deploy_start,2,D,2019-07-15,2019-07-15,2019-07-15,day,,NCT03984773,registry,registry start date (ACTUAL),
+G40_046:evaluation_end:2,G40_046,evaluation_end,2,D,2019-11-01,2019-11-01,2019-11-01,day,,NCT03984773,registry,registry primary completion (ACTUAL),
+G40_046:register:1,G40_046,register,1,D,2019-06-10,2019-06-10,2019-06-10,day,,NCT03984773,registry,registry First Submitted,
+G40_046:register:2,G40_046,register,2,D,2019-06-13,2019-06-13,2019-06-13,day,,NCT03984773,registry,registry First Posted,
+G40_046:disseminate:1,G40_046,disseminate,1,D,2023-01-12,2023-01-12,2023-01-12,day,,PubMed 36633868,paper,PubMed Entrez date (first appearance online in PubMed),
+G40_046:disseminate:2,G40_046,disseminate,2,D,2023-03-01,2023-03-01,2023-03-01,day,,PubMed 36633868,paper,journal issue date,
+G40_049:develop_validate:1,G40_049,develop_validate,1,u,,,,,,PubMed abstract; registry NCT04555135,registry,"tool was deployed in this study, so it was necessarily built and validated beforehand, but no build/validation date is stated",“a randomized controlled trial (AI-SEE) was performed evaluating the impact of CADe on polyp detection”
+G40_049:review:1,G40_049,review,1,-,,,,,,PubMed abstract; registry NCT04555135,registry,no IRB/ethics/governance approval or FDA clearance/authorization date for this study is stated in the bundle,
+G40_049:deploy_start:1,G40_049,deploy_start,1,D,2020-09-28,2020-09-28,2020-09-28,day,,registry NCT04555135,registry,actual study start date,“start 2020-09-28 (ACTUAL)”
+G40_049:evaluation_end:1,G40_049,evaluation_end,1,D,2021-09-24,2021-09-24,2021-09-24,day,,registry NCT04555135,registry,actual primary completion date,“primary completion 2021-09-24 (ACTUAL)”
+G40_049:reassess:1,G40_049,reassess,1,-,,,,,,registry NCT04195646; later papers list,registry,"no dated post-evaluation record in the bundle showing revision, continued use, or retirement of this same tool after 2021-09-24",
+G40_049:deploy_start:2,G40_049,deploy_start,2,D,2020-09-28,2020-09-28,2020-09-28,day,,NCT04555135,registry,registry start date (ACTUAL),
+G40_049:evaluation_end:2,G40_049,evaluation_end,2,D,2021-09-24,2021-09-24,2021-09-24,day,,NCT04555135,registry,registry primary completion (ACTUAL),
+G40_049:register:1,G40_049,register,1,D,2020-09-11,2020-09-11,2020-09-11,day,,NCT04555135,registry,registry First Submitted,
+G40_049:register:2,G40_049,register,2,D,2020-09-18,2020-09-18,2020-09-18,day,,NCT04555135,registry,registry First Posted,
+G40_049:disseminate:1,G40_049,disseminate,1,D,2023-03-09,2023-03-09,2023-03-09,day,,PubMed 36892545,paper,first online publication (PubMed ArticleDate Electronic),
+G40_049:disseminate:2,G40_049,disseminate,2,D,2023-03-09,2023-03-09,2023-03-09,day,,Crossref 10.14309/ajg.0000000000002239,paper,Crossref published-online,
+G40_049:disseminate:3,G40_049,disseminate,3,D,2023-03-09,2023-03-09,2023-03-09,day,,PubMed 36892545,paper,PubMed Entrez date (first appearance online in PubMed),
+G40_049:disseminate:4,G40_049,disseminate,4,D,2023-10-01,2023-10-01,2023-10-01,day,,PubMed 36892545,paper,journal issue date,
+G40_051:develop_validate:1,G40_051,develop_validate,1,u,,,,,,paper G40_051 / registry NCT04000087,registry,AI tool necessarily pre-existed trial deployment,novel artificial intelligence (AI)-enabled electrocardiogram (ECG)-based screening tool
+G40_051:review:1,G40_051,review,1,-,,,,,,paper G40_051 / registry NCT04000087,registry,No IRB/ethics/FDA decision for this study is stated in the bundle,
+G40_051:deploy_start:1,G40_051,deploy_start,1,D,2019-06-26,2019-06-26,2019-06-26,day,,registry NCT04000087,registry,Actual study start date,start 2019-06-26 (ACTUAL)
+G40_051:evaluation_end:1,G40_051,evaluation_end,1,D,2020-03-31,2020-03-31,2020-03-31,day,,registry NCT04000087,registry,Actual primary completion date,primary completion 2020-03-31 (ACTUAL)
+G40_051:reassess:1,G40_051,reassess,1,u,,,,,continue | scope: product/vendor,later paper PMID 41547169,paper,Later external validation paper after trial end; decision date not stated,"Multisite, External Validation of an AI-Enabled ECG Algorithm for Detection of Low Ejection Fraction."
+G40_051:deploy_start:2,G40_051,deploy_start,2,D,2019-06-26,2019-06-26,2019-06-26,day,,NCT04000087,registry,registry start date (ACTUAL),
+G40_051:evaluation_end:2,G40_051,evaluation_end,2,D,2020-03-31,2020-03-31,2020-03-31,day,,NCT04000087,registry,registry primary completion (ACTUAL),
+G40_051:register:1,G40_051,register,1,D,2019-06-24,2019-06-24,2019-06-24,day,,NCT04000087,registry,registry First Submitted,
+G40_051:register:2,G40_051,register,2,D,2019-06-27,2019-06-27,2019-06-27,day,,NCT04000087,registry,registry First Posted,
+G40_051:disseminate:1,G40_051,disseminate,1,D,2021-05-06,2021-05-06,2021-05-06,day,,PubMed 33958795,paper,first online publication (PubMed ArticleDate Electronic),
+G40_051:disseminate:2,G40_051,disseminate,2,D,2021-05-06,2021-05-06,2021-05-06,day,,Crossref 10.1038/s41591-021-01335-4,paper,Crossref published-online,
+G40_051:disseminate:3,G40_051,disseminate,3,D,2021-05-07,2021-05-07,2021-05-07,day,,PubMed 33958795,paper,PubMed Entrez date (first appearance online in PubMed),
+G40_051:disseminate:4,G40_051,disseminate,4,D,2021-05-16,2021-05-01,2021-05-31,month,,PubMed 33958795,paper,journal issue date,
+G40_053:develop_validate:1,G40_053,develop_validate,1,u,,,,,,registry NCT03925337,registry,tool developed and validated before deployment,The software was subsequently developed and validated using several databases of images and video to operate in near real-time or within minutes of photographing the tissue.
+G40_053:review:1,G40_053,review,1,-,,,,,,bundle,paper,no dated IRB/ethics approval or pre-start FDA decision in bundle,
+G40_053:deploy_start:1,G40_053,deploy_start,1,D,2019-05-07,2019-05-07,2019-05-07,day,,registry NCT03925337,registry,actual registry start date,start 2019-05-07 (ACTUAL)
+G40_053:evaluation_end:1,G40_053,evaluation_end,1,D,2020-11-24,2020-11-24,2020-11-24,day,,registry NCT03925337,registry,actual registry primary completion date,primary completion 2020-11-24 (ACTUAL)
+G40_053:reassess:1,G40_053,reassess,1,D,2021-11-19,2021-11-19,2021-11-19,day,continue | scope: product/vendor,FDA K211326,fda,later FDA decision for same tool after evaluation ended,"K211326 EndoScreener | Chengdu Wision Medical Device Co., Ltd. | received 2021-04-30 | decision 2021-11-19 Substantially Equivalent"
+G40_053:deploy_start:2,G40_053,deploy_start,2,D,2019-05-07,2019-05-07,2019-05-07,day,,NCT03925337,registry,registry start date (ACTUAL),
+G40_053:evaluation_end:2,G40_053,evaluation_end,2,D,2020-11-24,2020-11-24,2020-11-24,day,,NCT03925337,registry,registry primary completion (ACTUAL),
+G40_053:register:1,G40_053,register,1,D,2019-04-20,2019-04-20,2019-04-20,day,,NCT03925337,registry,registry First Submitted,
+G40_053:register:2,G40_053,register,2,D,2019-04-24,2019-04-24,2019-04-24,day,,NCT03925337,registry,registry First Posted,
+G40_053:disseminate:1,G40_053,disseminate,1,D,2021-09-14,2021-09-14,2021-09-14,day,,PubMed 34530161,paper,first online publication (PubMed ArticleDate Electronic),
+G40_053:disseminate:2,G40_053,disseminate,2,D,2021-09-16,2021-09-16,2021-09-16,day,,PubMed 34530161,paper,PubMed Entrez date (first appearance online in PubMed),
+G40_053:disseminate:3,G40_053,disseminate,3,D,2022-07-16,2022-07-01,2022-07-31,month,,PubMed 34530161,paper,journal issue date,
+G40_058:develop_validate:1,G40_058,develop_validate,1,u,,,,,,full text [Data availability],paper,AI model existed/trained before trial; no build/validation date stated,The AI model was trained using echocardiogram videos from Stanford Healthcare following Stanford IRB protocol 43721 with waiver of individual consent.
+G40_058:review:1,G40_058,review,1,u,,,,,approved,full text [Study design and oversight],paper,IRB approval for this study mentioned without a date,Approval by the Cedars-Sinai Medical Center Institutional Review Board was obtained before the start of the study.
+G40_058:deploy_start:1,G40_058,deploy_start,1,D,2022-04-01,2022-04-01,2022-04-01,day,,registry NCT05140642,registry,actual study start date,start 2022-04-01 (ACTUAL)
+G40_058:evaluation_end:1,G40_058,evaluation_end,1,D,2022-06-29,2022-06-29,2022-06-29,day,,registry NCT05140642,registry,actual primary completion date,primary completion 2022-06-29 (ACTUAL)
+G40_058:reassess:1,G40_058,reassess,1,-,,,,,,bundle,paper,"no dated post-evaluation record of revision, continued use, or retirement for this tool",
+G40_058:deploy_start:2,G40_058,deploy_start,2,D,2022-04-01,2022-04-01,2022-04-01,day,,NCT05140642,registry,registry start date (ACTUAL),
+G40_058:evaluation_end:2,G40_058,evaluation_end,2,D,2022-06-29,2022-06-29,2022-06-29,day,,NCT05140642,registry,registry primary completion (ACTUAL),
+G40_058:register:1,G40_058,register,1,D,2021-11-17,2021-11-17,2021-11-17,day,,NCT05140642,registry,registry First Submitted,
+G40_058:register:2,G40_058,register,2,D,2021-12-01,2021-12-01,2021-12-01,day,,NCT05140642,registry,registry First Posted,
+G40_058:disseminate:1,G40_058,disseminate,1,D,2023-04-05,2023-04-05,2023-04-05,day,,PubMed 37020027,paper,first online publication (PubMed ArticleDate Electronic),
+G40_058:disseminate:2,G40_058,disseminate,2,D,2023-04-05,2023-04-05,2023-04-05,day,,Crossref 10.1038/s41586-023-05947-3,paper,Crossref published-online,
+G40_058:disseminate:3,G40_058,disseminate,3,D,2023-04-05,2023-04-05,2023-04-05,day,,PubMed 37020027,paper,PubMed Entrez date (first appearance online in PubMed),
+G40_058:disseminate:4,G40_058,disseminate,4,D,2023-04-15,2023-04-01,2023-04-30,month,,PubMed 37020027,paper,journal issue date,
+G40_064:develop_validate:1,G40_064,develop_validate,1,u,,,,,,full text [Trial Design],paper,tool necessarily pre-existed the evaluation; no build/validation date stated,The software had achieved US Food and Drug Administration clearance for this purpose.
+G40_064:review:1,G40_064,review,1,u,,,,,approved,full text [Data Availability and Trial Registration],paper,IRB approval/waiver mentioned but no date stated,Ethical approval was obtained from the UTHealth institutional review board and the requirement for patient consent was waived (HSC-MS-19-0630).
+G40_064:deploy_start:1,G40_064,deploy_start,1,D,2021-01-01,2021-01-01,2021-01-01,day,,"full text [Design, Setting, and Participants]",paper,trial start date,"This cluster randomized stepped-wedge clinical trial took place from January 1, 2021, through February 27, 2022, at 4 comprehensive stroke centers (CSCs) in the greater Houston, Texas, area."
+G40_064:evaluation_end:1,G40_064,evaluation_end,1,D,2022-02-27,2022-02-27,2022-02-27,day,,"full text [Design, Setting, and Participants]",paper,trial end date,"This cluster randomized stepped-wedge clinical trial took place from January 1, 2021, through February 27, 2022, at 4 comprehensive stroke centers (CSCs) in the greater Houston, Texas, area."
+G40_064:reassess:1,G40_064,reassess,1,D,2022-10-21,2022-10-21,2022-10-21,day,revise | scope: product/vendor,FDA K223042,fda,FDA decision date for Viz LVO ContaCT after evaluation ended,"K223042 Viz LVO ContaCT | Viz. Ai, Inc. | received 2022-09-29 | decision 2022-10-21 Substantially Equivalent"
+G40_064:deploy_start:2,G40_064,deploy_start,2,D,2021-01-01,2021-01-01,2021-01-01,day,,NCT05838456,registry,registry start date (ACTUAL),
+G40_064:evaluation_end:2,G40_064,evaluation_end,2,D,2022-02-28,2022-02-28,2022-02-28,day,,NCT05838456,registry,registry primary completion (ACTUAL),
+G40_064:register:1,G40_064,register,1,D,2023-04-17,2023-04-17,2023-04-17,day,,NCT05838456,registry,registry First Submitted,
+G40_064:register:2,G40_064,register,2,D,2023-05-01,2023-05-01,2023-05-01,day,,NCT05838456,registry,registry First Posted,
+G40_064:disseminate:1,G40_064,disseminate,1,D,2023-09-18,2023-09-18,2023-09-18,day,,PubMed 37721738,paper,PubMed Entrez date (first appearance online in PubMed),
+G40_064:disseminate:2,G40_064,disseminate,2,D,2023-11-01,2023-11-01,2023-11-01,day,,PubMed 37721738,paper,journal issue date,
+G40_067:develop_validate:1,G40_067,develop_validate,1,u,,,,,,PubMed abstract,paper,"AI tool was implemented in this study, so it was necessarily built and validated beforehand",We evaluated the implementation of a computer-aided speed monitoring device during colonoscopy at a large academic endoscopy center.
+G40_067:review:1,G40_067,review,1,-,,,,,,PubMed abstract,paper,No IRB/ethics/governance approval or exemption for this study is stated in the bundle,
+G40_067:deploy_start:1,G40_067,deploy_start,1,D,2021-03-05,2021-03-05,2021-03-05,day,,PubMed abstract,paper,Start of the control period / first colonoscopies in the study period,patients ≥18 years undergoing colonoscopy between 5 March and 29 April 2021 were examined without the use of the speedometer
+G40_067:evaluation_end:1,G40_067,evaluation_end,1,D,2021-06-30,2021-06-30,2021-06-30,day,,PubMed abstract,paper,End of the intervention period / last colonoscopies in the study period,with the speedometer between 29 April and 30 June 2021.
+G40_067:reassess:1,G40_067,reassess,1,-,,,,,,bundle,paper,"No dated public record after evaluation end showing revision, continuation, or retirement of this tool",
+G40_067:deploy_start:2,G40_067,deploy_start,2,D,2021-03-01,2021-03-01,2021-03-01,day,,NCT04710251,registry,registry start date (ESTIMATED),
+G40_067:evaluation_end:2,G40_067,evaluation_end,2,D,2021-06-30,2021-06-30,2021-06-30,day,,NCT04710251,registry,registry primary completion (ESTIMATED),
+G40_067:register:1,G40_067,register,1,D,2021-01-11,2021-01-11,2021-01-11,day,,NCT04710251,registry,registry First Submitted,
+G40_067:register:2,G40_067,register,2,D,2021-01-14,2021-01-14,2021-01-14,day,,NCT04710251,registry,registry First Posted,
+G40_067:disseminate:1,G40_067,disseminate,1,D,2022-12-15,2022-12-15,2022-12-15,day,,PubMed 36519564,paper,first online publication (PubMed ArticleDate Electronic),
+G40_067:disseminate:2,G40_067,disseminate,2,D,2022-12-15,2022-12-15,2022-12-15,day,,Crossref 10.1080/00365521.2022.2154616,paper,Crossref published-online,
+G40_067:disseminate:3,G40_067,disseminate,3,D,2022-12-15,2022-12-15,2022-12-15,day,,PubMed 36519564,paper,PubMed Entrez date (first appearance online in PubMed),
+G40_067:disseminate:4,G40_067,disseminate,4,D,2023-06-15,2023-06-01,2023-06-30,month,,PubMed 36519564,paper,journal issue date,
+G40_070:develop_validate:1,G40_070,develop_validate,1,u,,,,,,PubMed abstract,paper,"the deployed system was validated in the clinical study, but no build/validation date is stated",Our study results validate our system's ability to provide accurate personalized BP models and identify the top features which can vary greatly between individuals.
+G40_070:review:1,G40_070,review,1,u,,,,,approved,full text [Clinical Study Cohort and System Architecture],paper,IRB approval for this study is mentioned without a date,"Our clinical study (protocol #181405) was reviewed and approved by UC San Diego Human Research Protections Program, which operates Institutional Review Boards (IRBs) at UC San Diego."
+G40_070:deploy_start:1,G40_070,deploy_start,1,u,,,,,,PubMed abstract,paper,"the study clearly occurred, but no start date is given","we performed a clinical study, applying our system to 25 patients with elevated BP or stage I hypertension for three consecutive months."
+G40_070:evaluation_end:1,G40_070,evaluation_end,1,u,,,,,,PubMed abstract,paper,"the study duration is stated, but no end date is given",applying our system to 25 patients with elevated BP or stage I hypertension for three consecutive months.
+G40_070:reassess:1,G40_070,reassess,1,-,,,,,,bundle,paper,no clearly post-evaluation dated record of revise/continue/retire for this same tool is established in the bundle,
+G40_070:disseminate:1,G40_070,disseminate,1,D,2021-07-19,2021-07-19,2021-07-19,day,,PubMed 34765324,paper,first online publication (PubMed ArticleDate Electronic),
+G40_070:disseminate:2,G40_070,disseminate,2,D,2021-11-12,2021-11-12,2021-11-12,day,,PubMed 34765324,paper,PubMed Entrez date (first appearance online in PubMed),
+G40_070:disseminate:3,G40_070,disseminate,3,D,2021-07-02,2021-01-01,2021-12-31,year,,PubMed 34765324,paper,journal issue date,
+G40_073:develop_validate:1,G40_073,develop_validate,1,u,,,,,,PubMed abstract,paper,"The tool was already developed for the trial, but no build/validation date is stated.","We developed OnTrack (OT), a smartphone application (app) that collects data on lapses and triggers of lapse, uses a continuously improving machine learning model to predict lapse risk, and delivers tailored interventions when risk is elevated."
+G40_073:review:1,G40_073,review,1,-,,,,,,PubMed abstract,paper,"No IRB/ethics approval, exemption, governance decision, or FDA clearance/authorization for this study is stated in the bundle.",
+G40_073:deploy_start:1,G40_073,deploy_start,1,u,,,,,,PubMed abstract,paper,"The randomized trial clearly occurred, but no calendar start date is given.",Participants (N = 181) ... were randomized to receive either the WW (formerly Weight Watchers) Beyond the Scale (BTS) digital program alone or WW plus OnTrack (WW + OT) for 10 weeks.
+G40_073:evaluation_end:1,G40_073,evaluation_end,1,u,,,,,,PubMed abstract,paper,"The evaluation had an end after the 10-week intervention period, but no calendar end date is stated.",Participants (N = 181) ... were randomized to receive either the WW (formerly Weight Watchers) Beyond the Scale (BTS) digital program alone or WW plus OnTrack (WW + OT) for 10 weeks.
+G40_073:reassess:1,G40_073,reassess,1,-,,,,,,bundle,paper,"No dated public record after the evaluation showing revision, continued use, or retirement of this same tool is present in the bundle.",
+G40_073:disseminate:1,G40_073,disseminate,1,D,2019-10-11,2019-10-11,2019-10-11,day,,Crossref 10.1093/tbm/ibz137,paper,Crossref published-online,
+G40_073:disseminate:2,G40_073,disseminate,2,D,2019-10-12,2019-10-12,2019-10-12,day,,PubMed 31602471,paper,PubMed Entrez date (first appearance online in PubMed),
+G40_073:disseminate:3,G40_073,disseminate,3,D,2019-11-25,2019-11-25,2019-11-25,day,,PubMed 31602471,paper,journal issue date,
+G40_076:develop_validate:1,G40_076,develop_validate,1,u,,,,,,PubMed abstract,paper,tool necessarily existed before this evaluation; no build/validation date stated,"Participants, users of the digital mental health app Koko, were randomly assigned to treatment or control conditions upon accessing the app"
+G40_076:review:1,G40_076,review,1,-,,,,,,bundle,paper,no IRB/ethics/governance approval or FDA decision for this study is stated in the bundle,
+G40_076:deploy_start:1,G40_076,deploy_start,1,D,2017-08-10,2017-08-10,2017-08-10,day,,registry NCT03633825,registry,actual study start date,start 2017-08-10 (ACTUAL)
+G40_076:evaluation_end:1,G40_076,evaluation_end,1,D,2017-09-20,2017-09-20,2017-09-20,day,,registry NCT03633825,registry,actual primary completion date,primary completion 2017-09-20 (ACTUAL)
+G40_076:reassess:1,G40_076,reassess,1,-,,,,,,bundle,paper,no later dated public record of revise/continue/retire for the same tool after evaluation end,
+G40_076:deploy_start:2,G40_076,deploy_start,2,D,2017-08-10,2017-08-10,2017-08-10,day,,NCT03633825,registry,registry start date (ACTUAL),
+G40_076:evaluation_end:2,G40_076,evaluation_end,2,D,2017-09-20,2017-09-20,2017-09-20,day,,NCT03633825,registry,registry primary completion (ACTUAL),
+G40_076:register:1,G40_076,register,1,D,2018-08-14,2018-08-14,2018-08-14,day,,NCT03633825,registry,registry First Submitted,
+G40_076:register:2,G40_076,register,2,D,2018-08-16,2018-08-16,2018-08-16,day,,NCT03633825,registry,registry First Posted,
+G40_076:disseminate:1,G40_076,disseminate,1,D,2019-04-15,2019-04-01,2019-04-30,month,,Crossref 10.1037/ccp0000389,paper,Crossref published-online,
+G40_076:disseminate:2,G40_076,disseminate,2,D,2019-03-19,2019-03-19,2019-03-19,day,,PubMed 30883164,paper,PubMed Entrez date (first appearance online in PubMed),
+G40_076:disseminate:3,G40_076,disseminate,3,D,2019-04-15,2019-04-01,2019-04-30,month,,PubMed 30883164,paper,journal issue date,
+G40_086:develop_validate:1,G40_086,develop_validate,1,u,,,,,,registry NCT02200432,registry,"study aims say to develop, train, and validate PERSPeCT","Aim 2: Design, Implement and Validate a customized recommendation framework ... training the model and validating its predictive performance."
+G40_086:review:1,G40_086,review,1,u,,,,,approved,full text [Study Overview],paper,IRB approval for this study,This study was approved by the University of Massachusetts Medical School Institutional Review Board.
+G40_086:deploy_start:1,G40_086,deploy_start,1,D,2014-10-16,2014-10-01,2014-10-31,month,,full text [Methods],paper,study start month stated,The study was conducted between October 2014 and January 2015.
+G40_086:evaluation_end:1,G40_086,evaluation_end,1,D,2015-01-16,2015-01-01,2015-01-31,month,,full text [Methods],paper,study end month stated,The study was conducted between October 2014 and January 2015.
+G40_086:reassess:1,G40_086,reassess,1,u,,,,,continue | scope: product/vendor,later paper PMID 32338619,paper,later evaluation of the same tool,Comparison of a Collective Intelligence Tailored Messaging System on Smoking Cessation Between African American and White People Who Smoke: Quasi-Experimental Design.
+G40_086:deploy_start:2,G40_086,deploy_start,2,D,2014-05-16,2014-05-01,2014-05-31,month,,NCT02200432,registry,registry start date (None),
+G40_086:evaluation_end:2,G40_086,evaluation_end,2,D,2015-03-16,2015-03-01,2015-03-31,month,,NCT02200432,registry,registry primary completion (ACTUAL),
+G40_086:register:1,G40_086,register,1,D,2014-07-15,2014-07-15,2014-07-15,day,,NCT02200432,registry,registry First Submitted,
+G40_086:register:2,G40_086,register,2,D,2014-07-25,2014-07-25,2014-07-25,day,,NCT02200432,registry,registry First Posted,
+G40_086:disseminate:1,G40_086,disseminate,1,D,2016-11-08,2016-11-08,2016-11-08,day,,PubMed 27826134,paper,first online publication (PubMed ArticleDate Electronic),
+G40_086:disseminate:2,G40_086,disseminate,2,D,2016-11-08,2016-11-08,2016-11-08,day,,Crossref 10.2196/jmir.6465,paper,Crossref published-online,
+G40_086:disseminate:3,G40_086,disseminate,3,D,2016-11-10,2016-11-10,2016-11-10,day,,PubMed 27826134,paper,PubMed Entrez date (first appearance online in PubMed),
+G40_086:disseminate:4,G40_086,disseminate,4,D,2016-11-08,2016-11-08,2016-11-08,day,,PubMed 27826134,paper,journal issue date,
+G40_090:develop_validate:1,G40_090,develop_validate,1,D,2018-07-02,2018-01-01,2018-12-31,year,,registry NCT03976297,registry,development date stated in registry text,"""In 2018 the Mayo Clinic developed a fully integrated information technology (IT) solution focusing on the identification of patients who may benefit from early palliative care review."""
+G40_090:review:1,G40_090,review,1,-,,,,,,bundle,paper,no dated IRB/ethics/FDA approval or exemption for this study in the bundle,
+G40_090:deploy_start:1,G40_090,deploy_start,1,D,2019-08-19,2019-08-19,2019-08-19,day,,registry NCT03976297,registry,actual study start date,"""start 2019-08-19 (ACTUAL)"""
+G40_090:evaluation_end:1,G40_090,evaluation_end,1,D,2020-11-17,2020-11-17,2020-11-17,day,,PubMed abstract,paper,end date of study period stated in abstract,"""over a 15-month period between August 19, 2019, and November 17, 2020."""
+G40_090:reassess:1,G40_090,reassess,1,-,,,,,,bundle,paper,no dated post-evaluation revision/continuation/retirement record for this tool,
+G40_090:deploy_start:2,G40_090,deploy_start,2,D,2019-08-19,2019-08-19,2019-08-19,day,,NCT03976297,registry,registry start date (ACTUAL),
+G40_090:evaluation_end:2,G40_090,evaluation_end,2,D,2020-11-18,2020-11-18,2020-11-18,day,,NCT03976297,registry,registry primary completion (ACTUAL),
+G40_090:register:1,G40_090,register,1,D,2019-06-03,2019-06-03,2019-06-03,day,,NCT03976297,registry,registry First Submitted,
+G40_090:register:2,G40_090,register,2,D,2019-06-06,2019-06-06,2019-06-06,day,,NCT03976297,registry,registry First Posted,
+G40_090:disseminate:1,G40_090,disseminate,1,D,2023-02-24,2023-02-24,2023-02-24,day,,PubMed 36842541,paper,first online publication (PubMed ArticleDate Electronic),
+G40_090:disseminate:2,G40_090,disseminate,2,D,2023-02-26,2023-02-26,2023-02-26,day,,PubMed 36842541,paper,PubMed Entrez date (first appearance online in PubMed),
+G40_090:disseminate:3,G40_090,disseminate,3,D,2023-07-16,2023-07-01,2023-07-31,month,,PubMed 36842541,paper,journal issue date,
+G40_096:develop_validate:1,G40_096,develop_validate,1,u,,,,,,PubMed abstract,paper,"tool necessarily pre-existed this trial, but no build/validation date is stated",implementing a machine learning model that predicts surgical case duration
+G40_096:review:1,G40_096,review,1,-,,,,,,no evidence in bundle,paper,no IRB/ethics/governance approval or FDA decision is stated for this study,
+G40_096:deploy_start:1,G40_096,deploy_start,1,D,2018-04-07,2018-04-07,2018-04-07,day,,PubMed abstract,paper,study start / first enrolled surgery date,"Patients undergoing colorectal and gynecology surgery ... who were scheduled more than 1 day before surgery between April 7, 2018, and June 25, 2018, were included."
+G40_096:evaluation_end:1,G40_096,evaluation_end,1,D,2018-06-25,2018-06-25,2018-06-25,day,,PubMed abstract,paper,study end / last included surgery date,"between April 7, 2018, and June 25, 2018, were included."
+G40_096:reassess:1,G40_096,reassess,1,-,,,,,,no evidence in bundle,paper,"no dated post-evaluation record of revision, continued use, or retirement of this same tool",
+G40_096:deploy_start:2,G40_096,deploy_start,2,D,2018-03-05,2018-03-05,2018-03-05,day,,NCT03471377,registry,registry start date (ACTUAL),
+G40_096:evaluation_end:2,G40_096,evaluation_end,2,D,2022-03-15,2022-03-15,2022-03-15,day,,NCT03471377,registry,registry primary completion (ACTUAL),
+G40_096:register:1,G40_096,register,1,D,2018-03-12,2018-03-12,2018-03-12,day,,NCT03471377,registry,registry First Submitted,
+G40_096:register:2,G40_096,register,2,D,2018-03-20,2018-03-20,2018-03-20,day,,NCT03471377,registry,registry First Posted,
+G40_096:disseminate:1,G40_096,disseminate,1,D,2021-01-27,2021-01-27,2021-01-27,day,,PubMed 33502448,paper,PubMed Entrez date (first appearance online in PubMed),
+G40_096:disseminate:2,G40_096,disseminate,2,D,2021-04-01,2021-04-01,2021-04-01,day,,PubMed 33502448,paper,journal issue date,
+G40_101:develop_validate:1,G40_101,develop_validate,1,u,,,,,,paper G40_101,paper,"WATS3D was used in the randomized trial, so the model must have been built and validated beforehand, but no build/validation date is stated.",Subjects received either biopsy sampling followed by WATS or WATS followed by biopsy sampling.
+G40_101:review:1,G40_101,review,1,-,,,,,,bundle,paper,No IRB/ethics/governance approval or FDA decision for this study is stated in the bundle.,
+G40_101:deploy_start:1,G40_101,deploy_start,1,D,2014-05-16,2014-05-01,2014-05-31,month,,registry NCT03008980,registry,Actual trial start date.,start 2014-05 (ACTUAL)
+G40_101:evaluation_end:1,G40_101,evaluation_end,1,D,2015-01-16,2015-01-01,2015-01-31,month,,registry NCT03008980,registry,Actual primary completion date.,primary completion 2015-01 (ACTUAL)
+G40_101:reassess:1,G40_101,reassess,1,D,2017-09-27,2017-09-27,2017-09-27,day,continue | scope: product/vendor,registry NCT03015389,registry,"Follow-on registry study of the same WATS3D tool, starting after the prior evaluation ended; indicates continued use.",Wide Area Transepithelial Sample Esophageal Biopsy Combined With Computer Assisted 3-Dimensional Tissue Analysis (WATS3D) For the Detection of High Grade Esophageal Dysplasia and Adenocarcinoma | start 2017-09-27 (ACTUAL)
+G40_101:deploy_start:2,G40_101,deploy_start,2,D,2014-05-16,2014-05-01,2014-05-31,month,,NCT03008980,registry,registry start date (ACTUAL),
+G40_101:evaluation_end:2,G40_101,evaluation_end,2,D,2015-01-16,2015-01-01,2015-01-31,month,,NCT03008980,registry,registry primary completion (ACTUAL),
+G40_101:register:1,G40_101,register,1,D,2016-12-23,2016-12-23,2016-12-23,day,,NCT03008980,registry,registry First Submitted,
+G40_101:register:2,G40_101,register,2,D,2017-01-04,2017-01-04,2017-01-04,day,,NCT03008980,registry,registry First Posted,
+G40_101:disseminate:1,G40_101,disseminate,1,D,2017-07-27,2017-07-27,2017-07-27,day,,PubMed 28757316,paper,first online publication (PubMed ArticleDate Electronic),
+G40_101:disseminate:2,G40_101,disseminate,2,D,2017-08-01,2017-08-01,2017-08-01,day,,PubMed 28757316,paper,PubMed Entrez date (first appearance online in PubMed),
+G40_101:disseminate:3,G40_101,disseminate,3,D,2018-02-14,2018-02-01,2018-02-28,month,,PubMed 28757316,paper,journal issue date,

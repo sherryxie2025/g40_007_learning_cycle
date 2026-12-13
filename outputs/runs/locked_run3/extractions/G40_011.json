@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "registry NCT03530098",
+      "basis": "AI tool necessarily existed before being used in the trial; no build/validation date stated",
+      "quote": "the investigators will send de-identified hand radiographs to the Artificial Intelligence algorithm"
+    },
+    "review": {
+      "status": "-",
+      "date": null,
+      "source": "bundle",
+      "basis": "no IRB/ethics/governance/FDA decision stated for this study",
+      "quote": "",
+      "outcome": null
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2018-07-12",
+      "source": "registry NCT03530098",
+      "basis": "actual study start date",
+      "quote": "start 2018-07-12 (ACTUAL)"
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2019-08-31",
+      "source": "registry NCT03530098",
+      "basis": "primary completion date",
+      "quote": "primary completion 2019-08-31 (ACTUAL)"
+    },
+    "reassess": {
+      "status": "-",
+      "date": null,
+      "source": "bundle",
+      "basis": "no dated post-evaluation decision to revise, continue, or retire this specific tool in the bundle",
+      "quote": "",
+      "kind": null,
+      "scope": null
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "The bundle does not provide a dated validation/build event for the model itself, only evidence that the AI algorithm was used in a prospective randomized trial. No qualifying reassessment record was identified from the listed later papers or FDA candidate."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 3761,
+    "output_tokens": 1863
+  }
+}

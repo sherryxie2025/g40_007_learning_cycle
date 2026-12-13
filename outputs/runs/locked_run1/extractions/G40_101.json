@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "PubMed abstract",
+      "basis": "tool was deployed/evaluated in this trial, so it must have been built and validated beforehand",
+      "quote": "We performed a randomized trial of referred BE patients undergoing surveillance at 16 medical centers."
+    },
+    "review": {
+      "status": "-",
+      "date": null,
+      "source": "bundle (no IRB/FDA record)",
+      "basis": "no dated or undated IRB/ethics/governance approval or FDA clearance for this study in the bundle",
+      "quote": "",
+      "outcome": null
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2014-05",
+      "source": "registry NCT03008980",
+      "basis": "actual study start date",
+      "quote": "start 2014-05 (ACTUAL)"
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2015-01",
+      "source": "registry NCT03008980",
+      "basis": "actual primary completion date",
+      "quote": "primary completion 2015-01 (ACTUAL)"
+    },
+    "reassess": {
+      "status": "D",
+      "date": "2016-04",
+      "source": "registry candidate NCT02988934",
+      "basis": "earliest later public record of continued use via follow-on WATS3D registry start date after evaluation ended",
+      "quote": "NCT02988934: The WATS3D (Wide Area Transepithelial Sample Biopsy With 3-Dimensional Computer-Assisted Analysis) U.S. Registry | start 2016-04 (None) | TERMINATED | CDx Diagnostics",
+      "kind": "continue",
+      "scope": "product/vendor"
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "No evidence in the bundle for a dated or undated IRB/ethics approval or FDA decision. The reassessment is inferred from the later WATS3D registry candidate; it is the earliest post-evaluation dated record showing continued use of the same tool."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 3994,
+    "output_tokens": 2335
+  }
+}

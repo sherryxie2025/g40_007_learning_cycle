@@ -1,0 +1,8 @@
+indicator,query_runs_unmodified,reference_cycles_with_value,pipeline_run1_cycles_with_value
+T1,yes,2/29,1/29
+T2,yes,26/29,26/29
+T3,yes,26/29,26/29
+T4,yes,25/29,25/29
+C1,yes,17/29,14/29
+R1,yes,n/a (design tier not part of the verification tab),29/29
+S1,yes,17/29,14/29

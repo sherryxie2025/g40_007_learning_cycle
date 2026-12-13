@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "registry NCT03015454",
+      "basis": "tool was already developed and validated before this trial",
+      "quote": "A sepsis early warning predictive algorithm, InSight, has been developed and validated on a large, diverse patient cohort."
+    },
+    "review": {
+      "status": "u",
+      "date": null,
+      "source": "full text [Enrolment and study design]",
+      "basis": "UCSF IRB approval for this study; no approval date stated",
+      "quote": "This study was approved by the UCSF Institutional Review Board with a waiver of informed consent for all patients.",
+      "outcome": "approved"
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2016-12",
+      "source": "full text [Methods]",
+      "basis": "trial start period begins",
+      "quote": "We conducted a randomised controlled clinical trial ... from December 2016 to February 2017."
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2017-02",
+      "source": "full text [Methods]",
+      "basis": "trial end period",
+      "quote": "We conducted a randomised controlled clinical trial ... from December 2016 to February 2017."
+    },
+    "reassess": {
+      "status": "D",
+      "date": "2017-07-01",
+      "source": "registry NCT03235193",
+      "basis": "start date of follow-on Dascena sepsis algorithm study after this trial ended",
+      "quote": "NCT03235193: Predictive algoRithm for EValuation and Intervention in SEpsis | start 2017-07-01 (ACTUAL) | COMPLETED | Dascena",
+      "kind": "continue",
+      "scope": "product/vendor"
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "Reassess is coded from the earliest post-trial Dascena sepsis-algorithm registry record in the bundle; the registry title does not name InSight explicitly, so this linkage is slightly inferential but consistent with the bundle's follow-on candidates and vendor."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 5505,
+    "output_tokens": 2906
+  }
+}

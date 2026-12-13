@@ -1,0 +1,323 @@
+{
+  "paper_id": "G40_020",
+  "title": "Impact of Artificial Intelligence on Miss Rate of Colorectal Neoplasia",
+  "tool": "GI Genius (CB-17-08 CADe, Cosmo AI/Medtronic)",
+  "search_terms": [
+    "GI Genius",
+    "GI Genius CADe",
+    "CB-17-08"
+  ],
+  "pubmed_title_match": 1.0,
+  "pubmed": {
+    "pmid": "35304117",
+    "title": "Impact of Artificial Intelligence on Miss Rate of Colorectal Neoplasia.",
+    "journal": "Gastroenterology",
+    "abstract": "BACKGROUND & AIMS: Artificial intelligence (AI) may detect colorectal polyps that have been missed due to perceptual pitfalls. By reducing such miss rate, AI may increase the detection of colorectal neoplasia leading to a higher degree of colorectal cancer (CRC) prevention. METHODS: Patients undergoing CRC screening or surveillance were enrolled in 8 centers (Italy, UK, US), and randomized (1:1) to undergo 2 same-day, back-to-back colonoscopies with or without AI (deep learning computer aided diagnosis endoscopy) in 2 different arms, namely AI followed by colonoscopy without AI or vice-versa. Adenoma miss rate (AMR) was calculated as the number of histologically verified lesions detected at second colonoscopy divided by the total number of lesions detected at first and second colonoscopy. Mean number of lesions detected in the second colonoscopy and proportion of false negative subjects (no lesion at first colonoscopy and at least 1 at second) were calculated. Odds ratios (ORs) and 95% confidence intervals (CIs) were adjusted by endoscopist, age, sex, and indication for colonoscopy. Adverse events were also measured. RESULTS: A total of 230 subjects (116 AI first, 114 standard colonoscopy first) were included in the study analysis. AMR was 15.5% (38 of 246) and 32.4% (80 of 247) in the arm with AI and non-AI colonoscopy first, respectively (adjusted OR, 0.38; 95% CI, 0.23-0.62). In detail, AMR was lower for AI first for the ≤5 mm (15.9% vs 35.8%; OR, 0.34; 95% CI, 0.21-0.55) and nonpolypoid lesions (16.8% vs 45.8%; OR, 0.24; 95% CI, 0.13-0.43), and it was lower both in the proximal (18.3% vs 32.5%; OR, 0.46; 95% CI, 0.26-0.78) and distal colon (10.8% vs 32.1%; OR, 0.25; 95% CI, 0.11-0.57). Mean number of adenomas at second colonoscopy was lower in the AI-first group as compared with non-AI colonoscopy first (0.33 ± 0.63 vs 0.70 ± 0.97, P < .001). False negative rates were 6.8% (3 of 44 patients) and 29.6% (13 of 44) in the AI and non-AI first arms, respectively (OR, 0.17; 95% CI, 0.05-0.67). No difference in the rate of adverse events was found between the 2 groups. CONCLUSIONS: AI resulted in an approximately 2-fold reduction in miss rate of colorectal neoplasia, supporting AI-benefit in reducing perceptual errors for small and subtle lesions at standard colonoscopy. CLINICALTRIALS: gov, Number: NCT03954548.",
+    "article_date_electronic": "2022-03-15",
+    "journal_issue_date": "2022-07",
+    "history": {
+      "received": "2022-01-14",
+      "revised": "2022-02-17",
+      "accepted": "2022-03-04",
+      "pubmed": "2022-03-20",
+      "entrez": "2022-03-19"
+    },
+    "doi": "10.1053/j.gastro.2022.03.007",
+    "pmcid": null,
+    "databank_ids": [
+      "NCT03954548"
+    ],
+    "crossref_online": null
+  },
+  "fulltext_note": "no PMCID",
+  "fulltext_snippets": [],
+  "registries": [
+    {
+      "nct": "NCT03954548",
+      "brief_title": "CB-17-08 Augmented Endoscopy System for Mucosal Lesion Detection During Colonoscopy for Colon Rectal Cancer.",
+      "first_submitted": "2019-05-15",
+      "first_posted": "2019-05-17",
+      "start": "2020-02-17",
+      "start_type": "ACTUAL",
+      "primary_completion": "2021-05-07",
+      "primary_completion_type": "ACTUAL",
+      "completion": "2021-05-07",
+      "completion_type": "ACTUAL",
+      "overall_status": "COMPLETED",
+      "study_type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "intervention_model": "PARALLEL",
+      "sponsor": "Cosmo Artificial Intelligence-AI Ltd",
+      "interventions": [
+        "CB-17-08 CADe"
+      ],
+      "description_snippets": [
+        "Study procedure: Patients will be randomized (1:1) to one of the arms by an IWRS system.",
+        "Randomization will be stratified by study endoscopist, to balance the number of patients randomized to either of the study groups (1:1) within the same endoscopist, by age (from to 45 to \\<65 years old; ≥65 years old) and by reason for colonoscopy (screening, surveillance \\<3 years from previous colonoscopy, surveillance 3-10 years from previous colonoscopy).",
+        "Each endoscopist shall not enrol more than 90 patients.",
+        "The randomized allocation will determine whether patients will undergo standard high-definition white light colonoscopy with CB-17-08 immediately followed by standard high definition white light colonoscopy or standard high definition white light colonoscopy followed by standard high definition white light colonoscopy with CB-17-08.",
+        "Time to reach the caecum and time to withdrawal from caecum to exit will be recorded for each colonoscopy.",
+        "On the basis of histological examination, polyps will be categorized according to revised Vienna classification and serrated lesion classification."
+      ],
+      "role": "listed for this paper"
+    }
+  ],
+  "followon_registry_candidates": [
+    {
+      "nct": "NCT04441580",
+      "title": "Assessing the Additional Neoplasia Yield of Computer-aided Colonoscopy in a Screening Setting",
+      "start": "2020-05-04",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "Fondazione Poliambulanza Istituto Ospedaliero"
+    },
+    {
+      "nct": "NCT04589078",
+      "title": "Polyp REcognition Assisted by a Device Interactive Characterization Tool - The PREDICT Study",
+      "start": "2020-09-08",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "Cosmo Artificial Intelligence-AI Ltd"
+    },
+    {
+      "nct": "NCT04723758",
+      "title": "COLO-DETECT: Can an Artificial Intelligence Device Increase Detection of Polyps During Colonoscopy?",
+      "start": "2021-03-29",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "South Tyneside and Sunderland NHS Foundation Trust"
+    },
+    {
+      "nct": "NCT04673136",
+      "title": "Usefulness of GI-GENIUS in FIT-based Colorectal Cancer Screening Program.",
+      "start": "2021-04-01",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "Asociación Española de Gastroenterología"
+    },
+    {
+      "nct": "NCT04884581",
+      "title": "Characterization of Colorectal Neoplasia",
+      "start": "2021-05-12",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "Nuovo Regina Margherita Hospital"
+    },
+    {
+      "nct": "NCT04909671",
+      "title": "Evaluation of ArTificial Intelligence System (Gi-Genius) for adenoMa dEtection in Lynch Syndrome.",
+      "start": "2021-09-13",
+      "start_type": "ACTUAL",
+      "status": "UNKNOWN",
+      "sponsor": "Hospital Clinic of Barcelona"
+    },
+    {
+      "nct": "NCT06216405",
+      "title": "Performance of Artificial Intelligence in Colonoscopy for Right Colon Polyp Detection",
+      "start": "2022-01-20",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "Groupe Hospitalier Diaconesses Croix Saint-Simon"
+    },
+    {
+      "nct": "NCT05141409",
+      "title": "The COMBO CAD Study",
+      "start": "2022-01-26",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "Istituto Clinico Humanitas"
+    },
+    {
+      "nct": "NCT05500248",
+      "title": "Artificial Intelligence for Leaving in Situ Colorectal Polyps.",
+      "start": "2022-10-01",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "University of Roma La Sapienza"
+    },
+    {
+      "nct": "NCT05754229",
+      "title": "Accuracy of Real Time Characterization in Artificial Intelligence-assisted Colonoscopy",
+      "start": "2022-10-01",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "Ismail Gögenur"
+    },
+    {
+      "nct": "NCT05888623",
+      "title": "Computer Assisted Detection of Neoplasia During Colonoscopy Evaluation",
+      "start": "2022-10-01",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "VA Puget Sound Health Care System"
+    },
+    {
+      "nct": "NCT05594576",
+      "title": "Comparison of the ENDOCUFF VISION® Endoscopy Cap Coupled With GI GENIUS™ Artificial Intelligence Compared to Each Device Alone in Improving Colonic Adenoma Detection Rate During Colonoscopy",
+      "start": "2022-10-18",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "Centre Hospitalier Universitaire de Nīmes"
+    },
+    {
+      "nct": "NCT05822895",
+      "title": "Review of the Impact of a Computer-aided Real-time Polyp Detection System on Adult Colonoscopy",
+      "start": "2023-01-02",
+      "start_type": "ACTUAL",
+      "status": "RECRUITING",
+      "sponsor": "Sengkang General Hospital"
+    },
+    {
+      "nct": "NCT05391477",
+      "title": "Artificial Intelligence for Diminutive Polyp Characterization",
+      "start": "2023-02-27",
+      "start_type": "ACTUAL",
+      "status": "UNKNOWN",
+      "sponsor": "Hospital Universitario La Fe"
+    },
+    {
+      "nct": "NCT05244278",
+      "title": "Artificial Intelligence (AI) Assisted Real-time Adenoma Detection and Classification During Colonoscopies",
+      "start": "2023-08-01",
+      "start_type": "ACTUAL",
+      "status": "RECRUITING",
+      "sponsor": "Centre hospitalier de l'Université de Montréal (CHUM)"
+    }
+  ],
+  "fda_510k_candidates": [
+    {
+      "k_number": "DEN200055",
+      "decision_date": "2021-04-09",
+      "date_received": "2020-09-08",
+      "device_name": "GI Genius",
+      "applicant": "Cosmo Artificial Intelligence - Ai, Ltd.",
+      "decision": "Unknown"
+    },
+    {
+      "k_number": "K211951",
+      "decision_date": "2021-07-23",
+      "date_received": "2021-06-23",
+      "device_name": "GI Genius",
+      "applicant": "Cosmo Artificial Intelligence - Ai, Ltd.",
+      "decision": "Substantially Equivalent"
+    },
+    {
+      "k_number": "K231143",
+      "decision_date": "2023-05-19",
+      "date_received": "2023-04-21",
+      "device_name": "GI Genius System 100 and GI Genius System 200",
+      "applicant": "Cosmo Artificial Intelligence - Ai, Ltd.",
+      "decision": "Substantially Equivalent"
+    },
+    {
+      "k_number": "K233964",
+      "decision_date": "2024-01-12",
+      "date_received": "2023-12-15",
+      "device_name": "GI Genius Module 100 (GGM100.US); GI Genius Module 200 (GGM200.US); ColonPRO 4.0 (CPRO40.US)",
+      "applicant": "Cosmo Artificial Intelligence - Ai, Ltd.",
+      "decision": "Substantially Equivalent"
+    },
+    {
+      "k_number": "K241887",
+      "decision_date": "2024-07-25",
+      "date_received": "2024-06-28",
+      "device_name": "GI Genius Module 100 (GGM100.US); GI Genius Module 200 (GGM200.US); ColonPRO 4.0 (CPRO40.US); GI Genius Module 300 (GGM300-US); ColonPRO 4.0 (CPRO40S-US)",
+      "applicant": "Cosmo Artificial Intelligence - Ai, Ltd.",
+      "decision": "Substantially Equivalent"
+    },
+    {
+      "k_number": "K261369",
+      "decision_date": "2026-05-29",
+      "date_received": "2026-04-27",
+      "device_name": "GI Genius Module 300 (GGM300-US);ColonPRO US (CPRO403S-US)",
+      "applicant": "Cosmo Artificial Intelligence - Ai, Ltd.",
+      "decision": "Substantially Equivalent"
+    }
+  ],
+  "later_paper_candidates": [
+    {
+      "pmid": "34263163",
+      "pmcid": "PMC8252334",
+      "title": "Artificial intelligence for identification and characterization of colonic polyps.",
+      "first_publication_date": "2021-01-01",
+      "abstract_start": "Colonoscopy remains the gold standard exam for colorectal cancer screening due to its ability to detect and resect pre-cancerous lesions in the colon. However, its performance is greatly operator dependent. Studies have shown that up to one-quarter of colorectal polyps can be missed on a single colonoscopy, leading to high rates of interval colorectal cancer. In addition, the American Society for Gastrointestinal End"
+    },
+    {
+      "pmid": "34179779",
+      "pmcid": "PMC8207267",
+      "title": "Artificial intelligence for the detection of polyps or cancer with colon capsule endoscopy.",
+      "first_publication_date": "2021-01-01",
+      "abstract_start": "Colorectal cancer is common and can be devastating, with long-term survival rates vastly improved by early diagnosis. Colon capsule endoscopy (CCE) is increasingly recognised as a reliable option for colonic surveillance, but widespread adoption has been slow for several reasons, including the time-consuming reading process of the CCE recording. Automated image recognition and artificial intelligence (AI) are appeali"
+    },
+    {
+      "pmid": "33434961",
+      "pmcid": "PMC8182250",
+      "title": "Artificial Intelligence in Lower Gastrointestinal Endoscopy: The Current Status and Future Perspective.",
+      "first_publication_date": "2021-01-13",
+      "abstract_start": "The present manuscript aims to review the history, recent advances, evidence, and challenges of artificial intelligence (AI) in colonoscopy. Although it is mainly focused on polyp detection and characterization, it also considers other potential applications (i.e., inflammatory bowel disease) and future perspectives. Some of the most recent algorithms show promising results that are similar to human expert performanc"
+    },
+    {
+      "pmid": "33922402",
+      "pmcid": "PMC8161764",
+      "title": "Artificial Intelligence in Colorectal Cancer Screening, Diagnosis and Treatment. A New Era.",
+      "first_publication_date": "2021-04-23",
+      "abstract_start": "The development of artificial intelligence (AI) algorithms has permeated the medical field with great success. The widespread use of AI technology in diagnosing and treating several types of cancer, especially colorectal cancer (CRC), is now attracting substantial attention. CRC, which represents the third most commonly diagnosed malignancy in both men and women, is considered a leading cause of cancer-related deaths"
+    },
+    {
+      "pmid": "33902503",
+      "pmcid": "PMC8077886",
+      "title": "Medical needs related to the endoscopic technology and colonoscopy for colorectal cancer diagnosis.",
+      "first_publication_date": "2021-04-26",
+      "abstract_start": " Background The high incidence and mortality rate of colorectal cancer require new technologies to improve its early diagnosis. This study aims at extracting the medical needs related to the endoscopic technology and the colonoscopy procedure currently used for colorectal cancer diagnosis, essential for designing these demanded technologies. Methods Semi-structured interviews and an online survey were used. Results S"
+    },
+    {
+      "pmid": "34239268",
+      "pmcid": "PMC8240061",
+      "title": "Usefulness of artificial intelligence in gastric neoplasms.",
+      "first_publication_date": "2021-06-01",
+      "abstract_start": "Recently, studies in many medical fields have reported that image analysis based on artificial intelligence (AI) can be used to analyze structures or features that are difficult to identify with human eyes. To diagnose early gastric cancer, related efforts such as narrow-band imaging technology are on-going. However, diagnosis is often difficult. Therefore, a diagnostic method based on AI for endoscopic imaging was d"
+    },
+    {
+      "pmid": "34617420",
+      "pmcid": "PMC8259277",
+      "title": "Current status and limitations of artificial intelligence in colonoscopy.",
+      "first_publication_date": "2021-06-07",
+      "abstract_start": " Background Artificial intelligence (AI) using deep learning methods for polyp detection (CADe) and characterization (CADx) is on the verge of clinical application. CADe already implied its potential use in randomized controlled trials. Further efforts are needed to take CADx to the next level of development. Aim This work aims to give an overview of the current status of AI in colonoscopy, without going into too muc"
+    },
+    {
+      "pmid": "34222622",
+      "pmcid": "PMC8211486",
+      "title": "Artificial intelligence-assisted colonic endocytoscopy for cancer recognition: a multicenter study.",
+      "first_publication_date": "2021-06-17",
+      "abstract_start": " Background and study aims   Large adenomas are sometimes misidentified as cancers during colonoscopy and are surgically removed. To address this overtreatment, we developed an artificial intelligence (AI) tool that identified cancerous pathology in vivo with high specificity. We evaluated our AI tool under the supervision of a government agency to obtain regulatory approval.  Patients and methods   The AI tool outpu"
+    },
+    {
+      "pmid": "34207226",
+      "pmcid": "PMC8235696",
+      "title": "Computer-Aided Detection False Positives in Colonoscopy.",
+      "first_publication_date": "2021-06-18",
+      "abstract_start": "Randomized control trials and meta-analyses comparing colonoscopies with and without computer-aided detection (CADe) assistance showed significant increases in adenoma detection rates (ADRs) with CADe. A major limitation of CADe is its false positives (FPs), ranked 3rd in importance among 59 research questions in a modified Delphi consensus review. The definition of FPs varies. One commonly used definition defines an"
+    },
+    {
+      "pmid": "34259645",
+      "pmcid": "PMC8319784",
+      "title": "Diagnostic Accuracy of Artificial Intelligence and Computer-Aided Diagnosis for the Detection and Characterization of Colorectal Polyps: Systematic Review and Meta-analysis.",
+      "first_publication_date": "2021-07-14",
+      "abstract_start": " Background Colonoscopy reduces the incidence of colorectal cancer (CRC) by allowing detection and resection of neoplastic polyps. Evidence shows that many small polyps are missed on a single colonoscopy. There has been a successful adoption of artificial intelligence (AI) technologies to tackle the issues around missed polyps and as tools to increase the adenoma detection rate (ADR). Objective The aim of this review"
+    },
+    {
+      "pmid": "41647950",
+      "pmcid": "PMC12850851",
+      "title": "The brave new world of artificial intelligence: dawn of a new era.",
+      "first_publication_date": "2023-02-28",
+      "abstract_start": ""
+    },
+    {
+      "pmid": "36907170",
+      "pmcid": "PMC10626328",
+      "title": "The imitation game: a review of the use of artificial intelligence in colonoscopy, and endoscopists' perceptions thereof.",
+      "first_publication_date": "2023-03-10",
+      "abstract_start": "The development of deep learning systems in artificial intelligence (AI) has enabled advances in endoscopy, and AI-aided colonoscopy has recently been ushered into clinical practice as a clinical decision-support tool. This has enabled real-time AI-aided detection of polyps with a higher sensitivity than the average endoscopist, and evidence to support its use has been promising thus far. This review article provides"
+    }
+  ]
+}

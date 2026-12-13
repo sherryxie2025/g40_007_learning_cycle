@@ -1,0 +1,184 @@
+{
+  "paper_id": "G40_012",
+  "title": "Effect of Integrating Machine Learning Mortality Estimates With Behavioral Nudges to Clini",
+  "tool": "Penn 180-day mortality ML algorithm + behavioral nudges",
+  "search_terms": [
+    "Penn 180-day mortality",
+    "Penn mortality model",
+    "180-day mortality model"
+  ],
+  "pubmed_title_match": 1.0,
+  "pubmed": {
+    "pmid": "33057696",
+    "title": "Effect of Integrating Machine Learning Mortality Estimates With Behavioral Nudges to Clinicians on Serious Illness Conversations Among Patients With Cancer: A Stepped-Wedge Cluster Randomized Clinical Trial.",
+    "journal": "JAMA oncology",
+    "abstract": "IMPORTANCE: Serious illness conversations (SICs) are structured conversations between clinicians and patients about prognosis, treatment goals, and end-of-life preferences. Interventions that increase the rate of SICs between oncology clinicians and patients may improve goal-concordant care and patient outcomes. OBJECTIVE: To determine the effect of a clinician-directed intervention integrating machine learning mortality predictions with behavioral nudges on motivating clinician-patient SICs. DESIGN, SETTING, AND PARTICIPANTS: This stepped-wedge cluster randomized clinical trial was conducted across 20 weeks (from June 17 to November 1, 2019) at 9 medical oncology clinics (8 subspecialty oncology and 1 general oncology clinics) within a large academic health system in Pennsylvania. Clinicians at the 2 smallest subspecialty clinics were grouped together, resulting in 8 clinic groups randomly assigned to the 4 intervention wedge periods. Included participants in the intention-to-treat analyses were 78 oncology clinicians who received SIC training and their patients (N = 14 607) who had an outpatient oncology encounter during the study period. INTERVENTIONS: (1) Weekly emails to oncology clinicians with SIC performance feedback and peer comparisons; (2) a list of up to 6 high-risk patients (≥10% predicted risk of 180-day mortality) scheduled for the next week, estimated using a validated machine learning algorithm; and (3) opt-out text message prompts to clinicians on the patient's appointment day to consider an SIC. Clinicians in the control group received usual care consisting of weekly emails with cumulative SIC performance. MAIN OUTCOMES AND MEASURES: Percentage of patient encounters with an SIC in the intervention group vs the usual care (control) group. RESULTS: The sample consisted of 78 clinicians and 14 607 patients. The mean (SD) age of patients was 61.9 (14.2) years, 53.7% were female, and 70.4% were White. For all encounters, SICs were conducted among 1.3% in the control group and 4.6% in the intervention group, a significant difference (adjusted difference in percentage points, 3.3; 95% CI, 2.3-4.5; P < .001). Among 4124 high-risk patient encounters, SICs were conducted among 3.6% in the control group and 15.2% in the intervention group, a significant difference (adjusted difference in percentage points, 11.6; 95% CI, 8.2-12.5; P < .001). CONCLUSIONS AND RELEVANCE: In this stepped-wedge cluster randomized clinical trial, an intervention that delivered machine learning mortality predictions with behavioral nudges to oncology clinicians significantly increased the rate of SICs among all patients and among patients with high mortality risk who were targeted by the intervention. Behavioral nudges combined with machine learning mortality predictions can positively influence clinician behavior and may be applied more broadly to improve care near the end of life. TRIAL REGISTRATION: ClinicalTrials.gov Identifier: NCT03984773.",
+    "article_date_electronic": "2020-12-10",
+    "journal_issue_date": "2020-12-01",
+    "history": {
+      "pubmed": "2020-10-16",
+      "entrez": "2020-10-15"
+    },
+    "doi": "10.1001/jamaoncol.2020.4759",
+    "pmcid": "PMC7563672",
+    "databank_ids": [
+      "NCT03984773"
+    ],
+    "crossref_online": [
+      "2020-12-10",
+      "published-online"
+    ]
+  },
+  "fulltext_note": "PMC7563672: open-access full text",
+  "fulltext_snippets": [
+    "[Importance] Interventions that increase the rate of SICs between oncology clinicians and patients may improve goal-concordant care and patient outcomes.",
+    "[Design, Setting, and Participants] This stepped-wedge cluster randomized clinical trial was conducted across 20 weeks (from June 17 to November 1, 2019) at 9 medical oncology clinics (8 subspecialty oncology and 1 general oncology clinics) within a large academic health system in Pennsylvania.",
+    "[Trial Registration] ClinicalTrials.gov Identifier: NCT03984773",
+    "[Study Design] This was a stepped-wedge cluster randomized clinical trial (NCT03984773) among 9 medical oncology clinics in the University of Pennsylvania Health System.24 The trial included five 4-week wedges and was conducted from June 17 to November 1, 2019.",
+    "[Study Design] The trial protocol was approved by the University of Pennsylvania institutional review board (trial protocol in Supplement 1),25 which also granted a waiver for the requirement to obtain informed consent because this study was an evaluation of a health system initiative that posed minimal risk to clinicians and patients.",
+    "[Interventions] Second, the email included a link to a secure dashboard in which clinicians could review patients scheduled for the following week in their clinic who had a high risk of mortality; these were described as patients “who may benefit from an SIC.” Mortality risk was determined by a previously validated ML algorithm, which used structured electronic health record (EHR) data to predict risk of 180-day mortality.2 Every Thursday morning, the algorithm generated mortality risk predictions for all patients with a scheduled encounter during the following week with an eligible clinician.",
+    "[Statistical Analysis] Analyses were conducted between January 6 and March 9, 2020.",
+    "[Serious Illness Conversations] Among high-risk patients, SICs were conducted in 77 of 2125 control encounters (3.6%) and 304 of 1999 intervention encounters (15.2%) (eFigure 3 in Supplement 2).",
+    "[Advanced Care Planning Conversations] Among high-risk patients, ACPs were conducted in 124 of 2125 control encounters (5.8%) and 350 of 1999 intervention encounters (17.5%).",
+    "[Discussion] Targeting SICs to high-risk patients at risk of short-term mortality may result in improved goal-concordant care, which was not shown in a previous randomized clinical trial of an intervention consisting primarily of training on the Serious Illness Conversation Guide.21,22 The cohort in that trial consisted of individuals who died.",
+    "[Discussion] Second, although several trials have prospectively integrated ML risk predictions into clinical care, few studies have shown that interventions that involve ML predictions can positively influence clinical care or decision-making.38,39 Our intervention illustrates that generalizable behavioral principles combined with ML predictions may inform more accurate, individualized prognoses that clinicians and patients use to guide treatment decisions and ensure receipt of goal-concordant care.",
+    "[Discussion] Although the present study cannot disentangle the effects of individual intervention components, setting the default to a desired behavior—in this instance, defaulting clinicians to receive notifications encouraging SICs with high-risk patients—is a powerful nudge that has been widely applied in medicine to change behavior and may be the most impactful component.28 Future research should use head-to-head comparisons to identify which intervention components deliver the most benefit and how an integrated EHR-based mortality prediction tool can be generalized to other health systems."
+  ],
+  "registries": [
+    {
+      "nct": "NCT03984773",
+      "brief_title": "Machine-Generated Mortality Estimates and Nudges to Promote Advance Care Planning Discussion Among Cancer Patients",
+      "first_submitted": "2019-06-10",
+      "first_posted": "2019-06-13",
+      "start": "2019-07-15",
+      "start_type": "ACTUAL",
+      "primary_completion": "2019-11-01",
+      "primary_completion_type": "ACTUAL",
+      "completion": "2020-04-19",
+      "completion_type": "ACTUAL",
+      "overall_status": "COMPLETED",
+      "study_type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "intervention_model": "PARALLEL",
+      "sponsor": "University of Pennsylvania",
+      "interventions": [
+        "Nudge"
+      ],
+      "description_snippets": [
+        "This study will use a stepped-wedge cluster randomized trial to evaluate the effect of a health system initiative using machine learning algorithms and behavioral nudges to prompt oncologists to have serious illness conversations with patients at high-risk of short-term mortality.",
+        "This study will use a stepped-wedge, cluster randomized trial to evaluate the effect of a health system initiative using machine learning algorithms and behavioral nudges to prompt oncologists to have serious illness conversations with patients at high-risk of short-term mortality."
+      ],
+      "role": "listed for this paper"
+    },
+    {
+      "nct": "NCT04867850",
+      "brief_title": "Effect of Behavioral Nudges on Serious Illness Conversation Documentation",
+      "first_submitted": "2021-04-27",
+      "first_posted": "2021-04-30",
+      "start": "2021-09-09",
+      "start_type": "ACTUAL",
+      "primary_completion": "2022-09-09",
+      "primary_completion_type": "ACTUAL",
+      "completion": "2022-09-09",
+      "completion_type": "ACTUAL",
+      "overall_status": "COMPLETED",
+      "study_type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "intervention_model": "FACTORIAL",
+      "sponsor": "Abramson Cancer Center at Penn Medicine",
+      "interventions": [
+        "Usual Care",
+        "Clinician Nudge",
+        "Patient Nudge"
+      ],
+      "description_snippets": [
+        "The main purpose of this research study is to evaluate the effectiveness of \"nudges\" to clinicians, to patients, or to both in increasing Serious Illness Conversation (SIC) documentation; and to identify moderators of implementation effects on SIC documentation.",
+        "The investigators will conduct a four-arm pragmatic cluster randomize clinical trial to test the effectiveness of nudges to clinicians, nudges to patients, or nudges to both in increasing the frequency and timeliness of SIC documentation in cancer patients vs. usual care (UC).",
+        "The investigators hypothesize that each of the implementation strategy arms will significantly increase SIC documentation compared to UC and that the combination of nudges to clinicians and to patients will be the most effective.",
+        "However, most patients with advanced cancer die without a documented SIC and there are well-documented health disparities in implementation for racial and ethnic minorities.",
+        "There is critical need to develop, test, and disseminate strategies to improve the frequency of SICs.",
+        "Implementation strategies informed by behavioral economics are ideally suited to address this problem, which is fundamentally one of clinician and patient behavior change.",
+        "The investigators' preliminary work demonstrates the effectiveness of an implementation strategy focusing on a clinician nudge, consisting of performance feedback and targeted text messages identifying patients at high risk of mortality based on a validated machine learning prognostic algorithm.",
+        "However, clinicians still did not document SICs for over half of patients, illustrating the limitations of a clinician-directed implementation strategy alone.",
+        "This study will expand on these preliminary findings to evaluate the synergy between clinician- and patient-directed nudges to increase SIC documentation.",
+        "The main purpose of this research study is to evaluate the effectiveness of nudges to clinicians, to patients, or to both in increasing Serious Illness Conversation (SIC) documentation; and to identify moderators of implementation effects on SIC documentation.",
+        "The investigators will conduct a four-arm pragmatic cluster randomize clinical trial to test the effectiveness of nudges to clinicians, nudges to patients, or nudges to both in increasing the frequency and timeliness of SIC documentation in cancer patients vs. usual care (UC)."
+      ],
+      "role": "also linked"
+    }
+  ],
+  "followon_registry_candidates": [],
+  "fda_510k_candidates": [],
+  "later_paper_candidates": [
+    {
+      "pmid": "32853223",
+      "pmcid": "PMC7451512",
+      "title": "Clinical Analytics Prediction Engine (CAPE): Development, electronic health record integration and prospective validation of hospital mortality, 180-day mortality and 30-day readmission risk prediction models.",
+      "first_publication_date": "2020-08-27",
+      "abstract_start": " Background Numerous predictive models in the literature stratify patients by risk of mortality and readmission. Few prediction models have been developed to optimize impact while sustaining sufficient performance. Objective We aimed to derive models for hospital mortality, 180-day mortality and 30-day readmission, implement these models within our electronic health record and prospectively validate these models for "
+    },
+    {
+      "pmid": "33646272",
+      "pmcid": "PMC7922240",
+      "title": "Reperfusion Treatment and Stroke Outcomes in Hospitals With Telestroke Capacity.",
+      "first_publication_date": "2021-05-01",
+      "abstract_start": " Importance Telestroke is increasingly used in hospital emergency departments, but there has been limited research on its impact on treatment and outcomes. Objective To describe differences in care patterns and outcomes among patients with acute ischemic stroke who present to hospitals with and without telestroke capacity. Design, setting, and participants Patients with acute ischemic stroke who first presented to ho"
+    },
+    {
+      "pmid": "35081441",
+      "pmcid": "PMC9018538",
+      "title": "Palliative Care Exposure Relative to Predicted Risk of Six-Month Mortality in Hospitalized Adults.",
+      "first_publication_date": "2022-01-23",
+      "abstract_start": " Context The optimal strategy for implementing mortality-predicting algorithms to facilitate clinical care, prognostic discussions, and palliative care interventions remains unknown. Objectives To develop and validate a real-time predictive model for 180 day mortality using routinely available clinical and laboratory admission data and determine if palliative care exposure varies with predicted mortality risk. Method"
+    },
+    {
+      "pmid": "36895828",
+      "pmcid": "PMC9990453",
+      "title": "Albumin Level is Associated with Short-Term and Long-Term Outcomes in Sepsis Patients Admitted in the ICU: A Large Public Database Retrospective Research.",
+      "first_publication_date": "2023-03-03",
+      "abstract_start": " Objective This study aimed to explore the relationship between albumin level with short- and long-term outcomes in sepsis patients admitted in the intensive care unit (ICU) based on a large public database to provide clinical evidence for physicians to make individualized plans of albumin supplementation. Methods Sepsis patients admitted in the ICU in MIMIC-IV were included. Different models were performed to invest"
+    },
+    {
+      "pmid": "37248291",
+      "pmcid": "PMC10225766",
+      "title": "The relationship between serum ferritin level and clinical outcomes in sepsis based on a large public database.",
+      "first_publication_date": "2023-05-29",
+      "abstract_start": "This study aimed to investigate the relationship between serum ferritin level and prognosis in sepsis. It also explored the potential prognostic value of serum ferritin for predicting outcomes in sepsis based on a large public database. Sepsis patients in MIMIC-IV database were included. Different models including crude model (adjusted for none), model I (adjusted for age and gender) and model II (adjusted for all po"
+    },
+    {
+      "pmid": "38844938",
+      "pmcid": "PMC11157750",
+      "title": "Association of the TyG index with prognosis in surgical intensive care patients: data from the MIMIC-IV.",
+      "first_publication_date": "2024-06-06",
+      "abstract_start": " Background The triglyceride-glucose (TyG) index, a tool for assessing insulin resistance, is increasingly recognized for its ability to predict cardiovascular and metabolic risks. However, its relationship with trauma and surgical patient prognosis is understudied. This study investigated the correlation between the TyG index and mortality risk in surgical/trauma ICU patients to identify high-risk individuals and im"
+    },
+    {
+      "pmid": "40385356",
+      "pmcid": "PMC12081252",
+      "title": "Unveiling the role of stress hyperglycemia in predicting mortality for critically ill hemorrhagic stroke patients: insights from MIMIC-IV.",
+      "first_publication_date": "2025-05-02",
+      "abstract_start": " Background Hemorrhagic stroke (HS), including intracerebral hemorrhage (ICH) and subarachnoid hemorrhage (SAH), is associated with high mortality and morbidity. Stress hyperglycemia ratio (SHR), reflecting acute glycemic responses relative to baseline glucose levels, has been linked to poor outcomes in critical illnesses. However, research on its prognostic significance in HS patients admitted to the intensive care "
+    },
+    {
+      "pmid": "41254950",
+      "pmcid": "PMC12645895",
+      "title": "Prognostic value of the endothelial activation and stress index score for short- and long-term outcomes in critically ill infective endocarditis patients.",
+      "first_publication_date": "2025-11-18",
+      "abstract_start": " Background Endothelial dysfunction drives infective endocarditis (IE) pathogenesis, yet prognostic biomarkers for critically ill IE patients remain scarce. We assessed the Endothelial Activation and Stress Index (EASIX) for mortality prediction in this population. Methods Using MIMIC-IV, 298 adult IE patients were analyzed. Cox regression and Kaplan-Meier survival analyses evaluated EASIX-mortality associations. Res"
+    },
+    {
+      "pmid": "42003853",
+      "pmcid": "PMC13093543",
+      "title": "Association Between Albumin-Corrected Anion Gap and Mortality in ICU Patients With Acute Heart Failure: A MIMIC-IV Cohort Study.",
+      "first_publication_date": "2026-01-01",
+      "abstract_start": " Background The albumin-corrected anion gap (ACAG) has been associated with adverse outcomes in critically ill patients. However, its prognostic value in patients with acute heart failure (AHF) remains unclear. This study is aimed at investigating the association between ACAG levels and all-cause mortality in AHF patients. Methods This retrospective study included AHF patients admitted to the intensive care unit (ICU"
+    },
+    {
+      "pmid": "41666134",
+      "pmcid": "PMC12890147",
+      "title": "Association between prognostic nutritional index and long-term mortality in intensive care unit patients with pressure ulcers: A retrospective study.",
+      "first_publication_date": "2026-02-10",
+      "abstract_start": " Background The prognostic nutritional index (PNI), an integrated marker of nutritional and immune status, has been proposed as a potential prognostic factor in critically ill patients. This study aimed to investigate the relationship between PNI and long-term mortality in intensive care unit (ICU) patients with pressure ulcers. Methods Individuals with pressure ulcers were selected from the Medical Information Mart "
+    }
+  ]
+}

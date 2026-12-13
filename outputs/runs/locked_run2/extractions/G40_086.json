@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "registry NCT02200432",
+      "basis": "tool was developed and validated before the pilot trial, but no build/validation date is stated",
+      "quote": "Aim 2: Design, Implement and Validate a customized recommendation framework ... (b)training the model and validating its predictive performance."
+    },
+    "review": {
+      "status": "u",
+      "date": null,
+      "source": "full text [Study Overview]",
+      "basis": "IRB approval for this study; no approval date stated",
+      "quote": "This study was approved by the University of Massachusetts Medical School Institutional Review Board.",
+      "outcome": "approved"
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2014-10",
+      "source": "full text [Methods]",
+      "basis": "study start month stated",
+      "quote": "The study was conducted between October 2014 and January 2015."
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2015-01",
+      "source": "full text [Methods]",
+      "basis": "study end month stated",
+      "quote": "The study was conducted between October 2014 and January 2015."
+    },
+    "reassess": {
+      "status": "u",
+      "date": null,
+      "source": "later paper PMID 32338619",
+      "basis": "later evaluation of the same tool, but no dated decision/start for the follow-on study is stated",
+      "quote": "The Patient Experience Recommender System for Persuasive Communication Tailoring (PERSPeCT) is a machine learning recommender system...",
+      "kind": "continue",
+      "scope": null
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "Registry start date is 2014-05, but the paper provides the evaluation window and was used for deploy_start/evaluation_end. The later paper on PERSPeCT indicates continued evaluation, but the bundle does not give a dated decision or follow-on study start date."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 4407,
+    "output_tokens": 2450
+  }
+}

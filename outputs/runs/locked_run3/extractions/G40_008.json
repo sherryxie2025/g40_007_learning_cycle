@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "PubMed abstract / full text",
+      "basis": "commercialized AI tool was already built and validated before this trial",
+      "quote": "\"commercialized artificial intelligence (AI) mobile application\""
+    },
+    "review": {
+      "status": "D",
+      "date": "2019-10-15",
+      "source": "full text [Ethics approval]",
+      "basis": "IRB approval for this study",
+      "quote": "\"Columbia University institutional review board approved study protocol AAAS7301 on October 15, 2019\"",
+      "outcome": "approved"
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2019-10-15",
+      "source": "registry NCT04624594",
+      "basis": "actual study start / enrollment start",
+      "quote": "\"start 2019-10-15 (ACTUAL)\""
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2019-12-30",
+      "source": "registry NCT04624594",
+      "basis": "actual primary completion date",
+      "quote": "\"primary completion 2019-12-30 (ACTUAL)\""
+    },
+    "reassess": {
+      "status": "D",
+      "date": "2020-12-01",
+      "source": "follow-on registry candidate NCT04290078",
+      "basis": "later follow-on study of the Kaia product line after the evaluation ended",
+      "quote": "\"NCT04290078: The Kaia Back Pain Intervention for Self-management of Low Back Pain | start 2020-12-01 (ACTUAL)\"",
+      "kind": "continue",
+      "scope": "product/vendor"
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "The reassessment is inferred from a later Kaia Health follow-on registry study; the bundle does not explicitly state a version change or retirement."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 3820,
+    "output_tokens": 2342
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "PubMed abstract; registry NCT04555135",
+      "basis": "tool was deployed in this study, so it was necessarily built and validated beforehand, but no build/validation date is stated",
+      "quote": "“a randomized controlled trial (AI-SEE) was performed evaluating the impact of CADe on polyp detection”"
+    },
+    "review": {
+      "status": "-",
+      "date": null,
+      "source": "PubMed abstract; registry NCT04555135",
+      "basis": "no IRB/ethics/governance approval or FDA clearance/authorization date for this study is stated in the bundle",
+      "quote": "",
+      "outcome": null
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2020-09-28",
+      "source": "registry NCT04555135",
+      "basis": "actual study start date",
+      "quote": "“start 2020-09-28 (ACTUAL)”"
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2021-09-24",
+      "source": "registry NCT04555135",
+      "basis": "actual primary completion date",
+      "quote": "“primary completion 2021-09-24 (ACTUAL)”"
+    },
+    "reassess": {
+      "status": "-",
+      "date": null,
+      "source": "registry NCT04195646; later papers list",
+      "basis": "no dated post-evaluation record in the bundle showing revision, continued use, or retirement of this same tool after 2021-09-24",
+      "quote": "",
+      "kind": null,
+      "scope": null
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "The bundle shows a randomized parallel trial of EndoVigilant (AI-SEE). A follow-on registry record (NCT04195646) starts in 2019, which is before this evaluation ended, so it does not qualify as a post-evaluation reassessment."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 3637,
+    "output_tokens": 825
+  }
+}

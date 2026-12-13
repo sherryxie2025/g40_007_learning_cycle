@@ -1,0 +1,194 @@
+{
+  "paper_id": "G40_086",
+  "title": "Impact of a Collective Intelligence Tailored Messaging System on Smoking Cessation: The Pe",
+  "tool": "PERSPeCT (Patient Experience Recommender System for Persuasive Communication Tailoring)",
+  "search_terms": [
+    "PERSPeCT",
+    "Patient Experience Recommender System",
+    "PERSPeCT recommender"
+  ],
+  "pubmed_title_match": 1.0,
+  "pubmed": {
+    "pmid": "27826134",
+    "title": "Impact of a Collective Intelligence Tailored Messaging System on Smoking Cessation: The Perspect Randomized Experiment.",
+    "journal": "Journal of medical Internet research",
+    "abstract": "BACKGROUND: Outside health care, content tailoring is driven algorithmically using machine learning compared to the rule-based approach used in current implementations of computer-tailored health communication (CTHC) systems. A special class of machine learning systems (\"recommender systems\") are used to select messages by combining the collective intelligence of their users (ie, the observed and inferred preferences of users as they interact with the system) and their user profiles. However, this approach has not been adequately tested for CTHC. OBJECTIVE: Our aim was to compare, in a randomized experiment, a standard, evidence-based, rule-based CTHC (standard CTHC) to a novel machine learning CTHC: Patient Experience Recommender System for Persuasive Communication Tailoring (PERSPeCT). We hypothesized that PERSPeCT will select messages of higher influence than our standard CTHC system. This standard CTHC was proven effective in motivating smoking cessation in a prior randomized trial of 900 smokers (OR 1.70, 95% CI 1.03-2.81). METHODS: PERSPeCT is an innovative hybrid machine learning recommender system that selects and sends motivational messages using algorithms that learn from message ratings from 846 previous participants (explicit feedback), and the prior explicit ratings of each individual participant. Current smokers (N=120) aged 18 years or older, English speaking, with Internet access were eligible to participate. These smokers were randomized to receive either PERSPeCT (intervention, n=74) or standard CTHC tailored messages (n=46). The study was conducted between October 2014 and January 2015. By randomization, we compared daily message ratings (mean of smoker ratings each day). At 30 days, we assessed the intervention's perceived influence, 30-day cessation, and changes in readiness to quit from baseline. RESULTS: The proportion of days when smokers agreed/strongly agreed (daily rating ≥4) that the messages influenced them to quit was significantly higher for PERSPeCT (73%, 23/30) than standard CTHC (44%, 14/30, P=.02). Among less educated smokers (n=49), this difference was even more pronounced for days strongly agree (intervention: 77%, 23/30; comparison: 23%, 7/30, P<.001). There was no significant difference in the frequency which PERSPeCT randomized smokers agreed or strongly agreed that the intervention influenced them to quit smoking (P=.07) and use nicotine replacement therapy (P=.09). Among those who completed follow-up, 36% (20/55) of PERSPeCT smokers and 32% (11/34) of the standard CTHC group stopped smoking for one day or longer (P=.70). CONCLUSIONS: Compared to standard CTHC with proven effectiveness, PERSPeCT outperformed in terms of influence ratings and resulted in similar cessation rates. CLINICALTRIAL: Clinicaltrials.gov NCT02200432; https://clinicaltrials.gov/ct2/show/NCT02200432 (Archived by WebCite at http://www.webcitation.org/6lEJY1KEd).",
+    "article_date_electronic": "2016-11-08",
+    "journal_issue_date": "2016-11-08",
+    "history": {
+      "received": "2016-08-09",
+      "accepted": "2016-10-07",
+      "revised": "2016-09-15",
+      "entrez": "2016-11-10",
+      "pubmed": "2016-11-09"
+    },
+    "doi": "10.2196/jmir.6465",
+    "pmcid": "PMC5120237",
+    "databank_ids": [
+      "NCT02200432"
+    ],
+    "crossref_online": [
+      "2016-11-08",
+      "published-online"
+    ]
+  },
+  "fulltext_note": "PMC5120237: open-access full text",
+  "fulltext_snippets": [
+    "[Methods] The study was conducted between October 2014 and January 2015.",
+    "[ClinicalTrial] Clinicaltrials.gov NCT02200432; https://clinicaltrials.gov/ct2/show/NCT02200432 (Archived by WebCite at http://www.webcitation.org/6lEJY1KEd)",
+    "[Study Overview] This study was approved by the University of Massachusetts Medical School Institutional Review Board."
+  ],
+  "registries": [
+    {
+      "nct": "NCT02200432",
+      "brief_title": "Patient Experience Recommender System for Persuasive Communication Tailoring",
+      "first_submitted": "2014-07-15",
+      "first_posted": "2014-07-25",
+      "start": "2014-05",
+      "start_type": null,
+      "primary_completion": "2015-03",
+      "primary_completion_type": "ACTUAL",
+      "completion": "2015-06",
+      "completion_type": "ACTUAL",
+      "overall_status": "COMPLETED",
+      "study_type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "intervention_model": "PARALLEL",
+      "sponsor": "University of Massachusetts, Worcester",
+      "interventions": [
+        "PERSPeCT Recommender System"
+      ],
+      "description_snippets": [
+        "The purpose of this study is to maximize patient perspective and effectively support lifestyle choices, investigators will develop the \"Patient Experience Recommender System for Persuasive Communication Tailoring.\" PERSPeCT is a computer system that will assess adult smokers' perspective, to understand the patient's preferences for smoking cessation health messages, and provide personalized, persuasive health communication that is useful to the individual patient in making positive health behavior changes such as smoking cessation.",
+        "To maximize patient perspective and effectively support lifestyle choices, we will develop the \"Patient Experience Recommender System for Persuasive Communication Tailoring.\" PERSPeCT is an adaptive computer system that will assess a patient's individual perspective, understand the patient's preferences for health messages, and provide personalized, persuasive health communication relevant to the individual patient.",
+        "Investigators have chosen this domain because smoking is a major preventable cause of death, and because we have an existing database of 1,000 persuasive messages developed in a current federal grant (R01 CA129091).",
+        "Specific study aims are to: Aim 1: Collect Explicit Feedback data in order to train PERSPeCT Recruit 700 smokers using multiple, complimentary strategies, and using a web interface, ask smokers to provide (a) Perspectives on smoking and quitting and socio-cultural context information and (b) Ratings of the influential aspect of smoking cessation messages.",
+        "Aim 2: Design, Implement and Validate a customized recommendation framework This will involve (a) developing and implementing a machine learning recommender system that integrates patient profiles, message metadata, web site views and influence ratings, and (b)training the model and validating its predictive performance.",
+        "Aim 3: Conduct a pilot randomized trial (n = 120 smokers) of PERSPeCT.",
+        "PERSPeCT addresses areas of interest for PCORI, namely: 1) Identifying, testing, and/or evaluating methods that can be used to assess the patient perspective when researching behaviors, lifestyles, and choices within the patient's control; and 2) Developing, refining, testing, and/or evaluating patient-centered approaches, including decision support tools."
+      ],
+      "role": "listed for this paper"
+    }
+  ],
+  "followon_registry_candidates": [
+    {
+      "nct": "NCT03218020",
+      "title": "Red Meat, Increased Iron Load and CVD Risk",
+      "start": "1994-09-01",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "German Cancer Research Center"
+    },
+    {
+      "nct": "NCT03916237",
+      "title": "Registry and Screening Tool to Identify Children With Asthma Likely to Benefit From Home Assessment and Remediation",
+      "start": "2019-12-01",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "MetroHealth Medical Center"
+    },
+    {
+      "nct": "NCT04324151",
+      "title": "Pembrolizumab Combined With Double Platinum Based Chemotherapy for Potentially Resectable NSCLC",
+      "start": "2020-03-24",
+      "start_type": "ACTUAL",
+      "status": "UNKNOWN",
+      "sponsor": "Hunan Province Tumor Hospital"
+    },
+    {
+      "nct": "NCT07388004",
+      "title": "Group Therapy for Major Depression: Comparing Expectation-Focused and Reward-Focused Psychotherapy Approaches",
+      "start": "2025-10-13",
+      "start_type": "ACTUAL",
+      "status": "RECRUITING",
+      "sponsor": "Philipps University Marburg"
+    }
+  ],
+  "fda_510k_candidates": [],
+  "later_paper_candidates": [
+    {
+      "pmid": "32338619",
+      "pmcid": "PMC7215495",
+      "title": "Comparison of a Collective Intelligence Tailored Messaging System on Smoking Cessation Between African American and White People Who Smoke: Quasi-Experimental Design.",
+      "first_publication_date": "2020-04-27",
+      "abstract_start": " Background The Patient Experience Recommender System for Persuasive Communication Tailoring (PERSPeCT) is a machine learning recommender system with a database of messages to motivate smoking cessation. PERSPeCT uses the collective intelligence of users (ie, preferences and feedback) and demographic and smoking profiles to select motivating messages. PERSPeCT may be more beneficial for tailoring content to minority "
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "A Health Justice Response to School Discipline and Policing",
+      "first_publication_date": "2021-09-10",
+      "abstract_start": "Inequities in school discipline and policing have been long documented by researchers and advocates. When compared to their white peers, longitudinal data is clear that Black, Indigenous, people of color (BIPOC) students are punished and policed at higher rates than their white classmates. For students with disabilities, especially those with intersectional identities, the impact of school discipline and policing is "
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "A novel comprehensive program combined optimal medical treatment and lifestyle for type 2 diabetes",
+      "first_publication_date": "2021-10-26",
+      "abstract_start": "This article introduces briefly current status in managing type 2 diabetes (T2D) and an updated classical standardized comprehensive program which combines optimal medical treatment (OMT) with lifestyle modification, that is, intervention of RT-ABCDEFG (iRT-ABCDEFG) for control and prevention of T2D, and discusses its advantages and prospects. Here, G means goals; F means follow-up; E means examination; D means disea"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Access to Medicine and TRIPS Agreement: A Historiographic Mapping of the Tradescape",
+      "first_publication_date": "2021-11-16",
+      "abstract_start": "The tumultuous tradescape, which references the landscape of the trade regime, provides the background for this chapter and hopes to outline a historiographic mapping of the struggles of diverse actors for access to medicine rupturing established global structures over three generations. The historiographic mapping traces the changes in the patent discourse terrain by analyzing the metamorphosis of IP ideology, parti"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Regulating Health Care: Perspectives From Government Failure During the COVID-19 Pandemic",
+      "first_publication_date": "2021-11-19",
+      "abstract_start": "Health care is beset with an array of market failures (e.g., informational asymmetries, externalities, monopolization, and public goods). In theory, government can intervene to fix these market failures, allowing scarce resources to be devoted to their highest use at the lowest possible cost with the fewest possible distortions -- thereby promoting life, liberty, and the pursuit of happiness. That theory has launched"
+    },
+    {
+      "pmid": "36037106",
+      "pmcid": "PMC9741913",
+      "title": "Applied Artificial Intelligence for Tobacco Cessation in the Era of COVID-19: A Perspective.",
+      "first_publication_date": "2022-08-01",
+      "abstract_start": "COVID-19 has affected many health services including Tobacco cessation measures. To continue with the strategies used for the de-addiction of tobacco, we need to adapt to the changing times. The use of Artificial Intelligence will help dental health care professionals to reach a larger population, effectively implement measures for tobacco cessation, and meticulous follow-up of patients."
+    },
+    {
+      "pmid": "37988532",
+      "pmcid": null,
+      "title": "Social and Affective Neuroscience of Embodiment",
+      "first_publication_date": "2022-11-29",
+      "abstract_start": "Embodiment has been discussed in the context of social, affective, and cognitive psychology, and also in the investigations of neuroscience in order to understand the relationship between biological mechanisms, body and cognitive, and social and affective processes. New theoretical models have been presented by researchers considering not only the sensory–motor interaction and the environment but also biological mech"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "포스트 코로나 시대 주요국의 통화·재정정책 방향과 시사점 (Changes, Challenges and Implications of Fiscal and Monetary Policy Directions in the Post Pandemic Era)",
+      "first_publication_date": "2023-03-16",
+      "abstract_start": "COVID-19 has changed the way of our lives since it started emerging as a pandemic early 2020. The global experience leave a trauma, and eventually work as a main driver to reconsider and improve our system. The need for change becomes even bigger as the pandemic continues beyond initial expectations. With that, we are now entering the era of the great transformation. The brief focuses on examining the policy environm"
+    },
+    {
+      "pmid": "40206113",
+      "pmcid": "PMC11975838",
+      "title": "How are Machine Learning and Artificial Intelligence Used in Digital Behavior Change Interventions? A Scoping Review.",
+      "first_publication_date": "2024-05-22",
+      "abstract_start": "To assess the current real-world applications of machine learning (ML) and artificial intelligence (AI) as functionality of digital behavior change interventions (DBCIs) that influence patient or consumer health behaviors. A scoping review was done across the EMBASE, PsycInfo, PsycNet, PubMed, and Web of Science databases using search terms related to ML/AI, behavioral science, and digital health to find live DBCIs u"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Microangiopathy in temporal lobe epilepsy with diffusion MRI alterations and cognitive decline",
+      "first_publication_date": "2024-09-04",
+      "abstract_start": " Abstract   White matter microvascular alterations in temporal lobe epilepsy (TLE) can influence local hemodynamics and are relevant to understanding acquired neurodegenerative processes and cognitive impairment associated with this condition. We quantified microvascular changes, myelin, axonal and glial/matrix labelling in the gyral core and deep temporal lobe white matter regions in surgical resections from 44 TLE "
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Application of Decision Analytic Modelling to Cardiovascular Disease Prevention in Sub-Saharan Africa: A Systematic Review",
+      "first_publication_date": "2024-11-12",
+      "abstract_start": " Abstract    Background  This systematic review sought to examine the application of decision analytic models (DAMs) to evaluate cardiovascular disease (CVD) prevention interventions in sub-Saharan Africa (SSA), a region which has experienced an increasing CVD burden in the last two decades.  Methods  We searched seven databases and identified model-based economic evaluations of interventions targeting CVD prevention"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Priorities and expectations of researchers, funders, patients and the public regarding equity in medical research and funding: Results from the PERSPECT qualitative study",
+      "first_publication_date": "2024-12-30",
+      "abstract_start": " Abstract   Background Considerations of equity in funding and conduct of medical research are receiving greater attention. However, perspectives of diverse stakeholder groups on this topic are poorly characterized. Our study aimed to further understand various stakeholder perspectives and associated priorities regarding perceived inequities in medical research. Methods We employed a qualitative descriptive methodolo"
+    }
+  ]
+}

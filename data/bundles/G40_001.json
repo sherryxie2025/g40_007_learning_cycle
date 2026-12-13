@@ -1,0 +1,182 @@
+{
+  "paper_id": "G40_001",
+  "title": "Patient-Centered Pain Care Using Artificial Intelligence and Mobile Health Tools: A Random",
+  "tool": "AI-CBT-CP (reinforcement-learning IVR CBT personalization engine)",
+  "search_terms": [
+    "AI-CBT-CP",
+    "AI CBT-CP",
+    "AI-CBT"
+  ],
+  "pubmed_title_match": 1.0,
+  "pubmed": {
+    "pmid": "35939288",
+    "title": "Patient-Centered Pain Care Using Artificial Intelligence and Mobile Health Tools: A Randomized Comparative Effectiveness Trial.",
+    "journal": "JAMA internal medicine",
+    "abstract": "IMPORTANCE: Cognitive behavioral therapy for chronic pain (CBT-CP) is a safe and effective alternative to opioid analgesics. Because CBT-CP requires multiple sessions and therapists are scarce, many patients have limited access or fail to complete treatment. OBJECTIVES: To determine if a CBT-CP program that personalizes patient treatment using reinforcement learning, a field of artificial intelligence (AI), and interactive voice response (IVR) calls is noninferior to standard telephone CBT-CP and saves therapist time. DESIGN, SETTING, AND PARTICIPANTS: This was a randomized noninferiority, comparative effectiveness trial including 278 patients with chronic back pain from the Department of Veterans Affairs health system (recruitment and data collection from July 11, 2017-April 9, 2020). More patients were randomized to the AI-CBT-CP group than to the control (1.4:1) to maximize the system's ability to learn from patient interactions. INTERVENTIONS: All patients received 10 weeks of CBT-CP. For the AI-CBT-CP group, patient feedback via daily IVR calls was used by the AI engine to make weekly recommendations for either a 45-minute or 15-minute therapist-delivered telephone session or an individualized IVR-delivered therapist message. Patients in the comparison group were offered 10 therapist-delivered telephone CBT-CP sessions (45 minutes/session). MAIN OUTCOMES AND MEASURES: The primary outcome was the Roland Morris Disability Questionnaire (RMDQ; range 0-24), measured at 3 months (primary end point) and 6 months. Secondary outcomes included pain intensity and pain interference. Consensus guidelines were used to identify clinically meaningful improvements for responder analyses (eg, a 30% improvement in RMDQ scores and pain intensity). Data analyses were performed from April 2021 to May 2022. RESULTS: The study population included 278 patients (mean [SD] age, 63.9 [12.2] years; 248 [89.2%] men; 225 [81.8%] White individuals). The 3-month mean RMDQ score difference between AI-CBT-CP and standard CBT-CP was -0.72 points (95% CI, -2.06 to 0.62) and the 6-month difference was -1.24 (95% CI, -2.48 to 0); noninferiority criterion were met at both the 3- and 6-month end points (P < .001 for both). A greater proportion of patients receiving AI-CBT-CP had clinically meaningful improvements at 6 months as indicated by RMDQ (37% vs 19%; P = .01) and pain intensity scores (29% vs 17%; P = .03). There were no significant differences in secondary outcomes. Pain therapy using AI-CBT-CP required less than half of the therapist time as standard CBT-CP. CONCLUSIONS AND RELEVANCE: The findings of this randomized comparative effectiveness trial indicated that AI-CBT-CP was noninferior to therapist-delivered telephone CBT-CP and required substantially less therapist time. Interventions like AI-CBT-CP could allow many more patients to be served effectively by CBT-CP programs using the same number of therapists. TRIAL REGISTRATION: ClinicalTrials.gov Identifier: NCT02464449.",
+    "article_date_electronic": null,
+    "journal_issue_date": "2022-09-01",
+    "history": {
+      "pubmed": "2022-08-09",
+      "entrez": "2022-08-08"
+    },
+    "doi": "10.1001/jamainternmed.2022.3178",
+    "pmcid": "PMC9361183",
+    "databank_ids": [
+      "NCT02464449"
+    ],
+    "crossref_online": null
+  },
+  "fulltext_note": "PMC9361183: full text not available from Europe PMC (not in open-access subset)",
+  "fulltext_snippets": [],
+  "registries": [
+    {
+      "nct": "NCT02464449",
+      "brief_title": "Patient-Centered Pain Care Using Artificial Intelligence and Mobile Health Tools",
+      "first_submitted": "2015-05-29",
+      "first_posted": "2015-06-08",
+      "start": "2017-07-24",
+      "start_type": "ACTUAL",
+      "primary_completion": "2020-04-30",
+      "primary_completion_type": "ACTUAL",
+      "completion": "2020-04-30",
+      "completion_type": "ACTUAL",
+      "overall_status": "COMPLETED",
+      "study_type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "intervention_model": "PARALLEL",
+      "sponsor": "VA Office of Research and Development",
+      "interventions": [
+        "Behavioral: AI-CBT",
+        "Behavioral: Standard Telephone CBT"
+      ],
+      "description_snippets": [
+        "However, only half of Veterans have access to trained CBT therapists, and program expansion is costly.",
+        "In partnership with the National Pain Management Program, the investigators propose to apply state-of-the-art principles from \"reinforcement learning\" (a field of artificial intelligence or AI used successfully in robotics and on-line consumer targeting) to develop an evidence-based, personalized CBT pain management service that automatically adapts to each Veteran's unique and changing needs (AI-CBT).",
+        "The investigators will use qualitative interviews with patients, clinicians, and VA operational partners to ensure that the service has features that maximize scalability, broad scale adoption, and impact. 278 patients with chronic back pain will be recruited from the VA Connecticut Healthcare System and the VA Ann Arbor Healthcare System, and randomized to standard 10-sessions of telephone CBT versus AI-CBT.",
+        "Outcomes will be measured at three and six months post recruitment and will include pain-related interference, treatment satisfaction, and treatment dropout."
+      ],
+      "role": "listed for this paper"
+    }
+  ],
+  "followon_registry_candidates": [
+    {
+      "nct": "NCT07576686",
+      "title": "AI-Guided CBT for Depression and Anxiety",
+      "start": "2026-01-07",
+      "start_type": "ACTUAL",
+      "status": "RECRUITING",
+      "sponsor": "Aleksandra Stojanovic"
+    },
+    {
+      "nct": "NCT07590518",
+      "title": "VR Therapies for IBD",
+      "start": "2026-09-29",
+      "start_type": "ACTUAL",
+      "status": "ENROLLING_BY_INVITATION",
+      "sponsor": "Brennan Spiegel"
+    },
+    {
+      "nct": "NCT07840469",
+      "title": "A Persian AI-Based CBT Chatbot and Voice Analysis System for Managing Perceived Stress",
+      "start": "2026-10-05",
+      "start_type": "ESTIMATED",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Hamid Reza Marateb"
+    },
+    {
+      "nct": "NCT07897084",
+      "title": "AI-Based CBT Chatbot for Adolescent Social Anxiety",
+      "start": "2026-10-20",
+      "start_type": "ESTIMATED",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Central China Normal University"
+    }
+  ],
+  "fda_510k_candidates": [],
+  "later_paper_candidates": [
+    {
+      "pmid": "34713163",
+      "pmcid": "PMC8521996",
+      "title": "Is the Automation of Digital Mental Health Ethical? Applying an Ethical Framework to Chatbots for Cognitive Behaviour Therapy.",
+      "first_publication_date": "2021-08-06",
+      "abstract_start": "The COVID-19 pandemic has intensified the need for mental health support across the whole spectrum of the population. Where global demand outweighs the supply of mental health services, established interventions such as cognitive behavioural therapy (CBT) have been adapted from traditional face-to-face interaction to technology-assisted formats. One such notable development is the emergence of Artificially Intelligen"
+    },
+    {
+      "pmid": "35128520",
+      "pmcid": "PMC8813777",
+      "title": "Editorial: Responsible Digital Health.",
+      "first_publication_date": "2022-01-21",
+      "abstract_start": ""
+    },
+    {
+      "pmid": "35314423",
+      "pmcid": "PMC9015778",
+      "title": "Delivery of a Mental Health Intervention for Chronic Pain Through an Artificial Intelligence-Enabled App (Wysa): Protocol for a Prospective Pilot Study.",
+      "first_publication_date": "2022-03-31",
+      "abstract_start": " Background Patients with chronic pain often experience coexisting, long-term and debilitating mental health comorbidities such as depression and anxiety. Artificial intelligence-supported cognitive behavioral therapy (AI-CBT) interventions could offer cost-effective, accessible, and potentially effective resources to address this problem. However, there is not enough research conducted about the efficacy of AI-CBT i"
+    },
+    {
+      "pmid": "36458955",
+      "pmcid": "PMC9933069",
+      "title": "Using artificial intelligence to improve pain assessment and pain management: a scoping review.",
+      "first_publication_date": "2023-02-01",
+      "abstract_start": " Context Over 20% of US adults report they experience pain on most days or every day. Uncontrolled pain has led to increased healthcare utilization, hospitalization, emergency visits, and financial burden. Recognizing, assessing, understanding, and treating pain using artificial intelligence (AI) approaches may improve patient outcomes and healthcare resource utilization. A comprehensive synthesis of the current use "
+    },
+    {
+      "pmid": "37186060",
+      "pmcid": "PMC10524733",
+      "title": "Clin-STAR corner: 2021 update in musculoskeletal pain in older adults with a focus on osteoarthritis-related pain.",
+      "first_publication_date": "2023-04-25",
+      "abstract_start": "Chronic musculoskeletal (MSK) pain remains a leading cause of disability and functional impairment among older adults and is associated with substantial societal and personal costs. Chronic pain is particularly challenging to manage in older adults because of multimorbidity, concerns about treatment-related harm, as well as older adults' beliefs about pain and its management. This narrative review presents data on ni"
+    },
+    {
+      "pmid": "38313140",
+      "pmcid": "PMC10835279",
+      "title": "A pilot study of the perceptions and acceptability of guidance using artificial intelligence in internet cognitive behaviour therapy for perfectionism in young people.",
+      "first_publication_date": "2024-01-18",
+      "abstract_start": "Perfectionism is a transdiagnostic process associated with a range of psychological disorders. Cognitive Behaviour Therapy for Perfectionism (CBT-P) has been demonstrated as efficacious across guided and unguided internet delivered interventions in reducing perfectionism and psychopathology. The aim of this pilot study was to understand perceptions and acceptability of an artificial intelligence supplemented CBT-P in"
+    },
+    {
+      "pmid": "39427635",
+      "pmcid": "PMC11614422",
+      "title": "Inference-Based Cognitive Behavioral Therapy versus Cognitive Behavioral Therapy for Obsessive-Compulsive Disorder: A Multisite Randomized Controlled Non-Inferiority Trial.",
+      "first_publication_date": "2024-10-18",
+      "abstract_start": " Introduction Although cognitive behavioral therapy (CBT) effectively treats obsessive-compulsive disorder (OCD), many patients refuse CBT or drop out prematurely, partly because of anxiety regarding exposure and response prevention (ERP) exercises. Inference-based cognitive behavioral therapy (I-CBT) focuses on correcting distorted inferential thinking patterns, enhancing reality-based reasoning, and addressing obse"
+    },
+    {
+      "pmid": "40052535",
+      "pmcid": "PMC11887030",
+      "title": "Models of care for managing non-specific low back pain.",
+      "first_publication_date": "2025-03-07",
+      "abstract_start": " Background Alternative care models seek to improve the quality or efficiency of care, or both, and thus optimise patient health outcomes. They provide the same health care but change how, when, where, or by whom health care is delivered and co-ordinated. Examples include care delivered via telemedicine versus in-person care or care delivered to groups versus individual patients. Objectives To assess the effects of a"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Effectiveness of AI-delivered Cognitive Behavioral Therapy Interventions for Anxiety and Depressive Symptoms: A Systematic Review",
+      "first_publication_date": "2025-05-20",
+      "abstract_start": " Abstract   Depression and anxiety significantly contribute to the global mental health crisis. AI-delivered CBT (AI CBT) offers a scalable solution, yet existing evidence is fragmented and lacks diversity. This systematic review aims to address this gap and provide an updated and rigorous assessment of AI CBTs. We conducted a systematic review using Web of Science, PubMed, and PsycINFO, including RCTs from 2016 onwa"
+    },
+    {
+      "pmid": "40881734",
+      "pmcid": "PMC12380711",
+      "title": "Convergence of disciplines: a systematic review of multidisciplinary development approaches in artificial intelligence.",
+      "first_publication_date": "2025-08-13",
+      "abstract_start": "The integration of artificial intelligence (AI) across multiple disciplines is fostering a transformative shift in research and practice. This paper explores how multidisciplinary collaboration with AI is reshaping traditional methodologies and catalyzing innovation in diverse fields such as medicine, psychology, agriculture, mathematics, physics, and economics. A systematic review was conducted following the PRISMA "
+    },
+    {
+      "pmid": "41536317",
+      "pmcid": "PMC12795695",
+      "title": "Artificial intelligence in spine care: A scoping review of treatment applications.",
+      "first_publication_date": "2025-11-20",
+      "abstract_start": " Background Artificial intelligence (AI) is increasingly applied in healthcare to support decision-making, personalize treatment, and improve outcomes. In spine care, AI has been used for both operative and nonoperative interventions, including surgical planning, outcome prediction, and digital tools for chronic low back pain (cLBP). However, evidence remains fragmented and variable in quality, limiting its utility f"
+    },
+    {
+      "pmid": "41496797",
+      "pmcid": "PMC12765933",
+      "title": "Moving Beyond One-Size-Fits-All: Charting a Path to Personalized Nonpharmacological and Noninvasive Chronic Pain Management.",
+      "first_publication_date": "2025-12-31",
+      "abstract_start": "One-size-fits-all opioid treatment for chronic pain may undermine treatment effectiveness and cause adverse effects. We explore personalized nonpharmacological and noninvasive chronic pain treatment as a promising approach to minimize these risks and optimize outcomes for each patient. Our paper introduces the definition of personalized treatment, emphasizes the significance of intervention personalization, and outli"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"version":"6.9","hitCount":0,"request":{"queryString":"\"Penn 180-day mortality\" AND PUB_YEAR:[2022 TO 2026]","resultType":"core","cursorMark":"*","pageSize":15,"sort":"P_PDATE_D asc","synonym":false},"resultList":{"result":[]}}

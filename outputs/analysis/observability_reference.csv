@@ -1,0 +1,7 @@
+event,present_D_or_u,dated_D,no_evidence,n,share_present,share_dated
+develop_validate,29,2,0,29,1.0,0.069
+review,26,7,3,29,0.897,0.241
+deploy_start,29,26,0,29,1.0,0.897
+evaluation_end,29,26,0,29,1.0,0.897
+disseminate,29,29,0,29,1.0,1.0
+reassess,17,10,12,29,0.586,0.345

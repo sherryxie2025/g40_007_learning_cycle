@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "PubMed abstract",
+      "basis": "algorithm described as validated; no build/validation date stated",
+      "quote": "a validated deep learning algorithm with radiologist confirmation"
+    },
+    "review": {
+      "status": "-",
+      "date": null,
+      "source": "bundle",
+      "basis": "no IRB/ethics/governance approval or FDA decision for this study is stated in the bundle",
+      "quote": "",
+      "outcome": null
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2021-03-30",
+      "source": "registry NCT04789278",
+      "basis": "actual registry study start date",
+      "quote": "start 2021-03-30 (ACTUAL)"
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2022-01-15",
+      "source": "registry NCT04789278",
+      "basis": "actual primary completion date",
+      "quote": "primary completion 2022-01-15 (ACTUAL)"
+    },
+    "reassess": {
+      "status": "D",
+      "date": "2022-08-01",
+      "source": "registry NCT05394181",
+      "basis": "follow-on study registry start date after evaluation end",
+      "quote": "NCT05394181 (also linked): Notify 2: An Evaluation of the Impact of Notification of Incidental Coronary Artery Calcium on Statin Rates | start 2022-08-01 (ESTIMATED)",
+      "kind": "continue",
+      "scope": "same site"
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "The tool is described as a validated deep learning CAC algorithm, but the bundle does not state when validation occurred. The reassessment is based on the follow-on Stanford trial 'Notify 2'; the registry lists an estimated start date and the trial was later withdrawn."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 4520,
+    "output_tokens": 2805
+  }
+}

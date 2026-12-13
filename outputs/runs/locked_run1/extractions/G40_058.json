@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "full text [Data availability]",
+      "basis": "AI model existed before this trial; no build/validation date is stated in the bundle",
+      "quote": "The AI model was trained using echocardiogram videos from Stanford Healthcare"
+    },
+    "review": {
+      "status": "u",
+      "date": null,
+      "source": "full text [Study design and oversight]",
+      "basis": "IRB approval for this study is mentioned without a date",
+      "quote": "Approval by the Cedars-Sinai Medical Center Institutional Review Board was obtained before the start of the study.",
+      "outcome": "approved"
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2022-04-01",
+      "source": "registry NCT05140642",
+      "basis": "registry actual start date of the randomized study",
+      "quote": "start 2022-04-01 (ACTUAL)"
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2022-06-29",
+      "source": "registry NCT05140642",
+      "basis": "registry primary completion date of the study",
+      "quote": "primary completion 2022-06-29 (ACTUAL)"
+    },
+    "reassess": {
+      "status": "-",
+      "date": null,
+      "source": "bundle",
+      "basis": "no post-evaluation public record in the bundle showing revise/continue/retire decision for this tool",
+      "quote": "",
+      "kind": null,
+      "scope": null
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "The paper’s 2019 date range refers to the source echocardiogram studies ('originally performed between 1 June 2019 and 8 August 2019'), not to the trial start/end; the dated deployment/evaluation dates come from the ACTUAL registry record."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 3577,
+    "output_tokens": 2125
+  }
+}

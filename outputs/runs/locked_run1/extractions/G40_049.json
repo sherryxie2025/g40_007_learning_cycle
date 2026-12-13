@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "registry NCT04555135",
+      "basis": "EndoVigilant software was the intervention in the trial; the model must have been built and validated before deployment, but no build/validation date is stated.",
+      "quote": "The study subjects will be randomized to a procedure with or without the use of EndoVigilant software."
+    },
+    "review": {
+      "status": "-",
+      "date": null,
+      "source": "bundle",
+      "basis": "No dated IRB/ethics approval, exemption, or FDA clearance/authorization for this specific study is stated in the bundle.",
+      "quote": "",
+      "outcome": null
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2020-09-28",
+      "source": "PubMed abstract",
+      "basis": "Start of the randomized trial / first study day.",
+      "quote": "Between September 28, 2020, and September 24, 2021, a randomized controlled trial (AI-SEE) was performed"
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2021-09-24",
+      "source": "PubMed abstract",
+      "basis": "End of the randomized trial / last study day.",
+      "quote": "Between September 28, 2020, and September 24, 2021, a randomized controlled trial (AI-SEE) was performed"
+    },
+    "reassess": {
+      "status": "-",
+      "date": null,
+      "source": "bundle",
+      "basis": "No post-evaluation dated public record clearly shows a same-tool revision, continuation, or retirement.",
+      "quote": "",
+      "kind": null,
+      "scope": null
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "The bundle includes later papers and an earlier follow-on registry candidate, but none clearly and datedly document a post-2021 reassessment of the same EndoVigilant tool."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 3637,
+    "output_tokens": 1922
+  }
+}

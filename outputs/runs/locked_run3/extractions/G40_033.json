@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "registry NCT03015454",
+      "basis": "tool developed and validated before this prospective study",
+      "quote": "A sepsis early warning predictive algorithm, InSight, has been developed and validated on a large, diverse patient cohort."
+    },
+    "review": {
+      "status": "u",
+      "date": null,
+      "source": "full text [Enrolment and study design]",
+      "basis": "UCSF IRB approval for this study",
+      "quote": "This study was approved by the UCSF Institutional Review Board with a waiver of informed consent for all patients.",
+      "outcome": "approved"
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2016-12",
+      "source": "full text [Methods]",
+      "basis": "trial start in December 2016",
+      "quote": "We conducted a randomised controlled clinical trial ... from December 2016 to February 2017."
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2017-02",
+      "source": "full text [Methods]",
+      "basis": "trial end in February 2017",
+      "quote": "We conducted a randomised controlled clinical trial ... from December 2016 to February 2017."
+    },
+    "reassess": {
+      "status": "D",
+      "date": "2017-07",
+      "source": "registry candidate NCT03235193",
+      "basis": "registry start date of follow-on Dascena sepsis study after the trial ended",
+      "quote": "NCT03235193: Predictive algoRithm for EValuation and Intervention in SEpsis | start 2017-07-01 (ACTUAL) | COMPLETED | Dascena",
+      "kind": "continue",
+      "scope": "product/vendor"
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "The reassessment is inferred from the earliest listed follow-on Dascena sepsis trial that starts after the study ended; the bundle does not explicitly name it as InSight, so this is the strongest available match without outside evidence."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 5505,
+    "output_tokens": 2422
+  }
+}

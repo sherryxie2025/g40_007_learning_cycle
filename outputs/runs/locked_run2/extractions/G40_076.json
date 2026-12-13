@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "paper G40_076 abstract",
+      "basis": "tool necessarily pre-existed the trial; no build/validation date stated",
+      "quote": "Participants ... were included in the study after their posts were identified by machine learning classifiers as signaling a current mental health crisis."
+    },
+    "review": {
+      "status": "-",
+      "date": null,
+      "source": "",
+      "basis": "no IRB/ethics/governance approval or FDA decision for this study is stated in the bundle",
+      "quote": "",
+      "outcome": null
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2017-08-10",
+      "source": "registry NCT03633825",
+      "basis": "actual study start date",
+      "quote": "start 2017-08-10 (ACTUAL)"
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2017-09-20",
+      "source": "registry NCT03633825",
+      "basis": "actual primary completion date",
+      "quote": "primary completion 2017-09-20 (ACTUAL)"
+    },
+    "reassess": {
+      "status": "-",
+      "date": null,
+      "source": "",
+      "basis": "no later dated public record in the bundle showing revise/continue/retire of this same tool after evaluation end",
+      "quote": "",
+      "kind": null,
+      "scope": null
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "The paper describes random assignment upon app access, consistent with an individual randomized controlled trial. No separate dissemination event was coded, per instructions."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 4141,
+    "output_tokens": 819
+  }
+}

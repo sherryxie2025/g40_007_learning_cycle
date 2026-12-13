@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "PubMed abstract",
+      "basis": "The tool was already developed for the trial, but no build/validation date is stated.",
+      "quote": "We developed OnTrack (OT), a smartphone application (app) that collects data on lapses and triggers of lapse, uses a continuously improving machine learning model to predict lapse risk, and delivers tailored interventions when risk is elevated."
+    },
+    "review": {
+      "status": "-",
+      "date": null,
+      "source": "PubMed abstract",
+      "basis": "No IRB/ethics approval, exemption, governance decision, or FDA clearance/authorization for this study is stated in the bundle.",
+      "quote": "",
+      "outcome": null
+    },
+    "deploy_start": {
+      "status": "u",
+      "date": null,
+      "source": "PubMed abstract",
+      "basis": "The randomized trial clearly occurred, but no calendar start date is given.",
+      "quote": "Participants (N = 181) ... were randomized to receive either the WW (formerly Weight Watchers) Beyond the Scale (BTS) digital program alone or WW plus OnTrack (WW + OT) for 10 weeks."
+    },
+    "evaluation_end": {
+      "status": "u",
+      "date": null,
+      "source": "PubMed abstract",
+      "basis": "The evaluation had an end after the 10-week intervention period, but no calendar end date is stated.",
+      "quote": "Participants (N = 181) ... were randomized to receive either the WW (formerly Weight Watchers) Beyond the Scale (BTS) digital program alone or WW plus OnTrack (WW + OT) for 10 weeks."
+    },
+    "reassess": {
+      "status": "-",
+      "date": null,
+      "source": "bundle",
+      "basis": "No dated public record after the evaluation showing revision, continued use, or retirement of this same tool is present in the bundle.",
+      "quote": "",
+      "kind": null,
+      "scope": null
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "The bundle provides evidence of a randomized evaluation of OnTrack but no dated governance/IRB decision and no dated public record after the trial indicating the tool was revised, continued, or retired. The mention of a mid-trial WW program change is a study-context change, not a reassessment of OnTrack itself."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 3713,
+    "output_tokens": 1582
+  }
+}

@@ -1,0 +1,5 @@
+hypothesis,predicted_direction,n,n_group1,estimate,bootstrap_95CI
+H1a: T3 (days) by trial completed (completed - not),negative (shorter T3 with completed cycles),25,22,66.5,"[-142.5, 415.0]"
+H1b: T3 (days) by results posted on registry (posted - not),negative,25,5,40.0,"[-258.0, 404.0]"
+"H2: C1=yes vs not, share of trials completed (risk difference)",positive,25,16,0.16,"[-0.118, 0.5]"
+"H3: S1=yes vs not, share with an FDA record for the tool (risk difference)",positive,29,17,0.27,"[-0.019, 0.547]"

@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "full text [Methods/Study design and subjects]",
+      "basis": "AI tool was used in the trial, but no development/validation date for A-GPS is stated",
+      "quote": "This study was designed as a single-center pragmatic RCT with a stratified randomization design for one year (Dec 13, 2016, to Dec 12, 2017) which assessed the effectiveness of A-GPS on asthma outcomes"
+    },
+    "review": {
+      "status": "D",
+      "date": "2016-07-08",
+      "source": "full text [Study design and subjects]",
+      "basis": "Mayo Clinic IRB approval date for this study",
+      "quote": "This study (IRB number:15–004435) was approved by the Mayo Clinic Institutional Review Board (IRB) on July 8, 2016.",
+      "outcome": "approved"
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2016-12-13",
+      "source": "full text [Study design and subjects]",
+      "basis": "study start date",
+      "quote": "for one year (Dec 13, 2016, to Dec 12, 2017)"
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2017-12-12",
+      "source": "full text [Study design and subjects]",
+      "basis": "study end date",
+      "quote": "for one year (Dec 13, 2016, to Dec 12, 2017)"
+    },
+    "reassess": {
+      "status": "-",
+      "date": null,
+      "source": "bundle",
+      "basis": "no clear dated public record after evaluation end that states A-GPS was revised, continued, or retired",
+      "quote": "",
+      "kind": null,
+      "scope": null
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "The bundle does not state when A-GPS itself was built or validated; it only documents the trial using the tool."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 5321,
+    "output_tokens": 1428
+  }
+}

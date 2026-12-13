@@ -1,0 +1,131 @@
+{
+  "paper_id": "G40_016",
+  "title": "Behavioral Nudges as Patient Decision Support for Medication Adherence: The ENCOURAGE Rand",
+  "tool": "CareCentra personalized nudge platform (ML-driven)",
+  "search_terms": [
+    "CareCentra",
+    "CareCentra platform",
+    "personalized nudge platform"
+  ],
+  "pubmed_title_match": 1.0,
+  "pubmed": {
+    "pmid": "34798073",
+    "title": "Behavioral Nudges as Patient Decision Support for Medication Adherence: The ENCOURAGE Randomized Controlled Trial.",
+    "journal": "American heart journal",
+    "abstract": "BACKGROUND: Medication adherence is generally low and challenging to address because patient actions control healthcare delivery outside of medical environments. Behavioral nudging changes clinician behavior, but nudging patient decision-making requires further testing. This trial evaluated whether behavioral nudges can increase statin adherence, measured as the proportion of days covered (PDC). METHODS: In a 12-month parallel-group, unblinded, randomized controlled trial, adult patients in Intermountain Healthcare cardiology clinics were enrolled. Inclusion required an indication for statins and membership in SelectHealth insurance. Subjects were randomized 1:1 to control or nudges. Nudge content, timing, frequency, and delivery route were personalized by CareCentra using machine learning of subject motivations and abilities from psychographic assessment, demographics, social determinants, and the Intermountain Mortality Risk Score. PDC calculation used SelectHealth claims data. RESULTS: Among 182 subjects, age averaged 63.2±8.5 years, 25.8% were female, baseline LDL-C was 82.5±32.7 mg/dL, and 93.4% had coronary disease. Characteristics were balanced between nudge (n = 89) and control arms (n = 93). The statin PDC was greater at 12 months in the nudge group (PDC: 0.742±0.318) compared to controls (PDC: 0.639±0.358, P = 0.042). Adherent subjects (PDC ≥80%) were more concentrated in the nudge group (66.3% vs controls: 50.5%, P = 0.036) while a composite of death, myocardial infarction, stroke, and revascularization was non-significant (nudges: 6.7% vs control: 10.8%, P = 0.44). CONCLUSIONS: Persuasive behavioral nudges driven by artificial intelligence resulted in a clinically important increase in statin adherence in general cardiology patients. This precision patient decision support utilized computerized nudge design and delivery with minimal on-going human input.",
+    "article_date_electronic": "2021-11-17",
+    "journal_issue_date": "2022-02",
+    "history": {
+      "received": "2021-04-06",
+      "accepted": "2021-11-04",
+      "pubmed": "2021-11-20",
+      "entrez": "2021-11-19"
+    },
+    "doi": "10.1016/j.ahj.2021.11.001",
+    "pmcid": null,
+    "databank_ids": [],
+    "crossref_online": null
+  },
+  "fulltext_note": "no PMCID",
+  "fulltext_snippets": [],
+  "registries": [
+    {
+      "nct": "NCT02490423",
+      "brief_title": "Improvement in Medication Adherence Through the Implementation of Personalized Nudges: the ENCOURAGE Trial",
+      "first_submitted": "2015-07-01",
+      "first_posted": "2015-07-03",
+      "start": "2016-03",
+      "start_type": "ACTUAL",
+      "primary_completion": "2019-02-16",
+      "primary_completion_type": "ACTUAL",
+      "completion": "2019-02-16",
+      "completion_type": "ACTUAL",
+      "overall_status": "COMPLETED",
+      "study_type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "intervention_model": "PARALLEL",
+      "sponsor": "Intermountain Health Care, Inc.",
+      "interventions": [
+        "Nudges Intervention"
+      ],
+      "description_snippets": [
+        "Participants will be randomized to either an intervention or standard-of-care arm and will be followed via passive electronic means to determine if they are adherent with medication prescriptions. "
+      ],
+      "role": "listed for this paper"
+    }
+  ],
+  "followon_registry_candidates": [],
+  "fda_510k_candidates": [],
+  "later_paper_candidates": [
+    {
+      "pmid": "32685897",
+      "pmcid": "PMC7354415",
+      "title": "Predicting postdischarge hospital-associated venous thromboembolism among medical patients using a validated mortality risk score derived from common biomarkers.",
+      "first_publication_date": "2020-05-20",
+      "abstract_start": " Background Discharged medical patients are at risk for venous thromboembolism (VTE). It is difficult to identify which discharged patients would benefit from extended duration thromboprophylaxis. The Intermountain Risk Score is a prediction score derived from discrete components of the complete blood cell count and basic metabolic panel and is highly predictive of 1-year mortality. We sought to ascertain if the Inte"
+    },
+    {
+      "pmid": "32437416",
+      "pmcid": "PMC7241706",
+      "title": "Comparative evaluation of the clinical laboratory-based Intermountain risk score with the Charlson and Elixhauser comorbidity indices for mortality prediction.",
+      "first_publication_date": "2020-05-21",
+      "abstract_start": " Background The Charlson and Elixhauser comorbidity indices are mortality predictors often used in clinical, administrative, and research applications. The Intermountain Mortality Risk Scores (IMRS) are validated mortality predictors that use all factors from the complete blood count and basic metabolic profile. How IMRS, Charlson, and Elixhauser relate to each other is unknown. Methods All inpatient admissions excep"
+    },
+    {
+      "pmid": "32764918",
+      "pmcid": "PMC7381787",
+      "title": "The Summit Score Stratifies Mortality and Morbidity in Chronic Obstructive Pulmonary Disease.",
+      "first_publication_date": "2020-07-20",
+      "abstract_start": " Introduction Tobacco use and other cardiovascular risk factors often accompany chronic obstructive pulmonary disease (COPD). This study derived and validated the Summit Score to predict mortality in people with COPD and cardiovascular risks. Methods SUMMIT trial subjects (N=16,485) ages 40-80 years with COPD were randomly assigned 50%/50% to derivation (N=8181) and internal validation (N=8304). Three external COPD v"
+    },
+    {
+      "pmid": "33122901",
+      "pmcid": "PMC7591040",
+      "title": "Blood Eosinophil Count and Hospital Readmission in Patients with Acute Exacerbation of Chronic Obstructive Pulmonary Disease.",
+      "first_publication_date": "2020-10-23",
+      "abstract_start": " Purpose This retrospective, observational cohort study investigated the association of blood eosinophil counts within 1 week of hospitalization for acute exacerbation of COPD (AECOPD) with subsequent risk of all-cause and COPD-related readmission from a large integrated health system. Patients and methods Electronic medical records were extracted for index hospitalization for AECOPD at all Intermountain Healthcare h"
+    },
+    {
+      "pmid": "33447025",
+      "pmcid": "PMC7802087",
+      "title": "Validation of the Summit Lab Score in Predicting Exacerbations of Chronic Obstructive Pulmonary Disease Among Individuals with High Arterial Stiffness.",
+      "first_publication_date": "2021-01-07",
+      "abstract_start": " Introduction The presence of cardiovascular (CV) risk factors and CV disease in patients with chronic obstructive pulmonary disease (COPD) leads to worse outcomes. A number of tools are currently available to stratify the risk of adverse outcomes in these patients with COPD. This post hoc analysis evaluated the Summit Lab Score for validation as a predictor of the first episode of moderate-to-severe acute exacerbati"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "A Prognostic Tool for COVID-19 Decision Support: The Intermountain Risk Score Predicts Major Adverse Health Events in Patients Positive for COVID-19",
+      "first_publication_date": "2021-03-12",
+      "abstract_start": "Background: As the COVID-19 pandemic evolves, stratifying risk is increasingly important. The Intermountain Risk Score (IMRS) uses the complete blood count (CBC) and basic metabolic profile (BMP) as a first-line predictor of mortality and is widely validated. We hypothesized that IMRS predicts COVID-19 outcomes.  Methods: Intermountain Healthcare patients aged ≥18 years were evaluated if they had CBC and BMP measured"
+    },
+    {
+      "pmid": "33818622",
+      "pmcid": "PMC8022215",
+      "title": "Association of Sociodemographic Factors and Blood Group Type With Risk of COVID-19 in a US Population.",
+      "first_publication_date": "2021-04-01",
+      "abstract_start": ""
+    },
+    {
+      "pmid": "34263106",
+      "pmcid": "PMC8265782",
+      "title": "Post-discharge thrombosis and bleeding in medical patients: A novel risk score derived from ubiquitous biomarkers.",
+      "first_publication_date": "2021-07-07",
+      "abstract_start": " Background Some hospitalized medical patients experience venous thromboembolism (VTE) following discharge. Prophylaxis extended beyond hospital discharge (extended duration thromboprophylaxis [EDT]) may reduce this risk. However, EDT is costly and can cause bleeding, so selecting appropriate patients is essential. We formerly reported the performance of a mortality risk prediction score (Intermountain Risk Score [IM"
+    },
+    {
+      "pmid": "34713185",
+      "pmcid": "PMC8521928",
+      "title": "Digital Health Approaches for Improved Population Health Outcomes: Time for a Disease Vulnerability Matrix for Individuals and Communities?",
+      "first_publication_date": "2021-09-30",
+      "abstract_start": ""
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Association of Periodic Fasting with Lower Severity of COVID-19 Outcomes in the SARS-CoV-2 Pre-Vaccine Era: An Observational Cohort from the INSPIRE Registry",
+      "first_publication_date": "2022-03-20",
+      "abstract_start": " Objectives  Intermittent fasting boosts some mechanisms of host defense against infection while modulating the inflammatory response. Lower-frequency periodic fasting is associated with greater survival and lower risk of comorbidities that exacerbate COVID-19. This study evaluated the association of periodic fasting with COVID-19 severity and, secondarily, initial diagnosis of infection by the severe acute respirato"
+    }
+  ]
+}

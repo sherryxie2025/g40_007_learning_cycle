@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "full text [Study intervention]",
+      "basis": "AI tool was used in the RCT, so it must have been built and validated beforehand; no build/validation date is stated",
+      "quote": "Intervention was a quarterly A-GPS report to clinicians including relevant clinical information for asthma management from EHRs and machine learning-based prediction for risk of asthma exacerbation (AE)."
+    },
+    "review": {
+      "status": "D",
+      "date": "2016-07-08",
+      "source": "full text [Study design and subjects]",
+      "basis": "Mayo Clinic IRB approval date for this study",
+      "quote": "This study (IRB number:15–004435) was approved by the Mayo Clinic Institutional Review Board (IRB) on July 8, 2016.",
+      "outcome": "approved"
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2016-12-13",
+      "source": "full text [Study design and subjects]",
+      "basis": "study start date",
+      "quote": "This study was designed as a single-center pragmatic RCT with a stratified randomization design for one year (Dec 13, 2016, to Dec 12, 2017) which assessed the effectiveness of A-GPS on asthma outcomes (Figs 1 and 2)."
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2017-12-12",
+      "source": "full text [Study design and subjects]",
+      "basis": "study end date",
+      "quote": "This study was designed as a single-center pragmatic RCT with a stratified randomization design for one year (Dec 13, 2016, to Dec 12, 2017) which assessed the effectiveness of A-GPS on asthma outcomes (Figs 1 and 2)."
+    },
+    "reassess": {
+      "status": "-",
+      "date": null,
+      "source": "bundle",
+      "basis": "No dated public record in the bundle clearly showing A-GPS was revised, continued, or retired after the evaluation ended",
+      "quote": "",
+      "kind": null,
+      "scope": null
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "The bundle shows later asthma-AI records, but none explicitly identify A-GPS as the same tool after the 2017 evaluation end; therefore reassessment is left uncoded."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 5321,
+    "output_tokens": 1507
+  }
+}

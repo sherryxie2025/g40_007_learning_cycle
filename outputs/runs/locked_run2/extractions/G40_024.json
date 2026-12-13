@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "registry NCT04277650",
+      "basis": "AI tool necessarily existed before deployment; no build/validation date stated",
+      "quote": "using a previously described machine learning algorithm"
+    },
+    "review": {
+      "status": "-",
+      "date": null,
+      "source": "PubMed abstract; registry NCT04277650",
+      "basis": "No IRB/ethics/governance approval or FDA decision stated for this study",
+      "quote": "",
+      "outcome": null
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2019-01-07",
+      "source": "PubMed abstract",
+      "basis": "start of study evaluation window",
+      "quote": "963 outpatient adult courses of RT and CRT started from January 7 to June 30, 2019, were evaluated by an ML algorithm."
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2019-06-30",
+      "source": "PubMed abstract",
+      "basis": "last date in study evaluation window",
+      "quote": "started from January 7 to June 30, 2019"
+    },
+    "reassess": {
+      "status": "u",
+      "date": "2022-09-30",
+      "source": "later paper PMID 36180836",
+      "basis": "later public record on prospective deployment/implementation of the same SHIELD-RT tool after trial end; no explicit decision date stated",
+      "quote": "Implementation of machine learning in the clinic: challenges and lessons in prospective deployment from the System for High Intensity EvaLuation During Radiation Therapy (SHIELD-RT) randomized controlled study.",
+      "kind": "continue",
+      "scope": "same site"
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "Randomization was at the course level within one institution; no explicit IRB/ethics approval is mentioned in the bundle. Reassess is inferred from a later implementation paper rather than an explicit continue/retire statement."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 3321,
+    "output_tokens": 3277
+  }
+}

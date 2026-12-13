@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "PubMed abstract",
+      "basis": "tool was developed and necessarily validated before this evaluation, but no build/validation date is stated",
+      "quote": "We developed OnTrack (OT), a smartphone application (app) that collects data on lapses and triggers of lapse, uses a continuously improving machine learning model to predict lapse risk, and delivers tailored interventions when risk is elevated."
+    },
+    "review": {
+      "status": "-",
+      "date": null,
+      "source": "PubMed abstract",
+      "basis": "no IRB/ethics/governance approval or FDA decision for this study is stated in the bundle",
+      "quote": "",
+      "outcome": null
+    },
+    "deploy_start": {
+      "status": "u",
+      "date": null,
+      "source": "PubMed abstract",
+      "basis": "evaluation clearly occurred, but no recruitment/go-live/start date is stated",
+      "quote": "Participants (N = 181) with overweight/obesity ... were randomized to receive either the WW ... Beyond the Scale (BTS) digital program alone or WW plus OnTrack (WW + OT) for 10 weeks."
+    },
+    "evaluation_end": {
+      "status": "u",
+      "date": null,
+      "source": "PubMed abstract",
+      "basis": "last study day is implied by the 10-week trial, but no end date is stated",
+      "quote": "... or WW plus OnTrack (WW + OT) for 10 weeks."
+    },
+    "reassess": {
+      "status": "-",
+      "date": null,
+      "source": "bundle",
+      "basis": "no dated public record after the evaluation end showing revision, continuation, or retirement of this same tool",
+      "quote": "",
+      "kind": null,
+      "scope": null
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "The paper reports a randomized trial of OnTrack, but the bundle provides no dated development/validation event, no dated ethics/IRB decision, and no dated start/end for the trial. Later OnTrack items in the bundle appear to concern other tools or unrelated studies, so they were not used for reassessment."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 3713,
+    "output_tokens": 981
+  }
+}

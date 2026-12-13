@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "full text [Acknowledgements]",
+      "basis": "AI app necessarily existed before this study, but no build/validation date stated",
+      "quote": "\"the Motion Coach application (December 2019 version) used in this study\""
+    },
+    "review": {
+      "status": "D",
+      "date": "2019-10-15",
+      "source": "full text [Ethics approval]",
+      "basis": "IRB approval date for this study",
+      "quote": "\"Columbia University institutional review board approved study protocol AAAS7301 on October 15, 2019\"",
+      "outcome": "approved"
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2019-10-15",
+      "source": "registry NCT04624594",
+      "basis": "actual study start date",
+      "quote": "\"start 2019-10-15 (ACTUAL)\""
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2019-12-30",
+      "source": "registry NCT04624594",
+      "basis": "actual primary completion date",
+      "quote": "\"primary completion 2019-12-30 (ACTUAL)\""
+    },
+    "reassess": {
+      "status": "D",
+      "date": "2020-10-20",
+      "source": "follow-on registry candidate NCT04411108",
+      "basis": "later follow-on study start date for Kaia Health Software motion coaching technology",
+      "quote": "\"NCT04411108: Motion Coaching Technology for Physical Therapy in Low Back Pain. | start 2020-10-20 (ACTUAL) | COMPLETED | Kaia Health Software\"",
+      "kind": "continue",
+      "scope": "product/vendor"
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "The bundle does not state when the AI model was built or validated, only that a December 2019 app version was used. The reassessment is inferred from a later Kaia Health Software trial with matching motion-coaching wording."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 3820,
+    "output_tokens": 1947
+  }
+}

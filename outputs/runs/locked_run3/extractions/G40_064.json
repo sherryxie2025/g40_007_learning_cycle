@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "full text [Trial Design]",
+      "basis": "tool necessarily pre-existed the evaluation; no build/validation date stated",
+      "quote": "The software had achieved US Food and Drug Administration clearance for this purpose."
+    },
+    "review": {
+      "status": "u",
+      "date": null,
+      "source": "full text [Data Availability and Trial Registration]",
+      "basis": "IRB approval/waiver mentioned but no date stated",
+      "quote": "Ethical approval was obtained from the UTHealth institutional review board and the requirement for patient consent was waived (HSC-MS-19-0630).",
+      "outcome": "approved"
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2021-01-01",
+      "source": "full text [Design, Setting, and Participants]",
+      "basis": "trial start date",
+      "quote": "This cluster randomized stepped-wedge clinical trial took place from January 1, 2021, through February 27, 2022, at 4 comprehensive stroke centers (CSCs) in the greater Houston, Texas, area."
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2022-02-27",
+      "source": "full text [Design, Setting, and Participants]",
+      "basis": "trial end date",
+      "quote": "This cluster randomized stepped-wedge clinical trial took place from January 1, 2021, through February 27, 2022, at 4 comprehensive stroke centers (CSCs) in the greater Houston, Texas, area."
+    },
+    "reassess": {
+      "status": "D",
+      "date": "2022-10-21",
+      "source": "FDA K223042",
+      "basis": "FDA decision date for Viz LVO ContaCT after evaluation ended",
+      "quote": "K223042 Viz LVO ContaCT | Viz. Ai, Inc. | received 2022-09-29 | decision 2022-10-21 Substantially Equivalent",
+      "kind": "revise",
+      "scope": "product/vendor"
+    },
+    "design_tier": "stepped-wedge",
+    "extensions": [],
+    "notes": "The trial design is a cluster randomized stepped-wedge clinical trial, so the design tier is stepped-wedge rather than cluster RCT."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 4635,
+    "output_tokens": 958
+  }
+}

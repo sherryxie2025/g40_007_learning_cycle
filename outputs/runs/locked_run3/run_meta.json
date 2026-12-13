@@ -1,0 +1,15 @@
+{
+  "label": "locked_run3",
+  "rows": "all",
+  "n": 29,
+  "utc": "2026-12-13T04:12:33.520731+00:00",
+  "git_commit": "b5bd677864ef2b82d9dc814c0c2173345d222beb",
+  "working_tree_dirty": true,
+  "config": {
+    "pipeline_version": "1.0",
+    "extract_model": "gpt-5.4-mini-2026-03-17",
+    "search_term_model": "gpt-5.4-mini-2026-03-17",
+    "reasoning_effort": "medium",
+    "workers": 6
+  }
+}

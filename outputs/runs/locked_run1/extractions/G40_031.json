@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "PubMed abstract",
+      "basis": "AI tool was deployed/evaluated in this study, so it must have been built and validated beforehand, but no build/validation date is stated",
+      "quote": "“a commercial AI software solution was integrated into clinical workflow for chest CT interpretation”"
+    },
+    "review": {
+      "status": "D",
+      "date": "2019-07-26",
+      "source": "FDA 510(k) candidates",
+      "basis": "FDA decision date before study start for AI-Rad Companion (Pulmonary)",
+      "quote": "“K183271 AI-Rad Companion (Pulmonary) | Siemens Medical Solutions USA, Inc. | received 2018-11-23 | decision 2019-07-26 Substantially Equivalent”",
+      "outcome": "approved"
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2021-01-19",
+      "source": "PubMed abstract",
+      "basis": "first study scan included / evaluation start",
+      "quote": "“A total of 390 patients ... who underwent out-patient chest CT between January 19, 2021, and January 28, 2021, were included.”"
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2021-01-28",
+      "source": "PubMed abstract",
+      "basis": "last study scan included / evaluation end",
+      "quote": "“A total of 390 patients ... who underwent out-patient chest CT between January 19, 2021, and January 28, 2021, were included.”"
+    },
+    "reassess": {
+      "status": "D",
+      "date": "2022-08-11",
+      "source": "FDA 510(k) candidates",
+      "basis": "earliest later public record after evaluation end for the same AI-Rad Companion product family/module",
+      "quote": "“K213713 AI-Rad Companion (Pulmonary) | Siemens Healthcare GmbH | received 2021-11-24 | decision 2022-08-11 Substantially Equivalent”",
+      "kind": "revise",
+      "scope": "product/vendor"
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "The tool name is only identified via a secondary web summary (“AI-Rad Companion (Siemens Healthineers)”), while the abstract describes a commercial AI software solution with cardiac, pulmonary, and musculoskeletal analysis. Reassess is linked to the later pulmonary FDA clearance in the same product family; this is the earliest dated post-study record in the bundle that plausibly matches the evaluated tool."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 4187,
+    "output_tokens": 2559
+  }
+}

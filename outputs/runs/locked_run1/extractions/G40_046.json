@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "FULL TEXT [Introduction/Intervention]",
+      "basis": "validated ML algorithm used in the study",
+      "quote": "“High-risk patients were identified using a validated electronic health record machine learning algorithm to predict 6-month mortality.”"
+    },
+    "review": {
+      "status": "u",
+      "date": null,
+      "source": "FULL TEXT [Methods]",
+      "basis": "IRB approval for this study mentioned without a date",
+      "quote": "“The trial protocol was approved by the University of Pennsylvania institutional review board (Supplement 1), which granted a waiver of informed consent owing to minimal risk.”",
+      "outcome": "approved"
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2019-06-17",
+      "source": "FULL TEXT [Design, Setting, and Participants]",
+      "basis": "trial start date",
+      "quote": "“conducted between June 17, 2019, and April 20, 2020”"
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2020-04-20",
+      "source": "FULL TEXT [Design, Setting, and Participants]",
+      "basis": "trial end date",
+      "quote": "“conducted between June 17, 2019, and April 20, 2020”"
+    },
+    "reassess": {
+      "status": "-",
+      "date": null,
+      "source": "bundle search results",
+      "basis": "no dated public record after evaluation end of revision/continuation/retirement for this tool",
+      "quote": "",
+      "kind": null,
+      "scope": null
+    },
+    "design_tier": "stepped-wedge",
+    "extensions": [],
+    "notes": "The study is described as a stepped-wedge cluster-randomized clinical trial; no separate dated governance/FDA decision or post-trial tool revision/continuation record was provided in the bundle."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 4120,
+    "output_tokens": 881
+  }
+}

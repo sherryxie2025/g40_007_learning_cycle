@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "full text [Data availability]",
+      "basis": "AI model necessarily existed before this trial; bundle gives no build/validation date",
+      "quote": "The AI model was trained using echocardiogram videos from Stanford Healthcare following Stanford IRB protocol 43721 with waiver of individual consent."
+    },
+    "review": {
+      "status": "u",
+      "date": null,
+      "source": "full text [Study design and oversight]",
+      "basis": "IRB approval for this study is mentioned without a date",
+      "quote": "Approval by the Cedars-Sinai Medical Center Institutional Review Board was obtained before the start of the study.",
+      "outcome": "approved"
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2022-04-01",
+      "source": "registry NCT05140642",
+      "basis": "ACTUAL study start date",
+      "quote": "start 2022-04-01 (ACTUAL)"
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2022-06-29",
+      "source": "registry NCT05140642",
+      "basis": "ACTUAL primary completion date",
+      "quote": "primary completion 2022-06-29 (ACTUAL)"
+    },
+    "reassess": {
+      "status": "-",
+      "date": null,
+      "source": "bundle",
+      "basis": "No dated post-evaluation decision to revise, continue, or retire this tool is provided in the bundle",
+      "quote": "",
+      "kind": null,
+      "scope": null
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "The paper describes a blinded randomized non-inferiority trial; the registry lists the study as randomized. The full text gives the imaging acquisition window (1 June 2019 to 8 August 2019), but the learning-cycle deploy/evaluation dates are taken from the ACTUAL registry dates because the paper does not state study start/end dates."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 3577,
+    "output_tokens": 1926
+  }
+}

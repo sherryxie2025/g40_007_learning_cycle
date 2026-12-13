@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "PubMed abstract",
+      "basis": "tool was validated in the reported clinical study, but no build/validation date is stated",
+      "quote": "Our study results validate our system's ability to provide accurate personalized BP models and identify the top features which can vary greatly between individuals."
+    },
+    "review": {
+      "status": "u",
+      "date": null,
+      "source": "full text [Clinical Study Cohort and System Architecture]",
+      "basis": "IRB approval for this study is mentioned without a date",
+      "quote": "Our clinical study (protocol #181405) was reviewed and approved by UC San Diego Human Research Protections Program, which operates Institutional Review Boards (IRBs) at UC San Diego.",
+      "outcome": "approved"
+    },
+    "deploy_start": {
+      "status": "u",
+      "date": null,
+      "source": "PubMed abstract",
+      "basis": "clinical study using the system clearly occurred, but no start date is given",
+      "quote": "we performed a clinical study, applying our system to 25 patients with elevated BP or stage I hypertension for three consecutive months."
+    },
+    "evaluation_end": {
+      "status": "u",
+      "date": null,
+      "source": "PubMed abstract",
+      "basis": "study ended after a three-month evaluation, but no end date is stated",
+      "quote": "we performed a clinical study, applying our system to 25 patients with elevated BP or stage I hypertension for three consecutive months."
+    },
+    "reassess": {
+      "status": "-",
+      "date": null,
+      "source": "bundle",
+      "basis": "no post-evaluation public record can be confidently linked to this same tool and confirmed as after evaluation end",
+      "quote": "",
+      "kind": null,
+      "scope": null
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "No explicit study dates are stated in the bundle. A registry candidate (NCT04543656) has a related title and an actual start date, but the bundle does not establish that it is the same tool or that it began after this evaluation ended."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 3949,
+    "output_tokens": 3121
+  }
+}

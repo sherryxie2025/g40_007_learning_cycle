@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "registry NCT04277650",
+      "basis": "AI tool was already in existence before this evaluation; bundle does not date development/validation",
+      "quote": "using a previously described machine learning algorithm identifying patients identified at high risk for an emergency visit or hospitalization during radiation therapy."
+    },
+    "review": {
+      "status": "-",
+      "date": null,
+      "source": "PubMed abstract; registry NCT04277650",
+      "basis": "No IRB/ethics/governance or FDA decision for this study is stated in the bundle",
+      "quote": "",
+      "outcome": null
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2019-01-07",
+      "source": "PubMed abstract",
+      "basis": "Evaluation start stated as the start of courses evaluated",
+      "quote": "963 outpatient adult courses of RT and CRT started from January 7 to June 30, 2019, were evaluated by an ML algorithm."
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2019-06-30",
+      "source": "PubMed abstract",
+      "basis": "Evaluation end stated as the end of the study period",
+      "quote": "963 outpatient adult courses of RT and CRT started from January 7 to June 30, 2019, were evaluated by an ML algorithm."
+    },
+    "reassess": {
+      "status": "-",
+      "date": null,
+      "source": "bundle search results",
+      "basis": "No dated public record in the bundle clearly states this tool was revised, continued, or retired after evaluation end",
+      "quote": "",
+      "kind": null,
+      "scope": null
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "The bundle contains later SHIELD-RT-related papers, but none clearly provides a dated decision to revise/continue/retire the same tool; thus reassess is coded as no evidence."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 3321,
+    "output_tokens": 2435
+  }
+}

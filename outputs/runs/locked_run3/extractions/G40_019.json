@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "paper abstract",
+      "basis": "tool was evaluated in this study; build/validation date not stated",
+      "quote": "This study evaluated the clinical benefit and safety of using a computer-aided detection (CADe) device in colonoscopy procedures."
+    },
+    "review": {
+      "status": "-",
+      "date": null,
+      "source": "none in bundle",
+      "basis": "no dated IRB/ethics approval or pre-evaluation FDA decision for this study",
+      "quote": "",
+      "outcome": null
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2021-01-22",
+      "source": "registry NCT04754347",
+      "basis": "ACTUAL study start",
+      "quote": "start 2021-01-22 (ACTUAL)"
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2021-10-31",
+      "source": "registry NCT04754347",
+      "basis": "ACTUAL primary completion date",
+      "quote": "primary completion 2021-10-31 (ACTUAL)"
+    },
+    "reassess": {
+      "status": "D",
+      "date": "2022-08-12",
+      "source": "FDA K213686",
+      "basis": "same-tool FDA clearance after evaluation end",
+      "quote": "decision 2022-08-12 Substantially Equivalent",
+      "kind": "continue",
+      "scope": "product/vendor"
+    },
+    "design_tier": "cluster RCT",
+    "extensions": [],
+    "notes": "Patients were randomized by endoscopist to standard or CADe arm, so the study is coded as a cluster RCT. The FDA clearance in the bundle occurred after the study period, so it was not used as review but as reassessment."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 4011,
+    "output_tokens": 2494
+  }
+}

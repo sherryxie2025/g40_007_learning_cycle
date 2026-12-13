@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "PubMed abstract",
+      "basis": "Tool was developed before this randomized evaluation, but no build/validation date is stated",
+      "quote": "We developed OnTrack (OT), a smartphone application (app) that collects data on lapses and triggers of lapse, uses a continuously improving machine learning model to predict lapse risk, and delivers tailored interventions when risk is elevated."
+    },
+    "review": {
+      "status": "-",
+      "date": null,
+      "source": "PubMed abstract",
+      "basis": "No ethics/IRB/FDA approval or exemption for this trial is stated in the bundle",
+      "quote": "",
+      "outcome": null
+    },
+    "deploy_start": {
+      "status": "u",
+      "date": null,
+      "source": "PubMed abstract",
+      "basis": "Evaluation started with participant randomization, but no calendar start date is stated",
+      "quote": "Participants (N = 181) ... were randomized to receive either the WW (formerly Weight Watchers) Beyond the Scale (BTS) digital program alone or WW plus OnTrack (WW + OT) for 10 weeks."
+    },
+    "evaluation_end": {
+      "status": "u",
+      "date": null,
+      "source": "PubMed abstract",
+      "basis": "Study end is given only as the 10-week intervention period, with no calendar end date stated",
+      "quote": "Participants ... were randomized to receive either ... WW plus OnTrack (WW + OT) for 10 weeks."
+    },
+    "reassess": {
+      "status": "-",
+      "date": null,
+      "source": "later papers list",
+      "basis": "No dated post-evaluation decision to revise, continue, or retire this weight-loss tool is identifiable in the bundle",
+      "quote": "",
+      "kind": null,
+      "scope": null
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "The bundle provides no calendar dates for the trial itself. The follow-on papers listed are not a clearly dated post-evaluation reassessment of this specific weight-loss OnTrack tool."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 3713,
+    "output_tokens": 2131
+  }
+}

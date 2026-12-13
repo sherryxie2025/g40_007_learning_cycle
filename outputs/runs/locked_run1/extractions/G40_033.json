@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "registry NCT03015454",
+      "basis": "tool developed and validated before this prospective study",
+      "quote": "A sepsis early warning predictive algorithm, InSight, has been developed and validated on a large, diverse patient cohort."
+    },
+    "review": {
+      "status": "u",
+      "date": null,
+      "source": "full text [Enrolment and study design]",
+      "basis": "IRB approval for this study",
+      "quote": "This study was approved by the UCSF Institutional Review Board with a waiver of informed consent for all patients.",
+      "outcome": "approved"
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2016-12",
+      "source": "full text [Methods]",
+      "basis": "trial start month",
+      "quote": "We conducted a randomised controlled clinical trial ... from December 2016 to February 2017."
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2017-02",
+      "source": "full text [Methods]",
+      "basis": "trial end month",
+      "quote": "We conducted a randomised controlled clinical trial ... from December 2016 to February 2017."
+    },
+    "reassess": {
+      "status": "D",
+      "date": "2019-09-13",
+      "source": "later paper PMID 32166288",
+      "basis": "later paper describing continued use of the same early sepsis recognition tool",
+      "quote": "To estimate performance characteristics and impact on care processes of a machine learning, early sepsis recognition tool embedded in the electronic medical record.",
+      "kind": "continue",
+      "scope": "product/vendor"
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "Develop/validate and IRB approval are undated in the bundle. Reassessment is inferred from a later paper on the same machine-learning sepsis alert tool; the exact site is not stated in the excerpt."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 5505,
+    "output_tokens": 2688
+  }
+}

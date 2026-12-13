@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "paper abstract",
+      "basis": "AI tool was used in this trial, so it must have been built/validated beforehand, but no build/validation date is stated",
+      "quote": "For the AI-CBT-CP group, patient feedback via daily IVR calls was used by the AI engine to make weekly recommendations"
+    },
+    "review": {
+      "status": "-",
+      "date": null,
+      "source": "none in bundle",
+      "basis": "No IRB/ethics/governance approval date or FDA authorization/clearance for this study is stated in the bundle",
+      "quote": "",
+      "outcome": null
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2017-07-24",
+      "source": "registry NCT02464449",
+      "basis": "actual study start date",
+      "quote": "start 2017-07-24 (ACTUAL)"
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2020-04-09",
+      "source": "paper abstract",
+      "basis": "end of recruitment and data collection period",
+      "quote": "recruitment and data collection from July 11, 2017-April 9, 2020"
+    },
+    "reassess": {
+      "status": "-",
+      "date": null,
+      "source": "none in bundle",
+      "basis": "No dated public record after evaluation end shows revision, continued use, or retirement of this same tool",
+      "quote": "",
+      "kind": null,
+      "scope": null
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "The abstract reports a randomized noninferiority comparative effectiveness trial; the registry lists RANDOMIZED/PARALLEL design. No dated governance/ethics approval was provided in the bundle, so review remains uncoded as absent rather than undated."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 3987,
+    "output_tokens": 868
+  }
+}

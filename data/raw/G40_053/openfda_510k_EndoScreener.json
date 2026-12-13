@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+    "terms": "https://open.fda.gov/terms/",
+    "license": "https://open.fda.gov/license/",
+    "last_updated": "2026-11-30",
+    "results": {
+      "skip": 0,
+      "limit": 50,
+      "total": 1
+    }
+  },
+  "results": [
+    {
+      "third_party_flag": "N",
+      "city": "Chengdu",
+      "advisory_committee_description": "Gastroenterology, Urology",
+      "address_1": "Unit 802, Floor 8, Bldg. 17, Yintaicheng, # 1999 Yizhou",
+      "address_2": "Rd., Wuhou District",
+      "statement_or_summary": "Summary",
+      "product_code": "QNP",
+      "openfda": {
+        "registration_number": [
+          "3018901422",
+          "",
+          "3031983124",
+          "3030626336",
+          "3003775006",
+          "3016591389",
+          "3001722928",
+          "9610877",
+          "3002808148",
+          "3011050570",
+          "3018899987",
+          "3042225166",
+          "8010047",
+          "3016432796"
+        ],
+        "fei_number": [
+          "3018901422",
+          "",
+          "3031983124",
+          "3030626336",
+          "3003775006",
+          "3016591389",
+          "3001722928",
+          "3008185830",
+          "3002808148",
+          "3011050570",
+          "3018899987",
+          "3042225166",
+          "3002807795",
+          "3016432796"
+        ],
+        "device_name": "Gastrointesinal Lesion Software Detection System",
+        "medical_specialty_description": "Gastroenterology, Urology",
+        "regulation_number": "876.1520",
+        "device_class": "2"
+      },
+      "zip_code": "610041",
+      "applicant": "Chengdu Wision Medical Device Co., Ltd.",
+      "decision_date": "2021-11-19",
+      "decision_code": "SESE",
+      "country_code": "CN",
+      "device_name": "EndoScreener",
+      "advisory_committee": "GU",
+      "contact": "JingJia  Liu",
+      "expedited_review_flag": "",
+      "k_number": "K211326",
+      "state": "",
+      "date_received": "2021-04-30",
+      "review_advisory_committee": "GU",
+      "postal_code": "610041",
+      "decision_description": "Substantially Equivalent",
+      "clearance_type": "Traditional"
+    }
+  ]
+}

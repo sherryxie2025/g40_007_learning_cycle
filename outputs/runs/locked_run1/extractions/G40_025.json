@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "PubMed abstract",
+      "basis": "tool was used in the randomized titration study, but no build/validation date is stated",
+      "quote": "application of an artificial neural network (ANN) to CPAP titration"
+    },
+    "review": {
+      "status": "-",
+      "date": null,
+      "source": "bundle",
+      "basis": "no IRB/ethics/governance approval or FDA decision for this study is mentioned in the bundle",
+      "quote": "",
+      "outcome": null
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2007-05",
+      "source": "FOLLOW-ON REGISTRY CANDIDATES",
+      "basis": "registry study start date for the ANN-guided CPAP titration trial",
+      "quote": "NCT00497640: CPAP Titration Using an Artificial Neural Network: A Randomized Controlled Study | start 2007-05 (ACTUAL)"
+    },
+    "evaluation_end": {
+      "status": "u",
+      "date": null,
+      "source": "PubMed abstract",
+      "basis": "the study clearly produced results, but no study-end date/primary completion date is stated in the bundle",
+      "quote": "RESULTS: Patients in the ANN-guided CPAP titration arm were able to achieve optimal CPAP at a shorter time interval compared to the conventional group"
+    },
+    "reassess": {
+      "status": "D",
+      "date": "2011-01",
+      "source": "FOLLOW-ON REGISTRY CANDIDATES",
+      "basis": "later follow-on registry study of the same ANN sleep-apnea tool, starting after the reported trial period",
+      "quote": "NCT01286636: Artificial Neural Network Directed Therapy of Severe Obstructive Sleep Apnea | start 2011-01 (None) | WITHDRAWN | State University of New York at Buffalo",
+      "kind": "continue",
+      "scope": "same site"
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "No dated ethics/IRB record was provided. The reassessment is inferred from the later registry candidate’s title matching the same ANN CPAP/sleep-apnea tool; the bundle does not explicitly state the continuation decision."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 3850,
+    "output_tokens": 2136
+  }
+}

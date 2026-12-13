@@ -1,0 +1,204 @@
+cycle_id,indicator,value,note
+G40_001,T1,,"not computable: develop_validate=u, deploy_start=D"
+G40_004,T1,,"not computable: develop_validate=u, deploy_start=D"
+G40_007,T1,,"not computable: develop_validate=u, deploy_start=D"
+G40_008,T1,,"not computable: develop_validate=u, deploy_start=D"
+G40_011,T1,,"not computable: develop_validate=u, deploy_start=D"
+G40_012,T1,,"not computable: develop_validate=u, deploy_start=D"
+G40_016,T1,,"not computable: develop_validate=u, deploy_start=D"
+G40_019,T1,,"not computable: develop_validate=u, deploy_start=D"
+G40_020,T1,,"not computable: develop_validate=u, deploy_start=D"
+G40_022,T1,,"not computable: develop_validate=u, deploy_start=D"
+G40_024,T1,,"not computable: develop_validate=u, deploy_start=D"
+G40_025,T1,,"not computable: develop_validate=u, deploy_start=D"
+G40_026,T1,,"not computable: develop_validate=u, deploy_start=D"
+G40_031,T1,,"not computable: develop_validate=u, deploy_start=D"
+G40_033,T1,,"not computable: develop_validate=u, deploy_start=D"
+G40_046,T1,,"not computable: develop_validate=u, deploy_start=D"
+G40_049,T1,,"not computable: develop_validate=u, deploy_start=D"
+G40_051,T1,,"not computable: develop_validate=u, deploy_start=D"
+G40_053,T1,,"not computable: develop_validate=u, deploy_start=D"
+G40_058,T1,,"not computable: develop_validate=u, deploy_start=D"
+G40_064,T1,,"not computable: develop_validate=u, deploy_start=D"
+G40_067,T1,,"not computable: develop_validate=u, deploy_start=D"
+G40_070,T1,,"not computable: develop_validate=u, deploy_start=u"
+G40_073,T1,,"not computable: develop_validate=u, deploy_start=u"
+G40_076,T1,,"not computable: develop_validate=u, deploy_start=D"
+G40_086,T1,,"not computable: develop_validate=u, deploy_start=D"
+G40_090,T1,413,2018-07-02 -> 2019-08-19
+G40_096,T1,,"not computable: develop_validate=u, deploy_start=D"
+G40_101,T1,,"not computable: develop_validate=u, deploy_start=D"
+G40_001,T2,1003,2017-07-11 -> 2020-04-09
+G40_004,T2,457,2016-05-16 -> 2017-08-16
+G40_007,T2,364,2016-12-13 -> 2017-12-12
+G40_008,T2,76,2019-10-15 -> 2019-12-30
+G40_011,T2,415,2018-07-12 -> 2019-08-31
+G40_012,T2,137,2019-06-17 -> 2019-11-01
+G40_016,T2,1067,2016-03-16 -> 2019-02-16
+G40_019,T2,282,2021-01-22 -> 2021-10-31
+G40_020,T2,445,2020-02-17 -> 2021-05-07
+G40_022,T2,291,2021-03-30 -> 2022-01-15
+G40_024,T2,174,2019-01-07 -> 2019-06-30
+G40_025,T2,,"not computable: deploy_start=D, evaluation_end=u"
+G40_026,T2,526,2016-11-01 -> 2018-04-11
+G40_031,T2,9,2021-01-19 -> 2021-01-28
+G40_033,T2,60,2016-12-16 -> 2017-02-14
+G40_046,T2,308,2019-06-17 -> 2020-04-20
+G40_049,T2,361,2020-09-28 -> 2021-09-24
+G40_051,T2,279,2019-06-26 -> 2020-03-31
+G40_053,T2,567,2019-05-07 -> 2020-11-24
+G40_058,T2,89,2022-04-01 -> 2022-06-29
+G40_064,T2,422,2021-01-01 -> 2022-02-27
+G40_067,T2,117,2021-03-05 -> 2021-06-30
+G40_070,T2,,"not computable: deploy_start=u, evaluation_end=u"
+G40_073,T2,,"not computable: deploy_start=u, evaluation_end=u"
+G40_076,T2,41,2017-08-10 -> 2017-09-20
+G40_086,T2,92,2014-10-16 -> 2015-01-16
+G40_090,T2,456,2019-08-19 -> 2020-11-17
+G40_096,T2,79,2018-04-07 -> 2018-06-25
+G40_101,T2,245,2014-05-16 -> 2015-01-16
+G40_001,T3,851,2020-04-09 -> 2022-08-08
+G40_004,T3,679,2017-08-16 -> 2019-06-26
+G40_007,T3,1329,2017-12-12 -> 2021-08-02
+G40_008,T3,623,2019-12-30 -> 2021-09-13
+G40_011,T3,759,2019-08-31 -> 2021-09-28
+G40_012,T3,405,2019-11-01 -> 2020-12-10
+G40_016,T3,1005,2019-02-16 -> 2021-11-17
+G40_019,T3,206,2021-10-31 -> 2022-05-25
+G40_020,T3,312,2021-05-07 -> 2022-03-15
+G40_022,T3,296,2022-01-15 -> 2022-11-07
+G40_024,T3,432,2019-06-30 -> 2020-09-04
+G40_025,T3,,"not computable: evaluation_end=u, disseminate=D"
+G40_026,T3,349,2018-04-11 -> 2019-03-26
+G40_031,T3,503,2021-01-28 -> 2022-06-15
+G40_033,T3,268,2017-02-14 -> 2017-11-09
+G40_046,T3,997,2020-04-20 -> 2023-01-12
+G40_049,T3,531,2021-09-24 -> 2023-03-09
+G40_051,T3,401,2020-03-31 -> 2021-05-06
+G40_053,T3,294,2020-11-24 -> 2021-09-14
+G40_058,T3,280,2022-06-29 -> 2023-04-05
+G40_064,T3,568,2022-02-27 -> 2023-09-18
+G40_067,T3,533,2021-06-30 -> 2022-12-15
+G40_070,T3,,"not computable: evaluation_end=u, disseminate=D"
+G40_073,T3,,"not computable: evaluation_end=u, disseminate=D"
+G40_076,T3,572,2017-09-20 -> 2019-04-15
+G40_086,T3,662,2015-01-16 -> 2016-11-08
+G40_090,T3,829,2020-11-17 -> 2023-02-24
+G40_096,T3,947,2018-06-25 -> 2021-01-27
+G40_101,T3,923,2015-01-16 -> 2017-07-27
+G40_001,T4,787,2015-05-29 -> 2017-07-24
+G40_004,T4,40,2016-04-06 -> 2016-05-16
+G40_007,T4,27,2016-07-20 -> 2016-08-16
+G40_008,T4,-387,2020-11-05 -> 2019-10-15
+G40_011,T4,66,2018-05-07 -> 2018-07-12
+G40_012,T4,35,2019-06-10 -> 2019-07-15
+G40_016,T4,259,2015-07-01 -> 2016-03-16
+G40_019,T4,-19,2021-02-10 -> 2021-01-22
+G40_020,T4,278,2019-05-15 -> 2020-02-17
+G40_022,T4,32,2021-02-26 -> 2021-03-30
+G40_024,T4,-529,2020-02-18 -> 2018-09-07
+G40_025,T4,,"not computable: register=-, deploy_start=D"
+G40_026,T4,-590,2018-06-14 -> 2016-11-01
+G40_031,T4,,"not computable: register=-, deploy_start=-"
+G40_033,T4,-15,2016-12-31 -> 2016-12-16
+G40_046,T4,35,2019-06-10 -> 2019-07-15
+G40_049,T4,17,2020-09-11 -> 2020-09-28
+G40_051,T4,2,2019-06-24 -> 2019-06-26
+G40_053,T4,17,2019-04-20 -> 2019-05-07
+G40_058,T4,135,2021-11-17 -> 2022-04-01
+G40_064,T4,-836,2023-04-17 -> 2021-01-01
+G40_067,T4,49,2021-01-11 -> 2021-03-01
+G40_070,T4,,"not computable: register=-, deploy_start=-"
+G40_073,T4,,"not computable: register=-, deploy_start=-"
+G40_076,T4,-369,2018-08-14 -> 2017-08-10
+G40_086,T4,-60,2014-07-15 -> 2014-05-16
+G40_090,T4,77,2019-06-03 -> 2019-08-19
+G40_096,T4,-7,2018-03-12 -> 2018-03-05
+G40_101,T4,-952,2016-12-23 -> 2014-05-16
+G40_001,C1,unknown,
+G40_004,C1,unknown,
+G40_007,C1,unknown,
+G40_008,C1,yes,2020-10-20 (follow-on registry candidate NCT04411108: later follow-on study start date for Kaia Health Software motion coaching technology)
+G40_011,C1,unknown,
+G40_012,C1,yes,2021-09-09 (registry NCT04867850: follow-on study start date)
+G40_016,C1,unknown,
+G40_019,C1,yes,2022-08-12 (FDA K213686: earliest dated post-evaluation decision for the same tool)
+G40_020,C1,yes,2021-09-13 (follow-on registry candidate NCT04909671: Earliest dated follow-on study of the same tool after evaluation end; indicates continued use)
+G40_022,C1,yes,2022-08-01 (registry NCT05394181: follow-on study of the same incidental CAC notification tool started after the evaluation ended)
+G40_024,C1,unknown,
+G40_025,C1,yes,"2011-01-16 (FOLLOW-ON REGISTRY CANDIDATES: later follow-on registry study of the same ANN sleep-apnea tool, starting after the reported trial period)"
+G40_026,C1,yes,2019-09-04 (registry NCT04049981: follow-on study of the same tool started after evaluation ended)
+G40_031,C1,yes,2022-08-11 (FDA 510(k) candidates: earliest later public record after evaluation end for the same AI-Rad Companion product family/module)
+G40_033,C1,yes,2019-09-13 (later paper PMID 32166288: later paper describing continued use of the same early sepsis recognition tool)
+G40_046,C1,unknown,
+G40_049,C1,unknown,
+G40_051,C1,yes,
+G40_053,C1,yes,2021-11-19 (FDA K211326: FDA clearance decision after the evaluation ended)
+G40_058,C1,unknown,
+G40_064,C1,yes,2022-10-21 (FDA K223042: FDA clearance decision after evaluation ended)
+G40_067,C1,unknown,
+G40_070,C1,unknown,
+G40_073,C1,unknown,
+G40_076,C1,unknown,
+G40_086,C1,yes,
+G40_090,C1,unknown,
+G40_096,C1,unknown,
+G40_101,C1,yes,2016-04-15 (registry candidate NCT02988934: earliest later public record of continued use via follow-on WATS3D registry start date after evaluation ended)
+G40_001,R1,RCT,RANDOMIZED / PARALLEL
+G40_004,R1,stepped-wedge,RANDOMIZED / CROSSOVER
+G40_007,R1,RCT,RANDOMIZED / PARALLEL
+G40_008,R1,RCT,RANDOMIZED / PARALLEL
+G40_011,R1,RCT,RANDOMIZED / PARALLEL
+G40_012,R1,stepped-wedge,RANDOMIZED / PARALLEL
+G40_016,R1,RCT,RANDOMIZED / PARALLEL
+G40_019,R1,RCT,RANDOMIZED / PARALLEL
+G40_020,R1,RCT,RANDOMIZED / PARALLEL
+G40_022,R1,RCT,RANDOMIZED / PARALLEL
+G40_024,R1,RCT,RANDOMIZED / PARALLEL
+G40_025,R1,RCT,
+G40_026,R1,RCT,RANDOMIZED / CROSSOVER
+G40_031,R1,RCT,
+G40_033,R1,RCT,RANDOMIZED / FACTORIAL
+G40_046,R1,stepped-wedge,RANDOMIZED / PARALLEL
+G40_049,R1,RCT,RANDOMIZED / PARALLEL
+G40_051,R1,cluster RCT,RANDOMIZED / PARALLEL
+G40_053,R1,RCT,RANDOMIZED / PARALLEL
+G40_058,R1,RCT,RANDOMIZED / SINGLE_GROUP
+G40_064,R1,stepped-wedge,RANDOMIZED / CROSSOVER
+G40_067,R1,pre/post or other non-randomised,NON_RANDOMIZED / SEQUENTIAL
+G40_070,R1,RCT,
+G40_073,R1,RCT,
+G40_076,R1,RCT,RANDOMIZED / PARALLEL
+G40_086,R1,RCT,RANDOMIZED / PARALLEL
+G40_090,R1,stepped-wedge,RANDOMIZED / CROSSOVER
+G40_096,R1,RCT,
+G40_101,R1,RCT,
+G40_001,S1,unknown, bundle
+G40_004,S1,unknown, bundle search results / later papers
+G40_007,S1,unknown, bundle
+G40_008,S1,yes,2020-10-20 follow-on registry candidate NCT04411108
+G40_011,S1,unknown, bundle
+G40_012,S1,yes,2021-09-09 registry NCT04867850
+G40_016,S1,unknown, bundle
+G40_019,S1,yes,2022-08-12 FDA K213686
+G40_020,S1,yes,2021-09-13 follow-on registry candidate NCT04909671
+G40_022,S1,yes,2022-08-01 registry NCT05394181
+G40_024,S1,unknown, bundle search results
+G40_025,S1,yes,2011-01-16 FOLLOW-ON REGISTRY CANDIDATES
+G40_026,S1,yes,2019-09-04 registry NCT04049981
+G40_031,S1,yes,2022-08-11 FDA 510(k) candidates
+G40_033,S1,yes,2019-09-13 later paper PMID 32166288
+G40_046,S1,unknown, bundle search results
+G40_049,S1,unknown, bundle
+G40_051,S1,yes, later paper PMID 41547169
+G40_053,S1,yes,2021-11-19 FDA K211326
+G40_058,S1,unknown, bundle
+G40_064,S1,yes,2022-10-21 FDA K223042
+G40_067,S1,unknown, PAPER G40_067 bundle
+G40_070,S1,unknown, 
+G40_073,S1,unknown, bundle
+G40_076,S1,unknown, none in bundle
+G40_086,S1,yes, later paper PMID 32338619
+G40_090,S1,unknown, none in bundle
+G40_096,S1,unknown, bundle
+G40_101,S1,yes,2016-04-15 registry candidate NCT02988934

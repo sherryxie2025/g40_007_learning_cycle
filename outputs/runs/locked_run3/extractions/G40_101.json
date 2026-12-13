@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "paper G40_101",
+      "basis": "WATS3D was used in the randomized trial, so the model must have been built and validated beforehand, but no build/validation date is stated.",
+      "quote": "Subjects received either biopsy sampling followed by WATS or WATS followed by biopsy sampling."
+    },
+    "review": {
+      "status": "-",
+      "date": null,
+      "source": "bundle",
+      "basis": "No IRB/ethics/governance approval or FDA decision for this study is stated in the bundle.",
+      "quote": "",
+      "outcome": null
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2014-05",
+      "source": "registry NCT03008980",
+      "basis": "Actual trial start date.",
+      "quote": "start 2014-05 (ACTUAL)"
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2015-01",
+      "source": "registry NCT03008980",
+      "basis": "Actual primary completion date.",
+      "quote": "primary completion 2015-01 (ACTUAL)"
+    },
+    "reassess": {
+      "status": "D",
+      "date": "2017-09-27",
+      "source": "registry NCT03015389",
+      "basis": "Follow-on registry study of the same WATS3D tool, starting after the prior evaluation ended; indicates continued use.",
+      "quote": "Wide Area Transepithelial Sample Esophageal Biopsy Combined With Computer Assisted 3-Dimensional Tissue Analysis (WATS3D) For the Detection of High Grade Esophageal Dysplasia and Adenocarcinoma | start 2017-09-27 (ACTUAL)",
+      "kind": "continue",
+      "scope": "product/vendor"
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "No dated review decision was found. Reassess is inferred from the later WATS3D follow-on trial listed in the bundle; site-level scope is not specified, so product/vendor is used."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 3994,
+    "output_tokens": 2977
+  }
+}

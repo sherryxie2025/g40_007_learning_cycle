@@ -1,0 +1,144 @@
+{
+  "paper_id": "G40_058",
+  "title": "Blinded, randomized trial of sonographer versus AI cardiac function assessment",
+  "tool": "EchoNet-Dynamic (AI LVEF)",
+  "search_terms": [
+    "EchoNet-Dynamic",
+    "EchoNet Dynamic"
+  ],
+  "pubmed_title_match": 1.0,
+  "pubmed": {
+    "pmid": "37020027",
+    "title": "Blinded, randomized trial of sonographer versus AI cardiac function assessment.",
+    "journal": "Nature",
+    "abstract": "Artificial intelligence (AI) has been developed for echocardiography1-3, although it has not yet been tested with blinding and randomization. Here we designed a blinded, randomized non-inferiority clinical trial (ClinicalTrials.gov ID: NCT05140642; no outside funding) of AI versus sonographer initial assessment of left ventricular ejection fraction (LVEF) to evaluate the impact of AI in the interpretation workflow. The primary end point was the change in the LVEF between initial AI or sonographer assessment and final cardiologist assessment, evaluated by the proportion of studies with substantial change (more than 5% change). From 3,769 echocardiographic studies screened, 274 studies were excluded owing to poor image quality. The proportion of studies substantially changed was 16.8% in the AI group and 27.2% in the sonographer group (difference of -10.4%, 95% confidence interval: -13.2% to -7.7%, P < 0.001 for non-inferiority, P < 0.001 for superiority). The mean absolute difference between final cardiologist assessment and independent previous cardiologist assessment was 6.29% in the AI group and 7.23% in the sonographer group (difference of -0.96%, 95% confidence interval: -1.34% to -0.54%, P < 0.001 for superiority). The AI-guided workflow saved time for both sonographers and cardiologists, and cardiologists were not able to distinguish between the initial assessments by AI versus the sonographer (blinding index of 0.088). For patients undergoing echocardiographic quantification of cardiac function, initial assessment of LVEF by AI was non-inferior to assessment by sonographers.",
+    "article_date_electronic": "2023-04-05",
+    "journal_issue_date": "2023-04",
+    "history": {
+      "received": "2022-10-12",
+      "accepted": "2023-03-13",
+      "pubmed": "2023-04-06",
+      "entrez": "2023-04-05"
+    },
+    "doi": "10.1038/s41586-023-05947-3",
+    "pmcid": "PMC10115627",
+    "databank_ids": [
+      "NCT05140642"
+    ],
+    "crossref_online": [
+      "2023-04-05",
+      "published-online"
+    ]
+  },
+  "fulltext_note": "PMC10115627: open-access full text",
+  "fulltext_snippets": [
+    "[Cohort characteristics] We enroled 3,769 transthoracic echocardiogram studies originally performed at an academic medical centre between 1 June 2019 and 8 August 2019; these studies were prospectively re-evaluated by 25 cardiac sonographers (mean of 14.1 years of practice) and 10 cardiologists (mean of 12.7 years of practice).",
+    "[Discussion] Current FDA-approved technologies for LVEF assessment were not prospectively evaluated with randomization and blinding16.",
+    "[Discussion] Effective deployment of AI models in cardiology clinical practice will require additional regulatory oversight, adoption and appropriate use by clinicians, and functional integration with clinical systems, all of which need to be carefully considered and further studied.",
+    "[Study design and oversight] Imaging studies were initially acquired and interpreted clinically by a board-certified cardiologist between 1 June 2019 and 8 August 2019 at Cedars-Sinai Medical Center.",
+    "[Study design and oversight] Approval by the Cedars-Sinai Medical Center Institutional Review Board was obtained before the start of the study.",
+    "[Data availability] The AI model was trained using echocardiogram videos from Stanford Healthcare following Stanford IRB protocol 43721 with waiver of individual consent.",
+    "[Data availability] The clinical trial was performed at Cedars-Sinai Medical Center under IRB protocol STUDY1707, and the study protocol, statistical analysis plan and de-identified trial results will be available at https://github.com/echonet/blinded_rct."
+  ],
+  "registries": [
+    {
+      "nct": "NCT05140642",
+      "brief_title": "Safety and Efficacy Study of AI LVEF",
+      "first_submitted": "2021-11-17",
+      "first_posted": "2021-12-01",
+      "start": "2022-04-01",
+      "start_type": "ACTUAL",
+      "primary_completion": "2022-06-29",
+      "primary_completion_type": "ACTUAL",
+      "completion": "2022-06-29",
+      "completion_type": "ACTUAL",
+      "overall_status": "COMPLETED",
+      "study_type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "intervention_model": "SINGLE_GROUP",
+      "sponsor": "Cedars-Sinai Medical Center",
+      "interventions": [
+        "Automated annotation of the left ventricle through deep learning",
+        "Sonographer Measurement of LVEF"
+      ],
+      "description_snippets": [
+        "To determine whether an integrated AI decision support can save time and improve accuracy of assessment of echocardiograms, the investigators are conducting a blinded, randomized controlled study of AI guided measurements of left ventricular ejection fraction compared to sonographer measurements in preliminary readings of echocardiograms. "
+      ],
+      "role": "listed for this paper"
+    }
+  ],
+  "followon_registry_candidates": [],
+  "fda_510k_candidates": [],
+  "later_paper_candidates": [
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Deep Learning-Derived Myocardial Strain",
+      "first_publication_date": "2022-03-18",
+      "abstract_start": " ABSTRACT   Background  Echocardiographic strain measurements require extensive operator experience and have significant inter-vendor variability. This study sought to develop an automated deep learning strain (DLS) analysis pipeline and validate its performance both externally and prospectively.  Methods  The DLS pipeline takes blood pool semantic segmentation results from the EchoNet-Dynamic network and derives lon"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Foundation versus Domain-Specific Models for Left Ventricular Segmentation on Cardiac Ultrasound",
+      "first_publication_date": "2023-09-19",
+      "abstract_start": "The Segment Anything Model (SAM) was fine-tuned on the EchoNet-Dynamic dataset and evaluated on external transthoracic echocardiography (TTE) and Point-of-Care Ultrasound (POCUS) datasets from CAMUS (University Hospital of St Etienne) and Mayo Clinic (99 patients: 58 TTE, 41 POCUS). Fine-tuned SAM was superior or comparable to MedSAM. The fine-tuned SAM also outperformed EchoNet and U-Net models, demonstrating strong"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Preprocessing and Frame Level Classification Framework for Cardiac Phase Detection in 2D Echocardiography",
+      "first_publication_date": "2023-10-17",
+      "abstract_start": "The first and critical step of accurate heart function analysis (i.e., ventricles volume, Ejection Fraction, and stroke volume measurement) in echocardiography is the detection of end-diastole (ED) and end-systole (ES) frames. Detecting these frames is challenging due to variations in cardiac structure, heart rate associated with clinical conditions, and the low-resolution nature of echo sequences. Several deep learn"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "P-Mamba: Marrying Perona Malik Diffusion with Mamba for Efficient Pediatric Echocardiographic Left Ventricular Segmentation",
+      "first_publication_date": "2024-10-01",
+      "abstract_start": " Abstract   In pediatric cardiology, the accurate and immediate assessment of cardiac function through echocardiography is crucial since it can determine whether urgent intervention is required in many emergencies. However, echocardiography is characterized by ambiguity and heavy background noise interference, causing more difficulty in accurate segmentation. Present methods lack efficiency and are prone to mistakenl"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Artificial Intelligence-Enabled Cardiac Function Estimation from Phone Videos of Echocardiograms",
+      "first_publication_date": "2026-06-22",
+      "abstract_start": " Importance  Mobile phone-recorded echocardiogram videos are commonly used in point-of-care, telemedicine, and resource-limited workflows, but artificial intelligence models for left ventricular ejection fraction (LVEF) estimation have primarily been evaluated on native Digital Imaging and Communications in Medicine (DICOM) videos.  Objective  To evaluate whether previously described artificial intelligence models fo"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Development and multi-dataset evaluation of a unified single-view deep-learning model for the right heart: four-chamber segmentation, biventricular ejection fraction, deformation, and pulmonary-hypertension prediction from the apical four-chamber echocardiogram",
+      "first_publication_date": "2026-08-22",
+      "abstract_start": " Background  Right ventricular (RV) function predicts survival in pulmonary hypertension (PH) and other cardiovascular diseases, yet echocardiographic AI has largely focused on the left ventricle (LV).  Objectives  To develop and evaluate PH-ECHO-AI, a unified deep learning model performing four-chamber segmentation, landmark localisation, biventricular ejection fraction (EF) estimation, deformation analysis, and PH "
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Ejection fraction on a budget: mapping the accuracy-compute trade space for video-based ejection fraction estimation",
+      "first_publication_date": "2026-09-07",
+      "abstract_start": "Deep video networks estimate left ventricular ejection fraction (EF) from echocardiograms with expert-level accuracy, but the compute cost of running them is rarely reported, which leaves anyone building a handheld or bedside tool without guidance on what to deploy. We measured the accuracy versus compute trade space for EF estimation on EchoNet-Dynamic by training 22 configurations that vary clip length (8 to 64 fra"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Synthetic Echocardiograms from Diffusion Models in Rare Cardiovascular Disease",
+      "first_publication_date": "2026-09-15",
+      "abstract_start": "The limited availability of imaging data for uncommon cardiovascular phenotypes constrains the development of robust imaging models. We evaluated whether class-conditional diffusion models can generate synthetic transthoracic echocardiograms that improve downstream cardiac imaging tasks. The primary application was cardiac amyloidosis detection in a Duke University cohort using a two-step classifier, with external an"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "A Counterfactually Evaluated Additive Regional Decomposition of Ejection Fraction",
+      "first_publication_date": "2026-09-15",
+      "abstract_start": " Abstract   Left-ventricular ejection fraction (LVEF) is one of the most widely used measures of cardiac systolic function and remains central to cardiovascular diagnosis and treatment. As a global measure, EF reduces ventricular systolic function to a single value and cannot distinguish whether that value reflects balanced contraction, regional impairment, or compensation by preserved regions. Existing deep-learning"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "EchoMed Agent: A Foundation Model–Based Agentic Framework for Echocardiographic Left Ventricular Segmentation and Functional Assessment",
+      "first_publication_date": "2026-10-19",
+      "abstract_start": " Abstract   Accurate left ventricular (LV) segmentation and ejection fraction (EF) estimation from echocardiographic videos are important for cardiovascular risk stratification, but automated methods remain sensitive to domain shift and limited site-specific annotations. We present EchoMed Agent, an imaging-driven framework that integrates MedSAM2, a video segmentation foundation model adapted using rank-4 low-rank a"
+    }
+  ]
+}

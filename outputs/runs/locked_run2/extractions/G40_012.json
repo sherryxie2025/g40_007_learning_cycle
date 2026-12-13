@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "full text [Interventions]",
+      "basis": "tool was already validated before deployment, but no build/validation date is stated",
+      "quote": "Mortality risk was determined by a previously validated ML algorithm"
+    },
+    "review": {
+      "status": "u",
+      "date": null,
+      "source": "full text [Study Design]",
+      "basis": "IRB approval for this study is mentioned without a date",
+      "quote": "The trial protocol was approved by the University of Pennsylvania institutional review board ... which also granted a waiver for the requirement to obtain informed consent",
+      "outcome": "approved"
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2019-06-17",
+      "source": "PubMed abstract",
+      "basis": "trial start date",
+      "quote": "This stepped-wedge cluster randomized clinical trial was conducted across 20 weeks (from June 17 to November 1, 2019)"
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2019-11-01",
+      "source": "PubMed abstract",
+      "basis": "trial end date",
+      "quote": "This stepped-wedge cluster randomized clinical trial was conducted across 20 weeks (from June 17 to November 1, 2019)"
+    },
+    "reassess": {
+      "status": "D",
+      "date": "2021-09-09",
+      "source": "registry NCT04867850",
+      "basis": "follow-on study start date suggesting continued use of the same ML-guided nudging approach",
+      "quote": "This study will expand on these preliminary findings to evaluate the synergy between clinician- and patient-directed nudges to increase SIC documentation",
+      "kind": "continue",
+      "scope": "same site"
+    },
+    "design_tier": "stepped-wedge",
+    "extensions": [],
+    "notes": "The reassessment is somewhat indirect: the follow-on registry is about nudges rather than the mortality model alone, but it explicitly references preliminary work using a validated machine learning prognostic algorithm at Penn."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 4865,
+    "output_tokens": 2459
+  }
+}

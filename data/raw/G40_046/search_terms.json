@@ -1,0 +1,13 @@
+{
+  "terms": [
+    "Penn 180-day mortality",
+    "6-month mortality model",
+    "gradient-boosted mortality model"
+  ],
+  "model": "gpt-5.4-mini-2026-03-17",
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 712,
+    "output_tokens": 531
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "paper_id": "G40_004",
+  "title": "Stepped-wedge randomised trial to evaluate population health intervention designed to incr",
+  "tool": "EHR machine-learning AF identification algorithm (Wang et al.) + pharmacist outreach",
+  "search_terms": [
+    "Wang AF algorithm",
+    "AF identification algorithm",
+    "EHR AF algorithm"
+  ],
+  "pubmed_title_match": 1.0,
+  "pubmed": {
+    "pmid": "31243156",
+    "title": "Stepped-wedge randomised trial to evaluate population health intervention designed to increase appropriate anticoagulation in patients with atrial fibrillation.",
+    "journal": "BMJ quality & safety",
+    "abstract": "BACKGROUND: Clinical guidelines recommend anticoagulation for patients with atrial fibrillation (AF) at high risk of stroke; however, studies report 40% of this population is not anticoagulated. OBJECTIVE: To evaluate a population health intervention to increase anticoagulation use in high-risk patients with AF. METHODS: We used machine learning algorithms to identify patients with AF from electronic health records at high risk of stroke (CHA2DS2-VASc risk score ≥2), and no anticoagulant prescriptions within 12 months. A clinical pharmacist in the anticoagulation service reviewed charts for algorithm-identified patients to assess appropriateness of initiating an anticoagulant. The pharmacist then contacted primary care providers of potentially undertreated patients and offered assistance with anticoagulation management. We used a stepped-wedge design, evaluating the proportion of potentially undertreated patients with AF started on anticoagulant therapy within 28 days for clinics randomised to intervention versus usual care. RESULTS: Of 1727 algorithm-identified high-risk patients with AF in clinics at the time of randomisation to intervention, 432 (25%) lacked evidence of anticoagulant prescriptions in the prior year. After pharmacist review, only 17% (75 of 432) of algorithm-identified patients were considered potentially undertreated at the time their clinic was randomised to intervention. Over a third (155 of 432) were excluded because they had a single prior AF episode (transient or provoked by serious illness); 36 (8%) had documented refusal of anticoagulation, the remainder had other reasons for exclusion. The intervention did not increase new anticoagulant prescriptions (intervention: 4.1% vs usual care: 4.0%, p=0.86). CONCLUSIONS: Algorithms to identify underuse of anticoagulation among patients with AF in healthcare databases may not capture clinical subtleties or patient preferences and may overestimate the extent of undertreatment. Changing clinician behaviour remains challenging.",
+    "article_date_electronic": "2019-06-26",
+    "journal_issue_date": "2019-10",
+    "history": {
+      "received": "2019-01-22",
+      "revised": "2019-05-30",
+      "accepted": "2019-06-04",
+      "pubmed": "2019-06-28",
+      "entrez": "2019-06-28"
+    },
+    "doi": "10.1136/bmjqs-2019-009367",
+    "pmcid": "PMC7812610",
+    "databank_ids": [],
+    "crossref_online": [
+      "2019-06-26",
+      "published-online"
+    ]
+  },
+  "fulltext_note": "PMC7812610: full text not available from Europe PMC (not in open-access subset)",
+  "fulltext_snippets": [],
+  "registries": [
+    {
+      "nct": "NCT02734875",
+      "brief_title": "Improving Quality of Care - Managing Atrial Fibrillation Through Care Teams and Health Information Technology",
+      "first_submitted": "2016-04-06",
+      "first_posted": "2016-04-12",
+      "start": "2016-05",
+      "start_type": "ACTUAL",
+      "primary_completion": "2017-08",
+      "primary_completion_type": "ACTUAL",
+      "completion": "2017-08",
+      "completion_type": "ACTUAL",
+      "overall_status": "COMPLETED",
+      "study_type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "intervention_model": "CROSSOVER",
+      "sponsor": "Brigham and Women's Hospital",
+      "interventions": [
+        "Intervention"
+      ],
+      "description_snippets": [
+        "This stepped wedge randomized intervention will apply machine learning algorithms in an electronic health record system to identify primary care patients with non-valvular atrial fibrillation (AF) who are at high risk of stroke and not on anticoagulation therapy.",
+        "While each of the NOACs demonstrated non-inferiority to warfarin in a large randomized clinical trial prior to FDA approval, experience with NOACs is limited in practice.",
+        "Our intervention will facilitate a connection between patients, treating clinicians, and an established Anticoagulant Management Service (AMS) for coordinated care.",
+        "We will use information from the EHR to direct additional efforts and resources toward reaching potentially unrecognized or undertreated atrial fibrillation patients with the greatest need for preventive anticoagulation therapy and lowest risk of adverse effects.",
+        "Here we define \"appropriate\" anticoagulation as a guideline informed shared decision between individual patients and their care team.",
+        "The timing of clinic entry to the intervention arm will be randomized."
+      ],
+      "role": "listed for this paper"
+    }
+  ],
+  "followon_registry_candidates": [],
+  "fda_510k_candidates": [],
+  "later_paper_candidates": [
+    {
+      "pmid": "41461809",
+      "pmcid": "PMC12749355",
+      "title": "First draft genome assembly of sponge Halisarca dujardinii reveals key components of basement membrane and broad repertoire of aggregation factors.",
+      "first_publication_date": "2025-12-29",
+      "abstract_start": "How features characteristic of multicellular animals emerged in evolution is one of the key topics of modern evolutionary biology. We can get closer to answering that question by studying animals that occupy a sister taxon position to all other animals on the phylogenetic tree, such as sponges (Porifera). We sequenced the genome of the sponge Halisarca dujardinii using Oxford Nanopore and Illumina technologies and ma"
+    }
+  ]
+}

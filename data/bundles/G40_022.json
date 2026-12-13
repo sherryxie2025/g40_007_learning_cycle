@@ -1,0 +1,313 @@
+{
+  "paper_id": "G40_022",
+  "title": "Incidental Coronary Artery Calcium: Opportunistic Screening of Previous Nongated Chest Com",
+  "tool": "Stanford deep-learning CAC algorithm (later Bunkerhill iCAC)",
+  "search_terms": [
+    "Bunkerhill iCAC",
+    "Stanford CAC algorithm",
+    "iCAC"
+  ],
+  "pubmed_title_match": 1.0,
+  "pubmed": {
+    "pmid": "36342823",
+    "title": "Incidental Coronary Artery Calcium: Opportunistic Screening of Previous Nongated Chest Computed Tomography Scans to Improve Statin Rates (NOTIFY-1 Project).",
+    "journal": "Circulation",
+    "abstract": "BACKGROUND: Coronary artery calcium (CAC) can be identified on nongated chest computed tomography (CT) scans, but this finding is not consistently incorporated into care. A deep learning algorithm enables opportunistic CAC screening of nongated chest CT scans. Our objective was to evaluate the effect of notifying clinicians and patients of incidental CAC on statin initiation. METHODS: NOTIFY-1 (Incidental Coronary Calcification Quality Improvement Project) was a randomized quality improvement project in the Stanford Health Care System. Patients without known atherosclerotic cardiovascular disease or a previous statin prescription were screened for CAC on a previous nongated chest CT scan from 2014 to 2019 using a validated deep learning algorithm with radiologist confirmation. Patients with incidental CAC were randomly assigned to notification of the primary care clinician and patient versus usual care. Notification included a patient-specific image of CAC and guideline recommendations regarding statin use. The primary outcome was statin prescription within 6 months. RESULTS: Among 2113 patients who met initial clinical inclusion criteria, CAC was identified by the algorithm in 424 patients. After chart review and additional exclusions were made, a radiologist confirmed CAC among 173 of 194 patients (89.2%) who were randomly assigned to notification or usual care. At 6 months, the statin prescription rate was 51.2% (44/86) in the notification arm versus 6.9% (6/87) with usual care (P<0.001). There was also more coronary artery disease testing in the notification arm (15.1% [13/86] versus 2.3% [2/87]; P=0.008). CONCLUSIONS: Opportunistic CAC screening of previous nongated chest CT scans followed by clinician and patient notification led to a significant increase in statin prescriptions. Further research is needed to determine whether this approach can reduce atherosclerotic cardiovascular disease events. REGISTRATION: URL: https://www. CLINICALTRIALS: gov; Unique identifier: NCT04789278.",
+    "article_date_electronic": "2022-11-07",
+    "journal_issue_date": "2023-02-28",
+    "history": {
+      "pubmed": "2022-11-08",
+      "entrez": "2022-11-07"
+    },
+    "doi": "10.1161/CIRCULATIONAHA.122.062746",
+    "pmcid": "PMC10108579",
+    "databank_ids": [
+      "NCT04789278"
+    ],
+    "crossref_online": null
+  },
+  "fulltext_note": "PMC10108579: full text not available from Europe PMC (not in open-access subset)",
+  "fulltext_snippets": [],
+  "registries": [
+    {
+      "nct": "NCT04789278",
+      "brief_title": "Incidental Coronary Calcification Quality Improvement Project",
+      "first_submitted": "2021-02-26",
+      "first_posted": "2021-03-09",
+      "start": "2021-03-30",
+      "start_type": "ACTUAL",
+      "primary_completion": "2022-01-15",
+      "primary_completion_type": "ACTUAL",
+      "completion": "2022-09-15",
+      "completion_type": "ESTIMATED",
+      "overall_status": "UNKNOWN",
+      "study_type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "intervention_model": "PARALLEL",
+      "sponsor": "Stanford University",
+      "interventions": [
+        "Notification"
+      ],
+      "description_snippets": [
+        "This is a multi-center, randomized quality improvement project.",
+        "At least 200 statin-naïve patients without a history of atherosclerotic cardiovascular disease with incidental coronary artery calcium (CAC) on a prior non-gated chest CT will be enrolled across the Stanford Healthcare System and the Palo Alto Veteran's Affairs Healthcare System.",
+        "Patients will be randomized in a 1:1 fashion to notification or usual care arms.",
+        "The primary aim of this project is to estimate the increase in 6-month statin prescription among statin-naïve patients without a history of atherosclerotic cardiovascular disease with incidental CAC on a non-gated chest CT who are randomized to receive notification of their findings vs. usual care. "
+      ],
+      "role": "listed for this paper"
+    },
+    {
+      "nct": "NCT05394181",
+      "brief_title": "Notify 2: An Evaluation of the Impact of Notification of Incidental Coronary Artery Calcium on Statin Rates",
+      "first_submitted": "2022-05-24",
+      "first_posted": "2022-05-27",
+      "start": "2022-08-01",
+      "start_type": "ESTIMATED",
+      "primary_completion": "2023-01-15",
+      "primary_completion_type": "ESTIMATED",
+      "completion": "2023-03-15",
+      "completion_type": "ESTIMATED",
+      "overall_status": "WITHDRAWN",
+      "study_type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "intervention_model": "PARALLEL",
+      "sponsor": "Stanford University",
+      "interventions": [
+        "Notification"
+      ],
+      "description_snippets": [
+        "This study will determine if notifying patients and their primary care clinician about an existing finding will influence shared decision-making around statins between patients and their primary care clinician. "
+      ],
+      "role": "also linked"
+    },
+    {
+      "nct": "NCT05588895",
+      "brief_title": "Picture of Incidental Calcium To Understand Risk Estimate (PICTURE) Trial",
+      "first_submitted": "2022-10-17",
+      "first_posted": "2022-10-20",
+      "start": "2024-01-08",
+      "start_type": "ACTUAL",
+      "primary_completion": "2026-01-15",
+      "primary_completion_type": "ACTUAL",
+      "completion": "2026-01-15",
+      "completion_type": "ACTUAL",
+      "overall_status": "COMPLETED",
+      "study_type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "intervention_model": "PARALLEL",
+      "sponsor": "Stanford University",
+      "interventions": [
+        "Notification"
+      ],
+      "description_snippets": [
+        "This is a prospective randomized controlled trial assessing the impact of notifying patients and their clinicians of an incidental finding of coronary artery calcification (CAC) indicating increased cardiovascular risk.",
+        "Eligible patients will be randomized to CAC notification or usual care using a 1:1 stratified block randomization method based on baseline ASCVD. "
+      ],
+      "role": "also linked"
+    }
+  ],
+  "followon_registry_candidates": [
+    {
+      "nct": "NCT00132834",
+      "title": "Methods of Determining Asthma Severity in Children",
+      "start": "2003-11",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "National Institute of Allergy and Infectious Diseases (NIAID)"
+    },
+    {
+      "nct": "NCT00244725",
+      "title": "Odiparcil For The Prevention Of Venous Thromboembolism",
+      "start": "2005-09",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "GlaxoSmithKline"
+    },
+    {
+      "nct": "NCT00320255",
+      "title": "A Phase 2 Pilot Study of Apixaban for the Prevention of Thromboembolic Events in Patients With Advanced (Metastatic) Cancer",
+      "start": "2006-06",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "Bristol-Myers Squibb"
+    },
+    {
+      "nct": "NCT00371683",
+      "title": "Study of Apixaban for the Prevention of Thrombosis-related Events Following Knee Replacement Surgery",
+      "start": "2006-11",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "Bristol-Myers Squibb"
+    },
+    {
+      "nct": "NCT00423319",
+      "title": "Study of an Investigational Drug for the Prevention of Thrombosis-related Events Following Hip Replacement Surgery (ADVANCE-3)",
+      "start": "2007-03",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "Bristol-Myers Squibb"
+    },
+    {
+      "nct": "NCT00457002",
+      "title": "Study of Apixaban for the Prevention of Thrombosis-related Events in Patients With Acute Medical Illness",
+      "start": "2007-06",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "Bristol-Myers Squibb"
+    },
+    {
+      "nct": "NCT00643201",
+      "title": "Efficacy and Safety Study of Apixaban for the Treatment of Deep Vein Thrombosis or Pulmonary Embolism",
+      "start": "2008-07",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "Bristol-Myers Squibb"
+    },
+    {
+      "nct": "NCT05484440",
+      "title": "Intervention Program With Perpetrators of Intimate Partner Violence",
+      "start": "2010-01",
+      "start_type": "ACTUAL",
+      "status": "UNKNOWN",
+      "sponsor": "University of Minho"
+    },
+    {
+      "nct": "NCT01137578",
+      "title": "Pediatric Catheter-related Thrombosis Imaging Study",
+      "start": "2011-02",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "Bristol-Myers Squibb"
+    },
+    {
+      "nct": "NCT02513264",
+      "title": "Registry for Asthma Characterization and Recruitment 2",
+      "start": "2015-04-14",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "National Institute of Allergy and Infectious Diseases (NIAID)"
+    },
+    {
+      "nct": "NCT03292588",
+      "title": "A Trial of Mepolizumab Adjunctive Therapy for the Prevention of Asthma Exacerbations in Urban Children",
+      "start": "2017-11-07",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "National Institute of Allergy and Infectious Diseases (NIAID)"
+    },
+    {
+      "nct": "NCT03541187",
+      "title": "Cockroach Immunotherapy in Children and Adolescents",
+      "start": "2018-07-16",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "National Institute of Allergy and Infectious Diseases (NIAID)"
+    },
+    {
+      "nct": "NCT03692065",
+      "title": "API-CAT STUDY for APIxaban Cancer Associated Thrombosis",
+      "start": "2018-10-11",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "Assistance Publique - Hôpitaux de Paris"
+    },
+    {
+      "nct": "NCT04375761",
+      "title": "COVID-19: Human Epidemiology and Response to SARS-CoV-2",
+      "start": "2020-05-01",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "National Institute of Allergy and Infectious Diseases (NIAID)"
+    },
+    {
+      "nct": "NCT05256134",
+      "title": "A Study to Evaluate the Efficacy and Safety of Gantenerumab in Participants at Risk for or at the Earliest Stages of Alzheimer's Disease (AD)",
+      "start": "2022-04-19",
+      "start_type": "ACTUAL",
+      "status": "TERMINATED",
+      "sponsor": "Hoffmann-La Roche"
+    }
+  ],
+  "fda_510k_candidates": [
+    {
+      "k_number": "K230223",
+      "decision_date": "2023-04-25",
+      "date_received": "2023-01-26",
+      "device_name": "iCAC Device",
+      "applicant": "Bunkerhill, Inc.",
+      "decision": "Substantially Equivalent"
+    }
+  ],
+  "later_paper_candidates": [
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Online Dispute Resolution: The Future of ODR in the Digitally Transforming World.",
+      "first_publication_date": "2021-08-31",
+      "abstract_start": "This article explores the current status and future growth of Online Dispute Resolution in the digitally transforming world. As we all know COVID-19 has been a catalyst of digital transformation, since the initial lockdown in March 2020, the entire working infrastructure had to shift online to adhere to the social distancing norms implemented by the majority of countries. Various public health measures provide some k"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Phenotypic and Genotypic Detection of Biofilm-Forming <em>Staphylococcus aureus</em> from Different Food Sources in Bangladesh",
+      "first_publication_date": "2022-06-14",
+      "abstract_start": "Staphylococcus aureus is a major food-borne pathogen. The ability of S. aureus to produce biofilm is a significant virulence factor triggering its persistence in hostile environments. In this study, we screened a total of 420 different food samples and human hand swabs to detect S. aureus and to determine their biofilm formation ability. Samples analyzed were meat, milk, egg, fish, fast foods, and hand swabs. S. aure"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Human Epidemiology and RespOnse to SARS-CoV-2 (HEROS): Objectives, Design and Enrollment Results of a 12-City Remote Observational Surveillance Study of Households with Children using Direct-to-Participant Methods",
+      "first_publication_date": "2022-07-10",
+      "abstract_start": "The Human Epidemiology and Response to SARS-CoV-2 (HEROS) is a prospective multi-city 6-month incidence study which was conducted from May 2020-February 2021. The objectives were to identify risk factors for SARS-CoV-2 infection and household transmission among children and people with asthma and allergic diseases, and to use the host nasal transcriptome sampled longitudinally to understand infection risk and sequela"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Intracranial carotid artery calcification patterns and ischemic stroke: a novel marker for stroke etiology?",
+      "first_publication_date": "2022-09-07",
+      "abstract_start": "Intracranial carotid artery calcifications (ICAC) are a common finding on non-contrast computed tomography (NCCT) and have been associated with an increased risk of ischemic stroke. Intimal, medial, and mixed subtypes of ICAC have been recognized, but no data are available about the association between ICAC patterns and stroke etiology. The aim of our study was to investigate the association between ICAC patterns and"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "The prevalence and comparative analysis of adhesion and biofilm-related genes in Staphylococcus aureus isolates: A network meta-analysis",
+      "first_publication_date": "2023-08-31",
+      "abstract_start": " Background:   Staphylococcus aureus is a versatile pathogen capable of causing a wide range of infections, from minor skin infections to life-threatening invasive diseases. The pathogenicity of S. aureus is attributed to its ability to produce various virulence factors, including adhesion and biofilm-related proteins.  Methods:  : In this study, we conducted a comprehensive network meta-analysis to assess the preval"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Biofilm-producing ability of methicillin-resistant Staphylococcus aureus clinically isolated in China",
+      "first_publication_date": "2024-02-23",
+      "abstract_start": " Background:   Staphylococcus aureus , a commensal bacterium, colonizes the skin and mucous membranes of approximately 30% of the human population. Apart from conventional resistance mechanisms, one of the pathogenic features of S. aureus is its ability to survive in a biofilm state on both biotic and abiotic surfaces. Due to this characteristic, S. aureus is a major cause of human infections, with Methicillin-Resist"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Sticking together: Independent evolution of biofilm formation in different species of staphylococci has occurred multiple times via different pathways",
+      "first_publication_date": "2024-03-02",
+      "abstract_start": "Various species of staphylococci cause a wide range of infections, including implant-associated infections which are often difficult to treat due to the presence of biofilms. Whilst some proteins involved in biofilm formation are known, the differences in biofilm production between staphylococcal species remains understudied. Currently biofilm formation by Staphylococcus aureus is better understood than for other mem"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Hypertension, Intracranial Arteriosclerosis, and Structural Brain Changes in Patients with TIA or Ischemic Stroke",
+      "first_publication_date": "2024-08-26",
+      "abstract_start": " Background  Hypertension is a major risk factor of structural brain changes, including atrophy and cerebral small vessel disease. Intracranial arteriosclerosis could be an underlying mechanism between hypertension and structural brain changes. This study investigated whether intracranial carotid artery calcification (ICAC), as a proxy for intracranial arteriosclerosis, explains the association between hypertension a"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Intracranial arteriosclerosis and cerebrovascular function in the general aging population – A 7T MRI Study",
+      "first_publication_date": "2025-05-21",
+      "abstract_start": " Structured Abstract   Background and Objectives  Intracranial arteriosclerosis is a prevalent condition linked to serious health outcomes, such as stroke and dementia. It is hypothesized that intracranial arteriosclerosis compromises brain health by disrupting the functioning of adjacent vessels, including the middle cerebral artery (MCA) and the perforating small arteries downstream. Using 7T MRI, this study aims t"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Cumulative Genetic Risk for Asthma Contributes to Disease Severity in Children with Asthma",
+      "first_publication_date": "2025-09-09",
+      "abstract_start": " ABSTRACT   Background  Childhood-onset asthma is highly heritable, with nearly 200 risk loci identified in genome-wide association studies. Aggregated polygenic risk scores can be used to quantify genetic predisposition to asthma, but their power to predict asthma severity in multi-ancestral groups has not been previously evaluated.  Objective  Our aim was to examine the predictive power of biobank-derived asthma po"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "PubMed abstract / full text [Methods]",
+      "basis": "AI tool was evaluated in the trial, implying it had been built and validated beforehand, but no build/validation date is stated",
+      "quote": "This was a single-center pragmatic RCT with a stratified randomization design conducted for one year in the primary care pediatric practice of the Mayo Clinic, MN."
+    },
+    "review": {
+      "status": "D",
+      "date": "2016-07-08",
+      "source": "full text [Study design and subjects]",
+      "basis": "IRB approval for this study",
+      "quote": "This study (IRB number:15–004435) was approved by the Mayo Clinic Institutional Review Board (IRB) on July 8, 2016.",
+      "outcome": "approved"
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2016-12-13",
+      "source": "full text [Study design and subjects]",
+      "basis": "study period start",
+      "quote": "The study was designed as a single-center pragmatic RCT with a stratified randomization design for one year (Dec 13, 2016, to Dec 12, 2017) which assessed the effectiveness of A-GPS on asthma outcomes (Figs 1 and 2)."
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2017-12-12",
+      "source": "full text [Study design and subjects]",
+      "basis": "study period end",
+      "quote": "The study was designed as a single-center pragmatic RCT with a stratified randomization design for one year (Dec 13, 2016, to Dec 12, 2017) which assessed the effectiveness of A-GPS on asthma outcomes (Figs 1 and 2)."
+    },
+    "reassess": {
+      "status": "-",
+      "date": null,
+      "source": "",
+      "basis": "No dated public record in the bundle clearly states revision, continuation, or retirement of A-GPS after the evaluation ended",
+      "quote": "",
+      "kind": null,
+      "scope": null
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "Later asthma-related records in the bundle may be related to A-GPS, but they do not explicitly identify the same tool or a post-evaluation decision, so they were not used for reassessment."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 5321,
+    "output_tokens": 2021
+  }
+}

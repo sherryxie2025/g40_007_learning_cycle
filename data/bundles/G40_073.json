@@ -1,0 +1,210 @@
+{
+  "paper_id": "G40_073",
+  "title": "Randomized controlled trial of OnTrack, a just-in-time adaptive intervention designed to e",
+  "tool": "OnTrack (smartphone JITAI, ML lapse prediction)",
+  "search_terms": [
+    "OnTrack",
+    "OnTrack app",
+    "WW + OT"
+  ],
+  "pubmed_title_match": 1.0,
+  "pubmed": {
+    "pmid": "31602471",
+    "title": "Randomized controlled trial of OnTrack, a just-in-time adaptive intervention designed to enhance weight loss.",
+    "journal": "Translational behavioral medicine",
+    "abstract": "Individual instances of nonadherence to reduced calorie dietary prescriptions, that is, dietary lapses, represent a key challenge for weight management. Just-in-time adaptive interventions (JITAIs), which collect and analyze data in real time to deliver tailored interventions during moments of need, may be well suited to promote weight loss by preventing dietary lapses. We developed OnTrack (OT), a smartphone application (app) that collects data on lapses and triggers of lapse, uses a continuously improving machine learning model to predict lapse risk, and delivers tailored interventions when risk is elevated. The current study evaluated the efficacy of OT against an active control in facilitating weight loss. Participants (N = 181) with overweight/obesity (MBMI = 34.32; 85.1% female; 73.5% White) were randomized to receive either the WW (formerly Weight Watchers) Beyond the Scale (BTS) digital program alone or WW plus OnTrack (WW + OT) for 10 weeks. In an unplanned, natural experiment, the WW program changed mid-way through the trial from BTS to a more flexible one, Freestyle (FS). A general linear model revealed a treatment condition × diet plan interaction (F[1, 173] = 9.68, p = .002) such that OT demonstrated greater efficacy only among those receiving BTS (weight loss MWW + OT = 4.7%, standard error [SE] = .55 versus MWW = 2.6%, SE = .80). Compared to FS, BTS WW + OT participants also reported considerably higher satisfaction with the intervention, engagement was higher, and algorithm accuracy was superior. Overall, results offer qualified support for OT and generally for machine learning-powered JITAIs that facilitate weight loss by predicting and preventing dietary lapses.",
+    "article_date_electronic": null,
+    "journal_issue_date": "2019-11-25",
+    "history": {
+      "pubmed": "2019-10-12",
+      "entrez": "2019-10-12"
+    },
+    "doi": "10.1093/tbm/ibz137",
+    "pmcid": null,
+    "databank_ids": [],
+    "crossref_online": [
+      "2019-10-11",
+      "published-online"
+    ]
+  },
+  "fulltext_note": "no PMCID",
+  "fulltext_snippets": [],
+  "registries": [],
+  "followon_registry_candidates": [
+    {
+      "nct": "NCT01705431",
+      "title": "Students, Parents, and Teachers On Track: Intervention Development for Youth With Emotional Disturbance",
+      "start": "2011-10",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "Oregon Social Learning Center"
+    },
+    {
+      "nct": "NCT02175732",
+      "title": "Reducing Distress And Improving Glycemic Control In Adults With Type 1 Diabetes",
+      "start": "2014-09",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "University of California, San Francisco"
+    },
+    {
+      "nct": "NCT02415764",
+      "title": "OnTrack>An Online Role-Playing Game: A Small Business Innovation Research (SBIR) Grant",
+      "start": "2015-06",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "Center for Social Innovation, Massachusetts"
+    },
+    {
+      "nct": "NCT02530645",
+      "title": "Development and Testing of a Smartphone Application to Reduce Substance Use and Sexual Risk Among Homeless Young Adults",
+      "start": "2015-11",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "New York State Psychiatric Institute"
+    },
+    {
+      "nct": "NCT03383848",
+      "title": "Evaluation of Patient Experience and Quality of Life During In Vitro Fertilization Treatment",
+      "start": "2018-01-10",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "University of Michigan"
+    },
+    {
+      "nct": "NCT03390491",
+      "title": "OnTrack>An Online Role-Playing Game for Young People With First Episode Psychosis",
+      "start": "2018-11-01",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "Center for Social Innovation, Massachusetts"
+    },
+    {
+      "nct": "NCT03944486",
+      "title": "On-Track Feasibility Study of a Rehabilitation System for Stroke Patients",
+      "start": "2019-08-13",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "Imperial College London"
+    },
+    {
+      "nct": "NCT04247711",
+      "title": "On Track Chile For First Episode Psychosis",
+      "start": "2021-03-25",
+      "start_type": "ACTUAL",
+      "status": "UNKNOWN",
+      "sponsor": "University of Chile"
+    },
+    {
+      "nct": "NCT05065099",
+      "title": "Online Treatment Recovery Assistance for Concussion in Kids",
+      "start": "2022-02",
+      "start_type": "ESTIMATED",
+      "status": "UNKNOWN",
+      "sponsor": "Children's National Research Institute"
+    },
+    {
+      "nct": "NCT05330234",
+      "title": "Usability Study of OnTrack Tools",
+      "start": "2022-05-12",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "Imperial College London"
+    },
+    {
+      "nct": "NCT06071858",
+      "title": "Enhanced Coordinated Specialty Care for Early Psychosis",
+      "start": "2024-02-01",
+      "start_type": "ACTUAL",
+      "status": "RECRUITING",
+      "sponsor": "Mclean Hospital"
+    }
+  ],
+  "fda_510k_candidates": [],
+  "later_paper_candidates": [
+    {
+      "pmid": "29617911",
+      "pmcid": "PMC6610167",
+      "title": "OnTrack: development and feasibility of a smartphone app designed to predict and prevent dietary lapses.",
+      "first_publication_date": "2019-03-01",
+      "abstract_start": "Given that the overarching goal of weight loss programs is to remain adherent to a dietary prescription, specific moments of nonadherence known as \"dietary lapses\" can threaten weight control via the excess energy intake they represent and by provoking future lapses. Just-in-time adaptive interventions could be particularly useful in preventing dietary lapses because they use real-time data to generate interventions "
+    },
+    {
+      "pmid": "32205375",
+      "pmcid": "PMC7103844",
+      "title": "Protocol for a feasibility study of OnTrack: a digital system for upper limb rehabilitation after stroke.",
+      "first_publication_date": "2020-03-23",
+      "abstract_start": " Introduction Arm weakness is a common problem after stroke (affecting 450 000 people in the UK) leading to loss of independence. Repetitive activity is critical for recovery but research shows people struggle with knowing what or how much to do, and keeping track of progress. Working with more than 100 therapists (occupational therapists and physiotherapists) and patients with stroke, we codeveloped the OnTrack inte"
+    },
+    {
+      "pmid": "33592164",
+      "pmcid": "PMC8145469",
+      "title": "The potential of artificial intelligence in enhancing adult weight loss: a scoping review.",
+      "first_publication_date": "2021-02-17",
+      "abstract_start": " Objective To present an overview of how artificial intelligence (AI) could be used to regulate eating and dietary behaviours, exercise behaviours and weight loss. Design A scoping review of global literature published from inception to 15 December 2020 was conducted according to Arksey and O'Malley's five-step framework. Eight databases (CINAHL, Cochrane-Central, Embase, IEEE Xplore, PsycINFO, PubMed, Scopus and Web"
+    },
+    {
+      "pmid": "33792547",
+      "pmcid": "PMC8050748",
+      "title": "Slip Buddy App for Weight Management: Randomized Feasibility Trial of a Dietary Lapse Tracking App.",
+      "first_publication_date": "2021-04-01",
+      "abstract_start": " Background Although calorie tracking is one of the strongest predictors of weight loss in behavioral weight loss interventions, low rates of adherence are common. Objective This study aims to examine the feasibility and acceptability of using the Slip Buddy app during a 12-week web-based weight loss program. Methods We conducted a randomized pilot trial to evaluate the feasibility and acceptability of using the Slip"
+    },
+    {
+      "pmid": "36171046",
+      "pmcid": "PMC9528675",
+      "title": "What is the feasibility and patient acceptability of a digital system for arm and hand rehabilitation after stroke? A mixed-methods, single-arm feasibility study of the 'OnTrack' intervention for hospital and home use.",
+      "first_publication_date": "2022-09-28",
+      "abstract_start": " Objectives Arm weakness is common after stroke; repetitive activity is critical for recovery but people struggle with knowing what to do, volume, and monitoring progress. We studied the feasibility and acceptability of OnTrack, a digital intervention supporting arm and hand rehabilitation in acute and home settings. Design A mixed-method, single-arm study evaluating the feasibility of OnTrack for hospital and home u"
+    },
+    {
+      "pmid": "39515863",
+      "pmcid": "PMC11552580",
+      "title": "Use of commercially available wearable devices for physical rehabilitation in healthcare: a systematic review.",
+      "first_publication_date": "2024-11-07",
+      "abstract_start": " Objectives To evaluate whether commercially available 'off-the-shelf' wearable technology can improve patient rehabilitation outcomes, and to categorise all wearables currently being used to augment rehabilitation, including the disciplines and conditions under investigation. Design Systematic review following the Preferred Reporting Items for Systematic Reviews and Meta-Analysis 2020 statement checklist, and using "
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Single-subject network analysis of FDOPA PET in Parkinson’s disease and Psychosis spectrum",
+      "first_publication_date": "2025-03-03",
+      "abstract_start": " Abstract   Greater understanding of individual biological differences is essential for developing more targeted treatment approaches to complex brain disorders. Traditional analysis methods in molecular imaging studies have primarily focused on quantifying tracer binding in specific brain regions, often neglecting inter-regional functional relationships. In this study, we propose a statistical framework that combine"
+    },
+    {
+      "pmid": "41371268",
+      "pmcid": "PMC12991862",
+      "title": "Clustering Breast Cancer Patients Based on Their Treatment Courses Using German Cancer Registry Data.",
+      "first_publication_date": "2025-05-01",
+      "abstract_start": "Cancer registries collect extensive data on cancer patients, including diagnoses, treatments, and disease progression. These data offer valuable insights into cancer care, but it is challenging to analyze due to its complexity. Machine learning techniques, particularly clustering, enable the exploration of treatment data to uncover previously unknown patterns and relationships.This work aimed to develop a method for "
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Peripheral inflammation is associated with reduced influx of TSPO PET tracers into the brain: insights from a non-invasive mapping methodology",
+      "first_publication_date": "2025-05-15",
+      "abstract_start": " Abstract     Introduction  Neuroinflammation is a hallmark of various brain disorders, including neuropsychiatric conditions like major depressive disorder and schizophrenia. Increasing evidence suggests that both peripheral and central inflammation play a critical role in central nervous system dysfunction associated with such disorders. There is evidence, particularly in preclinical models, of a mediating role of "
+    },
+    {
+      "pmid": "40951047",
+      "pmcid": "PMC12433316",
+      "title": "The Effectiveness of Mobile Health (mHealth) in Reducing Alcohol Consumption Among Adults in Developed Countries: A Systematic Review.",
+      "first_publication_date": "2025-08-14",
+      "abstract_start": "Alcohol use disorder (AUD) remains a major public health issue, contributing to significant morbidity, disability, and premature mortality. With the proliferation of mobile health (mHealth) technologies, smartphone applications have emerged as innovative platforms for delivering alcohol reduction interventions. Despite growing interest, existing evidence regarding their effectiveness is inconsistent and scattered, hi"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Factors Associated with Being On Track for Early Childhood Development in Kinshasa: A Community-Based Cross-Sectional Study",
+      "first_publication_date": "2025-09-05",
+      "abstract_start": " Background:   Early child development is strongly shaped by household socioeconomic conditions and child health. We examined associations between household socioeconomic status (SES), child nutrition, and developmental status using the Early Childhood Development Index 2030 (ECDI2030) among children aged 24–59 months in the Mont Ngafula health zone in Kinshasa.  Methods:  We performed a crosssectional analysis of 34"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Cortical Iron in Schizophrenia: A Quantitative Susceptibility Mapping and Diffusion Tensor Imaging MRI Study",
+      "first_publication_date": "2025-10-17",
+      "abstract_start": " Background and Hypothesis  Cognitive and negative symptoms in schizophrenia remain poorly treated. Iron dysregulation has been implicated as a potential mechanism underlying cognitive dysfunction and schizophrenia. While elevated postmortem iron in Brodmann areas 10-11 has been linked to schizophrenia, this has not been assessed in vivo . We therefore used iron-sensitive MRI to test whether cortical iron is elevated"
+    }
+  ]
+}

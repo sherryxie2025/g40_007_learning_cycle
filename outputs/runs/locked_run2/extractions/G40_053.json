@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "registry NCT03925337",
+      "basis": "software was developed and validated, but no date stated",
+      "quote": "The software was subsequently developed and validated using several databases of images and video to operate in near real-time or within minutes of photographing the tissue."
+    },
+    "review": {
+      "status": "-",
+      "date": null,
+      "source": "no bundle evidence",
+      "basis": "no dated ethics/IRB approval or eligible pre-start FDA decision in bundle",
+      "quote": "",
+      "outcome": null
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2019-05-07",
+      "source": "registry NCT03925337",
+      "basis": "ACTUAL study start",
+      "quote": "start 2019-05-07 (ACTUAL)"
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2020-11-24",
+      "source": "registry NCT03925337",
+      "basis": "ACTUAL primary completion",
+      "quote": "primary completion 2020-11-24 (ACTUAL)"
+    },
+    "reassess": {
+      "status": "D",
+      "date": "2021-11-19",
+      "source": "FDA K211326",
+      "basis": "later FDA decision for the same tool after evaluation end",
+      "quote": "K211326 EndoScreener | Chengdu Wision Medical Device Co., Ltd. | received 2021-04-30 | decision 2021-11-19 Substantially Equivalent",
+      "kind": "continue",
+      "scope": "product/vendor"
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "The bundle contains no dated IRB/ethics approval for this study. The FDA record is after evaluation end, so it is treated as reassessment rather than review."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 3835,
+    "output_tokens": 2034
+  }
+}

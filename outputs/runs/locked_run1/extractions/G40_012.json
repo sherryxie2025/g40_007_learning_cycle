@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "full text [Interventions]",
+      "basis": "previously validated ML algorithm",
+      "quote": "Mortality risk was determined by a previously validated ML algorithm, which used structured electronic health record (EHR) data to predict risk of 180-day mortality."
+    },
+    "review": {
+      "status": "u",
+      "date": null,
+      "source": "full text [Study Design]",
+      "basis": "IRB approval for this study",
+      "quote": "The trial protocol was approved by the University of Pennsylvania institutional review board (trial protocol in Supplement 1),25 which also granted a waiver for the requirement to obtain informed consent because this study was an evaluation of a health system initiative that posed minimal risk to clinicians and patients.",
+      "outcome": "approved"
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2019-06-17",
+      "source": "full text [Study Design]",
+      "basis": "trial start date",
+      "quote": "The trial included five 4-week wedges and was conducted from June 17 to November 1, 2019."
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2019-11-01",
+      "source": "full text [Study Design]",
+      "basis": "trial end date",
+      "quote": "The trial included five 4-week wedges and was conducted from June 17 to November 1, 2019."
+    },
+    "reassess": {
+      "status": "D",
+      "date": "2021-09-09",
+      "source": "registry NCT04867850",
+      "basis": "follow-on study start date",
+      "quote": "This study will expand on these preliminary findings to evaluate the synergy between clinician- and patient-directed nudges to increase SIC documentation.",
+      "kind": "revise",
+      "scope": "same site"
+    },
+    "design_tier": "stepped-wedge",
+    "extensions": [],
+    "notes": "The later registry appears to be a related follow-on/revision of the nudging intervention rather than an explicit statement that the original tool was put into production; included as reassessment based on the bundle's follow-on candidate."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 4865,
+    "output_tokens": 2481
+  }
+}

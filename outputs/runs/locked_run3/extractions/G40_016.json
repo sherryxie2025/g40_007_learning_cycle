@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "PubMed abstract",
+      "basis": "The AI nudge platform was used in the trial, so it must have been built and validated beforehand, but the bundle gives no date for that development/validation.",
+      "quote": "Nudge content, timing, frequency, and delivery route were personalized by CareCentra using machine learning of subject motivations and abilities..."
+    },
+    "review": {
+      "status": "-",
+      "date": null,
+      "source": "bundle",
+      "basis": "No dated IRB/ethics/governance approval or FDA decision for this study is provided in the bundle.",
+      "quote": "",
+      "outcome": null
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2016-03",
+      "source": "registry NCT02490423",
+      "basis": "Registry actual start date for the trial.",
+      "quote": "start 2016-03 (ACTUAL)"
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2019-02-16",
+      "source": "registry NCT02490423",
+      "basis": "Registry actual primary completion date for the trial.",
+      "quote": "primary completion 2019-02-16 (ACTUAL)"
+    },
+    "reassess": {
+      "status": "-",
+      "date": null,
+      "source": "bundle",
+      "basis": "No later dated public record in the bundle shows revision, continuation, or retirement of this same CareCentra nudge tool after the evaluation ended.",
+      "quote": "",
+      "kind": null,
+      "scope": null
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "The bundle provides no separate evidence of ethics approval, and the later-paper candidates refer to other Intermountain risk-score tools rather than the CareCentra personalized nudge platform."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 3217,
+    "output_tokens": 859
+  }
+}

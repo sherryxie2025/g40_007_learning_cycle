@@ -1,0 +1,216 @@
+{
+  "paper_id": "G40_096",
+  "title": "Effect of a Predictive Model on Planned Surgical Duration Accuracy, Patient Wait Time, and",
+  "tool": "MSK machine-learning surgical case duration model (in-house)",
+  "search_terms": [
+    "MSK surgical duration model",
+    "Memorial Sloan Kettering model",
+    "surgical case duration model"
+  ],
+  "pubmed_title_match": 1.0,
+  "pubmed": {
+    "pmid": "33502448",
+    "title": "Effect of a Predictive Model on Planned Surgical Duration Accuracy, Patient Wait Time, and Use of Presurgical Resources: A Randomized Clinical Trial.",
+    "journal": "JAMA surgery",
+    "abstract": "IMPORTANCE: Accurate surgical scheduling affects patients, clinical staff, and use of physical resources. Although numerous retrospective analyses have suggested a potential for improvement, the real-world outcome of implementing a machine learning model to predict surgical case duration appears not to have been studied. OBJECTIVES: To assess accuracy and real-world outcome from implementation of a machine learning model that predicts surgical case duration. DESIGN, SETTING, AND PARTICIPANTS: This randomized clinical trial was conducted on 2 surgical campuses of a cancer specialty center. Patients undergoing colorectal and gynecology surgery at Memorial Sloan Kettering Cancer Center who were scheduled more than 1 day before surgery between April 7, 2018, and June 25, 2018, were included. The randomization process included 29 strata (11 gynecological surgeons at 2 campuses and 7 colorectal surgeons at a single campus) to ensure equal chance of selection for each surgeon and each campus. Patients undergoing more than 1 surgery during the study's timeframe were enrolled only once. Data analyses took place from July 2018 to November 2018. INTERVENTIONS: Cases were assigned to machine learning-assisted surgical predictions 1 day before surgery and compared with a control group. MAIN OUTCOMES AND MEASURES: The primary outcome measure was accurate prediction of the duration of each scheduled surgery, measured by (arithmetic) mean (SD) error and mean absolute error. Effects on patients and systems were measured by start time delay of following cases, the time between cases, and the time patients spent in presurgical area. RESULTS: A total of 683 patients were included (mean [SD] age, 55.8 [13.8] years; 566 women [82.9%]); 72 were excluded. Of the 683 patients included, those assigned to the machine learning algorithm had significantly lower mean (SD) absolute error (control group, 59.3 [72] minutes; intervention group, 49.5 [66] minutes; difference, -9.8 minutes; P = .03) compared with the control group. Mean start-time delay for following cases (patient wait time in a presurgical area), dropped significantly: 62.4 minutes (from 70.2 minutes to 7.8 minutes) and 16.7 minutes (from 36.9 minutes to 20.2 minutes) for patients receiving colorectal and gynecology surgery, respectively. The overall mean (SD) reduction of wait time was 33.1 minutes per patient (from 49.4 minutes to 16.3 minutes per patient). Improved accuracy did not adversely inflate time between cases (surgeon wait time). There was marginal improvement (1.5 minutes, from a mean of 70.6 to 69.1 minutes) in time between the end of cases and start of to-follow cases using the predictive model, compared with the control group. Patients spent a mean of 25.2 fewer minutes in the facility before surgery (173.3 minutes vs 148.1 minutes), indicating a potential benefit vis-à-vis available resources for other patients before and after surgery. CONCLUSIONS AND RELEVANCE: Implementing machine learning-generated predictions for surgical case durations may improve case duration accuracy, presurgical resource use, and patient wait time, without increasing surgeon wait time between cases. TRIAL REGISTRATION: ClinicalTrials.gov Identifier: NCT03471377.",
+    "article_date_electronic": null,
+    "journal_issue_date": "2021-04-01",
+    "history": {
+      "pubmed": "2021-01-28",
+      "entrez": "2021-01-27"
+    },
+    "doi": "10.1001/jamasurg.2020.6361",
+    "pmcid": "PMC7841577",
+    "databank_ids": [
+      "NCT03471377"
+    ],
+    "crossref_online": null
+  },
+  "fulltext_note": "PMC7841577: full text not available from Europe PMC (not in open-access subset)",
+  "fulltext_snippets": [],
+  "registries": [
+    {
+      "nct": "NCT03471377",
+      "brief_title": "Improving Planned Surgical Case Duration Accuracy by Leveraging the EHR and Predictive Modeling",
+      "first_submitted": "2018-03-12",
+      "first_posted": "2018-03-20",
+      "start": "2018-03-05",
+      "start_type": "ACTUAL",
+      "primary_completion": "2022-03-15",
+      "primary_completion_type": "ACTUAL",
+      "completion": "2022-03-15",
+      "completion_type": "ACTUAL",
+      "overall_status": "COMPLETED",
+      "study_type": "OBSERVATIONAL",
+      "allocation": null,
+      "intervention_model": null,
+      "sponsor": "Memorial Sloan Kettering Cancer Center",
+      "interventions": [
+        "standard scheduling process",
+        "assigned a planned case duration value from predictive model"
+      ],
+      "description_snippets": [],
+      "role": "listed for this paper"
+    }
+  ],
+  "followon_registry_candidates": [
+    {
+      "nct": "NCT00579163",
+      "title": "Ascertainment of Peripheral Blood or Saliva Samples for Genetic Epidemiology Studies of Familial Cancers",
+      "start": "1994-12",
+      "start_type": "ACTUAL",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Memorial Sloan Kettering Cancer Center"
+    },
+    {
+      "nct": "NCT00608452",
+      "title": "Prevalence+Significance of Paraneoplastic Autoantibodies in Many Cancers",
+      "start": "1995-07",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "Memorial Sloan Kettering Cancer Center"
+    },
+    {
+      "nct": "NCT00588549",
+      "title": "Utility of PET In the Pre-Operative Assessment of Patients With Hepatic Colorectal Metastases",
+      "start": "1998-07",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "Memorial Sloan Kettering Cancer Center"
+    },
+    {
+      "nct": "NCT00004110",
+      "title": "Monoclonal Antibody Therapy Plus Etoposide in Treating Patients With Neuroblastoma",
+      "start": "1999-08",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "Memorial Sloan Kettering Cancer Center"
+    },
+    {
+      "nct": "NCT00597532",
+      "title": "Effect of Soy Supplementation on Cellular Markers in Normal and Cancerous Breast Tissue: A Randomized Placebo Controlled Study",
+      "start": "2002-08",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "Memorial Sloan Kettering Cancer Center"
+    },
+    {
+      "nct": "NCT01189643",
+      "title": "Irinotecan, Temozolomide and Bevacizumab in Combination With Existing High Dose Alkylator Based Chemotherapy for Treatment of Newly Diagnosed Patients With Desmoplastic Small Round Cell Tumor",
+      "start": "2010-08",
+      "start_type": "ACTUAL",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Memorial Sloan Kettering Cancer Center"
+    },
+    {
+      "nct": "NCT01183884",
+      "title": "3F8/GM-CSF Immunotherapy Plus 13-Cis-Retinoic Acid for Consolidation of Second or Greater Remission of High-Risk Neuroblastoma",
+      "start": "2010-08",
+      "start_type": null,
+      "status": "TERMINATED",
+      "sponsor": "Memorial Sloan Kettering Cancer Center"
+    },
+    {
+      "nct": "NCT01339052",
+      "title": "Phase II Study of BKM120 for Subjects With Recurrent Glioblastoma",
+      "start": "2011-09",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "L. Nicolas Gonzalez Castro, MD, PhD"
+    },
+    {
+      "nct": "NCT01487343",
+      "title": "Patient Factors Impacting Adherence to Oral Chemotherapy",
+      "start": "2011-11",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "Memorial Sloan Kettering Cancer Center"
+    },
+    {
+      "nct": "NCT01833143",
+      "title": "Bortezomib in KRAS-Mutant Non-Small Cell Lung Cancer in Never Smokers or Those With KRAS G12D",
+      "start": "2013-04-11",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "Memorial Sloan Kettering Cancer Center"
+    },
+    {
+      "nct": "NCT02461550",
+      "title": "Irreversible Electroporation Ablation for Colorectal Metastases to the Lung",
+      "start": "2015-05",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "Memorial Sloan Kettering Cancer Center"
+    },
+    {
+      "nct": "NCT02334735",
+      "title": "A Comparison of Matured Dendritic Cells and Montanide® in Study Subjects With High Risk of Melanoma Recurrence",
+      "start": "2015-07-01",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "Nina Bhardwaj"
+    },
+    {
+      "nct": "NCT02643498",
+      "title": "A Dose Escalation Trial of Stereotactic Body Radiotherapy (SBRT) After Induction Chemotherapy for Locally Advanced Pancreatic Cancer",
+      "start": "2015-12",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "Memorial Sloan Kettering Cancer Center"
+    },
+    {
+      "nct": "NCT03069378",
+      "title": "A Study of Talimogene Laherparepvec (T-VEC) in Combination With Pembrolizumab in Patients With Metastatic and/or Locally Advanced Sarcoma",
+      "start": "2017-03-03",
+      "start_type": "ACTUAL",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "sponsor": "Memorial Sloan Kettering Cancer Center"
+    },
+    {
+      "nct": "NCT05471284",
+      "title": "Recruitment Messages for Current Smokers Recently Diagnosed With Cancer",
+      "start": "2019-02-11",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "University of Oklahoma"
+    }
+  ],
+  "fda_510k_candidates": [],
+  "later_paper_candidates": [
+    {
+      "pmid": "36179277",
+      "pmcid": "PMC9649280",
+      "title": "Primary CNS Lymphoma: Progress With Dose-Intensive Consolidation.",
+      "first_publication_date": "2022-09-30",
+      "abstract_start": " The Oncology Grand Rounds series is designed to place original reports published in the  Journal  into clinical context. A case presentation is followed by a description of diagnostic and management challenges, a review of the relevant literature, and a summary of the authors' suggested management approaches. The goal of this series is to help readers better understand how to apply the results of key studies, includ"
+    },
+    {
+      "pmid": "38582845",
+      "pmcid": "PMC10999091",
+      "title": "Correlation between spleen density and prognostic outcomes in patients with colorectal cancer after curative resection.",
+      "first_publication_date": "2024-04-06",
+      "abstract_start": " Objective The objective of this study was to investigate the correlation between spleen density and the prognostic outcomes of patients who underwent curative resection for colorectal cancer (CRC). Methods The clinical data of patients who were diagnosed with CRC and underwent radical resection were retrospectively analyzed. Spleen density was determined using computed tomography. Analysis of spleen density in relat"
+    },
+    {
+      "pmid": "39532885",
+      "pmcid": "PMC11557593",
+      "title": "Shareable artificial intelligence to extract cancer outcomes from electronic health records for precision oncology research.",
+      "first_publication_date": "2024-11-12",
+      "abstract_start": "Databases that link molecular data to clinical outcomes can inform precision cancer research into novel prognostic and predictive biomarkers. However, outside of clinical trials, cancer outcomes are typically recorded only in text form within electronic health records (EHRs). Artificial intelligence (AI) models have been trained to extract outcomes from individual EHRs. However, patient privacy restrictions have hist"
+    },
+    {
+      "pmid": "41025063",
+      "pmcid": "PMC12476805",
+      "title": "Comprehensive linkage between molecular biology and imaging radiomics for thyroid nodules.",
+      "first_publication_date": "2025-09-01",
+      "abstract_start": "Thyroid nodules are common, with a prevalence of approximately 70% on thyroid ultrasonography; approximately 5% of these nodules are malignant. Distinguishing malignant and benign thyroid nodules is critical for clinical management. Clinicians can judiciously select patients for fine-needle aspiration, understand the cytology results and subsequent follow-up, and determine surveillance strategies for non-operated nod"
+    },
+    {
+      "pmid": "41341574",
+      "pmcid": "PMC12669103",
+      "title": "Reprogramming the tumor microenvironment to overcome immunotherapy resistance in pancreatic cancer.",
+      "first_publication_date": "2025-11-18",
+      "abstract_start": " Background Pancreatic ductal adenocarcinoma (PDAC) exhibits profound resistance to immunotherapy due to its highly immunosuppressive tumor microenvironment (TME). Objective This review aims to elucidate the key mechanisms of TME-mediated immune evasion in PDAC and explore therapeutic strategies to overcome these barriers. Methods A comprehensive analysis of recent studies was conducted, focusing on the cellular, str"
+    }
+  ]
+}
