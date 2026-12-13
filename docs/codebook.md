@@ -14,7 +14,7 @@ wins when two disagree."
 |---|---|
 | `D` | Dated: a public record states the date. Keep the precision the source gives (YYYY-MM-DD, YYYY-MM or YYYY). |
 | `u` | The event happened (a public record shows it), but no public record dates it. |
-| `–` | No public evidence that it happened. This is not proof that it did not happen. Record where you looked. |
+| `-` (hyphen) | No public evidence that it happened. This is not proof that it did not happen. Record where you looked. |
 
 Intervals exist only when both ends are `D`. Partial dates are used at their midpoint, with bounds that cover the whole
 month or year.
