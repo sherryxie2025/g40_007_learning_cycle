@@ -1,0 +1,75 @@
+{
+  "paper_id": "G40_090",
+  "title": "Effect of an Artificial Intelligence Decision Support Tool on Palliative Care Referral in",
+  "tool": "Mayo Clinic palliative care need prediction model (ML web service)",
+  "search_terms": [
+    "Mayo palliative care model",
+    "Palliative care prediction model",
+    "Palliative care need model"
+  ],
+  "pubmed_title_match": 1.0,
+  "pubmed": {
+    "pmid": "36842541",
+    "title": "Effect of an Artificial Intelligence Decision Support Tool on Palliative Care Referral in Hospitalized Patients: A Randomized Clinical Trial.",
+    "journal": "Journal of pain and symptom management",
+    "abstract": "CONTEXT: Palliative care services are commonly provided to hospitalized patients, but accurately predicting who needs them remains a challenge. OBJECTIVES: To assess the effectiveness on clinical outcomes of an artificial intelligence (AI)/machine learning (ML) decision support tool for predicting patient need for palliative care services in the hospital. METHODS: The study design was a pragmatic, cluster-randomized, stepped-wedge clinical trial in 12 nursing units at two hospitals over a 15-month period between August 19, 2019, and November 17, 2020. Eligible patients were randomly assigned to either a medical service consultation recommendation triggered by an AI/ML tool predicting the need for palliative care services or usual care. The primary outcome was palliative care consultation note. Secondary outcomes included: hospital readmissions, length of stay, transfer to intensive care and palliative care consultation note by unit. RESULTS: A total of 3183 patient hospitalizations were enrolled. Of eligible patients, A total of 2544 patients were randomized to the decision support tool (1212; 48%) and usual care (1332; 52%). Of these, 1717 patients (67%) were retained for analyses. Patients randomized to the intervention had a statistically significant higher incidence rate of palliative care consultation compared to the control group (IRR, 1.44 [95% CI, 1.11-1.92]). Exploratory evidence suggested that the decision support tool group reduced 60-day and 90-day hospital readmissions (OR, 0.75 [95% CI, 0.57, 0.97]) and (OR, 0.72 [95% CI, 0.55-0.93]) respectively. CONCLUSION: A decision support tool integrated into palliative care practice and leveraging AI/ML demonstrated an increased palliative care consultation rate among hospitalized patients and reductions in hospitalizations.",
+    "article_date_electronic": "2023-02-24",
+    "journal_issue_date": "2023-07",
+    "history": {
+      "received": "2022-12-16",
+      "revised": "2023-02-12",
+      "accepted": "2023-02-15",
+      "pubmed": "2023-02-27",
+      "entrez": "2023-02-26"
+    },
+    "doi": "10.1016/j.jpainsymman.2023.02.317",
+    "pmcid": null,
+    "databank_ids": [],
+    "crossref_online": null
+  },
+  "fulltext_note": "no PMCID",
+  "fulltext_snippets": [],
+  "registries": [
+    {
+      "nct": "NCT03976297",
+      "brief_title": "Artificial Intelligence/Machine Learning Modeling on Time to Palliative Care Review in an Inpatient Hospital Population",
+      "first_submitted": "2019-06-03",
+      "first_posted": "2019-06-06",
+      "start": "2019-08-19",
+      "start_type": "ACTUAL",
+      "primary_completion": "2020-11-18",
+      "primary_completion_type": "ACTUAL",
+      "completion": "2020-12-20",
+      "completion_type": "ACTUAL",
+      "overall_status": "COMPLETED",
+      "study_type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "intervention_model": "CROSSOVER",
+      "sponsor": "Mayo Clinic",
+      "interventions": [
+        "Control Tower"
+      ],
+      "description_snippets": [
+        "Investigators are testing whether machine learning prediction models integrated into a health care model will accurately identify participants who may benefit from a comprehensive review by a palliative care specialist, and decrease time to receiving a palliative care consult in an inpatient setting.",
+        "There has been a growing mismatch between clinical care and patient preferences particularly with regards to services near end-of-life.",
+        "In 2018 the Mayo Clinic developed a fully integrated information technology (IT) solution focusing on the identification of patients who may benefit from early palliative care review.",
+        "This algorithm was put into production as of December 2018 into a silent mode.",
+        "The algorithm along with other key patient indicators are integrated into a graphical user interface (GUI) which allows a human operator to review the algorithm predictions and subsequently record the operator's assessment.",
+        "The overall objective of this study is to assess the effectiveness and implementation of the Control Tower palliative care algorithm into hospital practice by creating a stepped wedge cluster randomized trial in 16 inpatient units.",
+        "In addition to testing clinical effectiveness study members will also collect data for process measures to assess the algorithm and healthcare performance after translation of the prediction algorithm from a research domain to a practice setting."
+      ],
+      "role": "listed for this paper"
+    }
+  ],
+  "followon_registry_candidates": [],
+  "fda_510k_candidates": [],
+  "later_paper_candidates": [
+    {
+      "pmid": "35017017",
+      "pmcid": "PMC8743276",
+      "title": "Palliative care in Hospitalized Middle-Aged and Older Adults With COVID-19.",
+      "first_publication_date": "2022-01-10",
+      "abstract_start": " Context As COVID-19 overwhelms health systems worldwide, palliative care strategies may ensure rational use of resources while safeguarding patient comfort and dignity. Objective To describe palliative care practices in hospitalized middle-aged and older adults in two of the largest COVID-19 treatment centers in Sao Paulo, Brazil. Methods Retrospective cohort. Eligible patients were those aged 50 years or older hosp"
+    }
+  ]
+}

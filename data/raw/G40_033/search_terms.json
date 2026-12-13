@@ -1,0 +1,13 @@
+{
+  "terms": [
+    "InSight",
+    "Dascena InSight",
+    "InSight sepsis"
+  ],
+  "model": "gpt-5.4-mini-2026-03-17",
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 526,
+    "output_tokens": 83
+  }
+}

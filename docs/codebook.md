@@ -1,66 +1,53 @@
-# Codebook — G40_007 learning cycle
+# Codebook — learning cycles of 29 US clinical AI deployments
 
-Version 1.0 · 2026-12-11. Changes after this version go in [amendments.md](amendments.md).
+Version 2.0, 2026-12-12 (locked with tag `pipeline-v1.0-locked`). The manual coders, the adjudicator and the pipeline all
+apply these rules. Changes are logged in `docs/amendments.md`.
 
-## 1. Status codes
+**Indicator set.** The indicators are the instructor's slide 7 set (T1–T4, C1, R1, S1), adopted unchanged. In the lecture
+recording the instructor said the indicators are supplied, so Deliverable 1 is credited. This codebook adds the dating
+rules that PDF p.9 asks for: "Write a dating rule for each of the six events: what counts as the date, and which source
+wins when two disagree."
+
+## 1. Status codes (slide 7)
 
 | Code | Meaning |
 |---|---|
-| `D` | Happened, and a public record gives a date (day, month or year precision). |
-| `u` | A public record shows it happened, but no record dates it. |
-| `-` | No public record shows it happened. |
+| `D` | Dated: a public record states the date. Keep the precision the source gives (YYYY-MM-DD, YYYY-MM or YYYY). |
+| `u` | The event happened (a public record shows it), but no public record dates it. |
+| `–` | No public evidence that it happened. This is not proof that it did not happen. Record where you looked. |
 
-**An interval exists only when both of its events are `D`.** An undated end gives a NULL interval plus a reason; it is never imputed.
+Intervals exist only when both ends are `D`. Partial dates are used at their midpoint, with bounds that cover the whole
+month or year.
 
-## 2. Events and dating rules
+## 2. Events: what counts as the date, and which source wins
 
-The source-precedence rule picks `candidate_rank = 1`. Other candidates stay in the log as uncertainty.
-
-| # | Event type | What counts as the date | Source precedence |
+| # | Event | What counts as the date | Source precedence (first available wins; others kept as candidates) |
 |---|---|---|---|
-| 1 | `develop_validate` | The date the tool's model was trained and validated, as stated in a public record about *this* tool. Papers about component algorithms (NLP, HOUSES index) do not count. | dated development/validation paper > statement in results paper or supplement > none (`u`) |
-| 2 | `review` | Date of the governance decision (IRB, FDA) that allowed the evaluation; `outcome` = approved / sent_back / denied. | date stated in paper > registry > none |
-| 3 | `deploy_start` | First day the tool was used on patients in the evaluation (trial period start). | paper-stated period start (day) > registry *actual* start date (month) > registry *estimated* start |
-| 4 | `evaluation_end` | Last day of the evaluation period. | paper-stated period end (day) > registry actual primary completion > registry actual study completion |
-| 5 | `disseminate` | First public availability of the primary results. | journal e-publication date > bibliographic-database first publication date > registry results-posting date. A print/collection *year* is not used: it can predate first availability, so it does not date dissemination. |
-| 6 | `reassess` | Earliest dated public record of a post-evaluation decision to revise, continue or retire the tool. `outcome` = revise / continue / retire (several may apply, `;`-separated), from keyword rules on the record's title and abstract (`REASSESS_RULES` in `src/extract.py`). Only records naming the tool count. | earliest dated record among: follow-on trial registration, redesign or implementation paper, governance paper |
-| aux | `register` | Trial registration date. | registry `studyFirstSubmitDate` > `studyFirstPostDate` |
+| 1 | Develop / validate | A stated time at which the deployed model was built or validated. The year of the training data, or the publication date of an earlier development paper, is **not** a development date. | (1) date stated in the paper or registry text; (2) otherwise `u` when an AI tool was deployed |
+| 2 | Review (with outcome: approved / sent back / denied) | The date of the governance, IRB/ethics or FDA decision that allowed this evaluation or deployment | (1) dated IRB/ethics/governance decision for this study; (2) FDA 510(k)/De Novo decision for this tool dated before evaluation start; (3) `u` if approval or exemption is mentioned without a date. Approval of a different study does not count. |
+| 3 | Deploy / evaluation start | First enrolment or go-live of the evaluated study period, including a control or baseline period that is part of the evaluation | (1) study period stated in the paper; (2) registry start date (ACTUAL); (3) `u` |
+| 4 | Evaluation end | Last enrolment or follow-up of the evaluated study period | (1) paper; (2) registry primary completion (ACTUAL); (3) `u` |
+| 5 | Disseminate | First online publication of the primary results paper | (1) PubMed electronic ArticleDate; (2) Crossref published-online; (3) PubMed Entrez date; (4) journal issue date. Earlier conference abstracts are recorded in notes, not used as the anchor. |
+| 6 | Reassess (kind: revise / continue / retire; plus scope) | The earliest dated public record **after** evaluation end of a decision to revise, continue or retire this tool | Start date of a follow-on study of the same tool, FDA decision on a new version, or a dated statement of continued use or withdrawal. A record showing continued use or later evaluation without a date gives `u`. Secondary analyses of the same trial data are not reassessment. |
 
-Date precision: a month-precision date `2016-08` becomes `date_lo = 2016-08-01`, `date_hi = 2016-08-31`, `date_point = 2016-08-16` (midpoint). A day-precision date has `lo = hi = point`.
+Auxiliary event `register` (needed for T4): ClinicalTrials.gov **First Submitted**; First Posted is kept as a variant.
 
-## 3. Indicators (locked; slide 7 definitions)
+## 3. Indicators (slide 7, unchanged)
 
-| Indicator | Definition | Query |
+| Indicator | Definition | Query (`queries/indicators.sql`) |
 |---|---|---|
-| T1 | `deploy_start − develop_validate` (days) | `queries/indicators.sql` `-- name: T1` |
-| **T2** | **`evaluation_end − deploy_start` (days). Evaluation start to evaluation end, per slide 7 and the instructor's note (`T2_eval_start_to_eval_end_d`).** | `-- name: T2` |
-| T3 | `disseminate − evaluation_end` (days) | `-- name: T3` |
-| T4 | Registration lag: **trial start minus registration date, both from the registry record** (slide 7). Positive means registered before the trial started (prospective registration). | `-- name: T4` |
-| C1 | Did the cycle close with a post-evaluation step? `yes` if a `reassess` event has status D or u, otherwise `unknown`. Reported together with the event's kind. | `-- name: C1` |
-| R1 | Evaluation design tier: RCT / stepped-wedge / pre-post / none, taken from the evaluation object's `design_tier`. | `-- name: R1` |
-| S1 | Tool still in use or revised after the evaluation? `yes` if a `reassess` event with outcome revise or continue is dated after `evaluation_end`; `no` if retire; otherwise `unknown`. | `-- name: S1` |
+| T1 | Develop/validate → deploy or evaluation start | event 3 − event 1 |
+| T2 | Evaluation start → evaluation end | event 4 − event 3 |
+| T3 | Evaluation end → dissemination | event 5 − event 4 |
+| T4 | Registration lag: registry trial start − registration date (positive = registered before start) | registry start − First Submitted, both from the registry record |
+| C1 | Did the cycle close with a post-evaluation step? | `yes` if event 6 is D or u (with its kind), else `unknown` |
+| R1 | Evaluation design tier | RCT / cluster RCT / stepped-wedge / pre-post or other non-randomised / none |
+| S1 | Tool still in use or revised after evaluation? | `yes` if event 6 is D or u with kind revise or continue; `no` if retire; else `unknown` |
 
-### Uncertainty reported for each interval
+## 4. Rules from the project (PDF p.18)
 
-1. **Point estimate**: from the rank-1 candidates at both ends (`date_point`).
-2. **Precision interval** `[lo, hi]`: from the rank-1 candidates, with `end.date_lo − start.date_hi` to `end.date_hi − start.date_lo`. Zero width when both ends have day precision.
-3. **Source-disagreement envelope**: the same calculation over *every* dated candidate. This shows how much the answer depends on the precedence rule.
-4. **Coder disagreement**: from the reference tab, the two reviewers' values (reported in `outputs/comparison.csv`).
-
-The analysis uses no probabilistic model. With one cycle there is no sampling distribution, so the bounds above are the honest statement of uncertainty.
-
-## 4. The auxiliary `register` event
-
-Registration is not one of the six core event types, but T4 needs its date. It is logged as an auxiliary event type on the evaluation object and goes on the extension queue for the Phase 5 sufficiency check.
-
-## 5. Comparison classes (step 4 of the project brief)
-
-Each difference between the computed cycle and the reference gets one class:
-
-| Class | Rule |
-|---|---|
-| `agree` | Same status, and dates or intervals within 30 days (categoricals equal). |
-| `definition` | The difference disappears when the other side's definition is applied (e.g. old T2, T4 sign or anchor). Not an error in either side's arithmetic. |
-| `computational_error` | Both sides have the event observable in public records, but one side's value cannot be reproduced from those records under any stated definition. |
-| `observability` | The event is not dated (u or -) in public records, so at least one side's value cannot be supported. |
-| `more_evidence` | The pipeline found a public record that the reference did not use. |
+- Public records only: no author contact and no institutional material.
+- No LLM in the manual pass.
+- Never edit the original corpus.
+- Record ambiguity rather than guess.
+- Extensions: an event that fits none of the six types goes to the extension queue with a one-line description. Do not force it into a type.

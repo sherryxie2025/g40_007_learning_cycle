@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "-",
+      "date": null,
+      "source": "PubMed abstract",
+      "basis": "No explicit build/validation date or prior validation statement in the bundle",
+      "quote": ""
+    },
+    "review": {
+      "status": "-",
+      "date": null,
+      "source": "PubMed abstract; registry NCT03008980",
+      "basis": "No IRB/ethics approval, exemption, or FDA authorization for this study is stated in the bundle",
+      "quote": "",
+      "outcome": null
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2014-05",
+      "source": "registry NCT03008980",
+      "basis": "trial start date",
+      "quote": "start 2014-05 (ACTUAL)"
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2015-01",
+      "source": "registry NCT03008980",
+      "basis": "primary completion date",
+      "quote": "primary completion 2015-01 (ACTUAL)"
+    },
+    "reassess": {
+      "status": "D",
+      "date": "2017-09-27",
+      "source": "registry NCT03015389",
+      "basis": "follow-on study start date after the evaluation ended",
+      "quote": "start 2017-09-27 (ACTUAL)",
+      "kind": "continue",
+      "scope": "product/vendor"
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "The paper reports a multicenter randomized trial, but the bundle does not state any development/validation date or any IRB/FDA approval. Reassess is based on the earliest dated follow-on registry record for the same tool after the trial ended."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 3967,
+    "output_tokens": 2088
+  }
+}

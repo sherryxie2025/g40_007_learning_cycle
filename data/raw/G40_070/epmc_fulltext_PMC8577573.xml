@@ -1,0 +1,913 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article article-type="research-article" xml:lang="en" dtd-version="1.4"><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">IEEE J Transl Eng Health Med</journal-id><journal-id journal-id-type="iso-abbrev">IEEE J Transl Eng Health Med</journal-id><journal-id journal-id-type="pmc-domain-id">2946</journal-id><journal-id journal-id-type="pmc-domain">jtehm</journal-id><journal-id journal-id-type="nlm-id">101623153</journal-id><journal-id journal-id-type="publisher-id">0063400</journal-id><journal-id journal-id-type="publisher-id">JTEHM</journal-id><journal-title-group><journal-title>IEEE Journal of Translational Engineering in Health and Medicine</journal-title></journal-title-group><issn pub-type="epub">2168-2372</issn><?publisher_abbrev ieee?><publisher><publisher-name>Institute of Electrical and Electronics Engineers</publisher-name></publisher></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC8577573</article-id><article-id pub-id-type="pmcid-ver">PMC8577573.1</article-id><article-id pub-id-type="pmcaid">8577573</article-id><article-id pub-id-type="pmcaiid">8577573</article-id><article-id pub-id-type="pmid">34765324</article-id><article-id pub-id-type="doi">10.1109/JTEHM.2021.3098173</article-id><article-id pub-id-type="publisher-id">2700513</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="heading"><subject>Article</subject></subj-group></article-categories><title-group><article-title>Using Wearables and Machine Learning to Enable Personalized Lifestyle Recommendations to Improve Blood Pressure</article-title></title-group><contrib-group><contrib id="contrib1" contrib-type="author" corresp="yes"><name-alternatives><name content-type="display" name-style="western"><surname>Chiang</surname><given-names initials="PH">Po-Han</given-names></name><name content-type="index" name-style="western"><surname>Chiang</surname><given-names initials="PH">Po-Han</given-names></name></name-alternatives><email>pochiang@ucsd.edu</email><xref ref-type="aff" rid="aff1">1</xref></contrib><contrib id="contrib2" contrib-type="author"><name-alternatives><name content-type="display" name-style="western"><surname>Wong</surname><given-names initials="M">Melissa</given-names></name><name content-type="index" name-style="western"><surname>Wong</surname><given-names initials="M">Melissa</given-names></name></name-alternatives><xref ref-type="aff" rid="aff2">2</xref><xref ref-type="aff" rid="aff3">3</xref></contrib><contrib id="contrib3" contrib-type="author"><name-alternatives><name content-type="display" name-style="western"><surname>Dey</surname><given-names initials="S">Sujit</given-names></name><name content-type="index" name-style="western"><surname>Dey</surname><given-names initials="S">Sujit</given-names></name></name-alternatives><xref ref-type="aff" rid="aff1">1</xref></contrib><author-comment><p>Corresponding Author: P.-H. Chiang</p></author-comment></contrib-group><aff id="aff1"><label>1</label>
+<institution-wrap><institution content-type="division">Mobile Systems Design Laboratory</institution><institution content-type="department">Department of Electrical and Computer Engineering</institution><institution content-type="institution">University of California at San Diego</institution><institution-id content-type="institution" institution-id-type="ringgold">8784</institution-id></institution-wrap>
+<city>La Jolla</city>
+<state>CA</state>
+<postal-code>92092</postal-code>
+<country>USA</country>
+</aff><aff id="aff2"><label>2</label>
+<institution-wrap><institution content-type="department">Department of Medicine</institution><institution content-type="institution">University of California at San Diego</institution><institution-id content-type="institution" institution-id-type="ringgold">8784</institution-id></institution-wrap>
+<city>La Jolla</city>
+<state>CA</state>
+<postal-code>92092</postal-code>
+<country>USA</country>
+</aff><aff id="aff3"><label>3</label>
+<institution-wrap><institution content-type="division">Primary Care Unit</institution><institution content-type="institution">UC San Diego Health</institution></institution-wrap>
+<city>San Diego</city>
+<state>CA</state>
+<postal-code>92103</postal-code>
+<country>USA</country>
+</aff><pub-date pub-type="collection" iso-8601-date="2021"><year>2021</year></pub-date><pub-date pub-type="epub" iso-8601-date="2021-07-19"><day>19</day><month>7</month><year>2021</year></pub-date><volume>9</volume><issue-id pub-id-type="pmc-issue-id">368097</issue-id><elocation-id>2700513</elocation-id><history><date date-type="received" iso-8601-date="2021-03-26"><day>26</day><month>3</month><year>2021</year></date><date date-type="rev-recd" iso-8601-date="2021-06-16"><day>16</day><month>6</month><year>2021</year></date><date date-type="accepted" iso-8601-date="2021-07-06"><day>06</day><month>7</month><year>2021</year></date><date date-type="currentversion" iso-8601-date="2021-07-27"><day>27</day><month>7</month><year>2021</year></date></history><pub-history><event event-type="pmc-release"><date><day>19</day><month>07</month><year>2021</year></date></event><event event-type="pmc-live"><date><day>10</day><month>11</month><year>2021</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2025-09-04 14:25:21.323"><day>04</day><month>09</month><year>2025</year></date></event></pub-history><permissions><copyright-year>2021</copyright-year><copyright-holder content-type="Author"/><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbylicense">https://creativecommons.org/licenses/by/4.0/</ali:license_ref><license-p>This work is licensed under a Creative Commons Attribution 4.0 License. For more information, see <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by/4.0/">https://creativecommons.org/licenses/by/4.0/</ext-link></license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="jtehm-chiang-3098173.pdf"><?pdf-name jtehm-chiang-3098173.pdf?><?pdf-size 2233072?><?pdf-md5 de91462a46453a66e121a51a2efd6840?><?pdf-image-server-status NEVER_LOAD?><?pdf-cloudpmc-urn urn:app:bb7c/8577573/de91462a4645/jtehm-chiang-3098173.pdf?></self-uri><self-uri content-type="xml">jtehm-chiang-3098173.xml</self-uri><self-uri content-type="print">jtehm-chiang-3098173.pdf</self-uri><self-uri content-type="online">jtehm-chiang-3098173.pdf</self-uri><abstract><p><italic toggle="yes">Background:</italic> Blood pressure (BP) is an essential indicator for human health and is known to be greatly influenced by lifestyle factors, like activity and sleep factors. However, the degree of impact of each lifestyle factor on BP is unknown and may vary between individuals. Our goal is to investigate the relationships between BP and lifestyle factors and provide personalized and precise recommendations to improve BP, as opposed to the current practice of general lifestyle recommendations. <italic toggle="yes">Method:</italic> Our proposed system consists of automated data collection using home BP monitors and wearable activity trackers and feature engineering techniques to address time-series data and enhance interpretability. We propose Random Forest with Shapley-Value-based Feature Selection to offer personalized BP modeling and top lifestyle factor identification, and subsequent generation of precise recommendations based on the top factors. <italic toggle="yes">Result:</italic> In collaboration with UC San Diego Health and Altman Clinical and Translational Research Institute, we performed a clinical study, applying our system to 25 patients with elevated BP or stage I hypertension for three consecutive months. Our study results validate our system’s ability to provide accurate personalized BP models and identify the top features which can vary greatly between individuals. We also validate the effectiveness of personalized recommendations in a randomized controlled experiment. After receiving recommendations, the subjects in the experimental group decreased their BPs by 3.8 and 2.3 for systolic and diastolic BP, compared to the decrease of 0.3 and 0.9 for the subjects without recommendations. <italic toggle="yes">Conclusion:</italic> The study demonstrates the potential of using wearables and machine learning to develop personalized models and precise lifestyle recommendations to improve BP.</p></abstract><kwd-group kwd-group-type="AuthorFree"><kwd>Blood pressure</kwd><kwd>hypertension</kwd><kwd>machine learning</kwd><kwd>personalized modeling</kwd><kwd>smart healthcare</kwd></kwd-group><counts><fig-count count="8"/><table-count count="7"/><equation-count count="69"/><ref-count count="49"/><page-count count="13"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY</meta-value></custom-meta></custom-meta-group></article-meta></front><body><p><bold><italic toggle="yes">Clinical and Translational Impact Statement–</italic></bold> Our research demonstrates prospects for reducing BP through precise lifestyle changes, either effectuated through personalized interventions by clinicians, or patients following an interactive lifestyle coach with precise recommendations. (Category: Early/Pre-Clinical Research)</p><sec id="sec1"><label>I.</label><title>Introduction</title><p>High blood pressure, or hypertension is one of the most prevalent chronic diseases in the world <xref rid="ref1" ref-type="bibr">[1]</xref>. Stepwise management of hypertension begins with modifying lifestyle factors (e.g., activity, sleep) which, alone, can be effective in controlling BP <xref rid="ref2" ref-type="bibr">[2]</xref>–<xref rid="ref3" ref-type="bibr"/><xref rid="ref4" ref-type="bibr"/><xref rid="ref5" ref-type="bibr">[5]</xref>. What remains lacking in the literature is the individual effect of these lifestyle factors on BP. Traditionally, these relationships have been investigated through large- scale Randomized Controlled Trials (RCTs). However, the aggregate insights derived from RCTs are not necessarily tailored for individuals. That is, the impact of specific lifestyle factors on BP may differ across individuals due to an individual’s unique genomic makeup. Secondly, the data in the RCTs are usually collected in healthcare settings or self-reported fashions. It is well-established that BP measurements obtained in healthcare settings are often unreliable <xref rid="ref6" ref-type="bibr">[6]</xref>, while self-reported data often falls short of accuracy and granularity.</p><p>In contrast, wearable activity trackers, or wearables, such as Apple Watch, Fitbit and Samsung Galaxy Watch, collect a great amount of lifestyle data in high granularity and continuity. As a result, a personalized model for BP and lifestyle factors can be built for each individual based on his/her data. To date, the potential of using wearables’ data for BP management has not been fully investigated due to the complex dependency between BP and lifestyle factors. In this study, we propose to use machine learning (ML) techniques to elucidate the complex relationships between BP and lifestyle factors at the level of the individual. Based on the continuous data collected from wearables of users, we aim to 1) build a predictive model of BP for individuals, which will give users a quick and reliable way to understand their health condition, and 2) utilize the above model to provide personalized and precise insight to users, as opposed to general lifestyle recommendations.</p><p>In our preliminary work <xref rid="ref7" ref-type="bibr">[7]</xref>, we used Fitbit Charge HR and Omron Evolv to collect lifestyle and BP data, respectively, of 8 volunteers. We then trained a Random Forest (RF) model <xref rid="ref8" ref-type="bibr">[8]</xref> to predict the 24-hour-ahead BP for each volunteer using lifestyle data. We proposed a stable and consistent feature selection technique, namely Random Forest with Feature Selection (RFFS), to enhance the prediction accuracy of RF. Moreover, we used the relative importance of the features generated by RFFS to identify the most important lifestyle factors for his/her BP. The most important lifestyle factors were shared with selected subjects. We observed that the above subjects changed their lifestyle factors according to the shared information and their BP decreased from its previous level. In <xref rid="ref9" ref-type="bibr">[9]</xref>, we proposed an online ML technique to prioritize training samples based on the performance of prediction. The proposed technique addressed the challenge of concept drifts and anomaly points due to sequential data collection.</p><p>However, there were three main limitations to be addressed: 1.) The dataset consisted of a series of BP and lifestyle factors data with mixed sampling frequency. Extra feature engineering and modeling for time series were necessary to fully utilize the potential of temporal dependency. 2) The selection of the feature in RFFS was based on how each feature improved the prediction accuracy of BP; however, it did not imply how each feature is affecting BP. 3.) The recommendation was only given to two subjects, and the duration of observation after the recommendation was only one week. The lack of a control group and short observation time made it challenging to reach a significant conclusion.</p><p>To tackle the above challenges, we extract new features from raw data collected by wearables and BP monitors. We aggregated the raw lifestyle data, which was mostly recorded every minute, into a summary of 1-hour, 24-hours, 48-hours and 72-hours before each BP reading and extracted features with the above non-overlapping and contiguous time windows. The improved granularity and representation of features extracted from wearables are not only improving the accuracy of BP prediction but also comprehendible for patients and physicians. Secondly, to capture the periodicity and the trend of previous BPs, we create new features based on Autoregressive Integrated Moving Average (ARIMA) model <xref rid="ref10" ref-type="bibr">[10]</xref> to better represent the BP time series. To deal with unevenly spaced BP readings, we propose to transform the original BP time series into an evenly spaced time series by resampling and interpolation. To explore the best feature selection method, we evaluate multiple popular methods, and we choose Shapley value <xref rid="ref11" ref-type="bibr">[11]</xref> based on its prediction performance and interpretability. Shapley value is a model-agnostic feature interpretation method derived from Game Theory. Given a set of feature values and a trained ML model, Shapley value can indicate how each feature contributes to the actual BP prediction from the mean prediction. We propose a feature selection method, namely RF with Shapley-Value-based Feature Selection (RFSV), which uses feature importance based on Shapley value to remove redundant and irrelevant features. Moreover, we use the top features selected by RFSV to provide the precise insight that may affect an individual’s BP.</p><p>To evaluate the effectiveness of the proposed techniques, we conducted a randomized controlled experiment with patients who have Elevated BP or Stage I hypertension and were not taking any antihypertensive medications. We collected BP and wearable data and trained the BP prediction model for each subject. Subjects were randomized to either receive personalized lifestyle recommendations based on their data (experimental group) or not receive lifestyle recommendations (control group). We compared and discussed the change of BP levels across the study period for both groups.</p><p>The rest of the paper is organized as follows. In <xref ref-type="sec" rid="sec2">Section II</xref>, we will investigate the related work of BP prediction technique and BP studies using lifestyle intervention. In <xref ref-type="sec" rid="sec3">Section III</xref>, we present the overall architecture of the BP prediction and recommendation system with the proposed RFSV. We then detail data collection and representation, ARIMA time series feature extraction and RFSV. In <xref ref-type="sec" rid="sec4">Section IV</xref>, the prediction performance of the proposed method is compared with other ML methods. Moreover, we will discuss the effectiveness of personalized lifestyle factors recommendations suggested by the proposed system. Finally, we conclude the paper in <xref ref-type="sec" rid="sec5">Section V</xref>.</p></sec><sec id="sec2"><label>II.</label><title>Related Work</title><p>The authors in <xref rid="ref13" ref-type="bibr">[13]</xref> predicted BP using demographic and contextual data (e.g., age, weight and smoking habit) with an artificial neural network (ANN). However, the prediction was based on a single BP measurement and did not consider the dynamics of BP. In <xref rid="ref14" ref-type="bibr">[14]</xref>–<xref rid="ref15" ref-type="bibr"/><xref rid="ref16" ref-type="bibr"/><xref rid="ref17" ref-type="bibr"/><xref rid="ref18" ref-type="bibr">[18]</xref>, PPG signals were used to predict short-term BP with ensemble trees models <xref rid="ref14" ref-type="bibr">[14]</xref>–<xref rid="ref15" ref-type="bibr"/><xref rid="ref16" ref-type="bibr">[16]</xref> and neural-network-based models <xref rid="ref17" ref-type="bibr">[17]</xref>, <xref rid="ref18" ref-type="bibr">[18]</xref>. However, PPG-based prediction is only applicable for a very short time horizon (~10 minutes), while our technique aims to predict BP in a longer time horizon, to provide actionable information to users. In <xref rid="ref19" ref-type="bibr">[19]</xref>, the 24-hour time series of BP and heart rate were trained with Extreme Learning Machine (ELM) to provide hourly BP prediction. However, the length of collected data in <xref rid="ref19" ref-type="bibr">[19]</xref> was only a single day, and the prediction performance was not compared with other ML methods. The authors in <xref rid="ref20" ref-type="bibr">[20]</xref> proposed to predict BP using Long Short-Term Memory (LSTM) models <xref rid="ref47" ref-type="bibr">[47]</xref> with additional contextual data (e.g., age, BMI and BP medication) layer. The data in <xref rid="ref20" ref-type="bibr">[20]</xref> was averaged every month, so the temporal relationship of data was not fully utilized due to lower temporal resolution and information loss in the averaging process. All the above studies did not use physical activity and sleep data, which were the most relevant lifestyle data related to BP that can be collected by current technology. During physical activity, heart rate and stroke volume increase to meet the metabolic requirements of the muscles, which result in expansion of arteries and force exerted against the artery changes, which is translated into BP <xref rid="ref21" ref-type="bibr">[21]</xref>. Although BP normally increases during physical activity, the inverse relationship between physical activity and BP has been shown in numerous observational studies and can be explained by the reduction of arterial stiffness through exercise <xref rid="ref22" ref-type="bibr">[22]</xref>. Secondly, inadequate sleep, including issues of quantity and efficiency, also has a significant negative impact on BP, possibly by higher hypothalamic-pituitary-adrenal axis activation <xref rid="ref23" ref-type="bibr">[23]</xref>. Besides activity and sleep factors, it has been known that dietary factors, like sodium intake, may also affect BP <xref rid="ref2" ref-type="bibr">[2]</xref>, <xref rid="ref24" ref-type="bibr">[24]</xref>. Traditional methods assess food (nutrition) intake with self-report measures, such as food frequency questionnaires (FFQs) and photo-assisted dietary assessments <xref rid="ref25" ref-type="bibr">[25]</xref>. However, the accuracy of dietary intake assessment remains a challenge. Moreover, no widely adopted technology can assess dietary intake automatically and accurately <xref rid="ref25" ref-type="bibr">[25]</xref>. Therefore, we focus on only physical activity and sleep factors in our study. Based on heart rate and steps collected by wearables, the authors in <xref rid="ref26" ref-type="bibr">[26]</xref> trained bidirectional LSTM models to diagnose various chronic diseases, including hypertension. However, the proposed methods focused on the diagnosis of hypertension and did not provide a numerical prediction of BP.</p><p>In addition to BP prediction, the other critical insight from BP analysis is how lifestyle factors such as physical activity and sleep affect an individual’s BP. Although the effectiveness of lifestyle interventions on BP management has been proven in many studies <xref rid="ref2" ref-type="bibr">[2]</xref>–<xref rid="ref3" ref-type="bibr"/><xref rid="ref4" ref-type="bibr"/><xref rid="ref5" ref-type="bibr">[5]</xref>, the insight on an individual level is absent. Long-term BP and the result of exercise treadmill stress tests were used for BP factor analysis in <xref rid="ref27" ref-type="bibr">[27]</xref>. The authors compared different interpretable ML techniques and concluded that those techniques could derive different insights on the model behavior. In <xref rid="ref28" ref-type="bibr">[28]</xref>, a mobile app was designed to deliver behavioral recommendations on diet and exercise to manage hypertension. The authors in <xref rid="ref28" ref-type="bibr">[28]</xref> collected biometric, demographic and engagement data from a mobile app, and they proposed ML models to predict participant completion of the intervention. The BP factors collected by the above studies were either from electronic health records or self-reported methods, so the accuracy and granularity of lifestyle factors were limited. In contrast, our method uses wearables to collect lifestyle data, which enhances the quality and granularity of the data. Therefore, our model can pinpoint the lifestyle factors responsible for an individual’s BP. Moreover, the conclusions of previous studies are only drawn from ML models without validating the effectiveness of the recommendations. In our study, we provide recommendations based on Shapley Value and conduct a randomized experiment to validate the effectiveness of recommendations.</p></sec><sec id="sec3"><label>III.</label><title>Method</title><p>In this section, we will first introduce the clinical study and data collection process. We will give an overview of the BP prediction and lifestyle recommendation system and discuss each step in more detail.</p><sec id="sec3a"><label>A.</label><title>Clinical Study Cohort and System Architecture</title><p>Our clinical study (protocol #181405) was reviewed and approved by UC San Diego Human Research Protections Program, which operates Institutional Review Boards (IRBs) at UC San Diego. The study was in collaboration with UC San Diego Health, with patient enrollment, onboarding and management conducted by the Altman Clinical &amp; Translational Research Institute at UC San Diego. Patients were screened for recruitment with UC San Diego Health System’s electronic health record. The selection criteria included subjects who were pre-hypertensive or with Stage I hypertension (SBP between 120-140/DBP under 90 per ACC/AHA 2017 guidelines <xref rid="ref12" ref-type="bibr">[12]</xref>) and who were not taking any antihypertensive medications. Subjects who had consented were provided a Samsung Galaxy Watch and an Omron Evolv wireless BP monitor to collect their lifestyle factors and BP data for 90 days. Of the 36 consented subjects, data of 11 subjects were excluded since they withdrew from the study or failed to collect data for at least half the study duration (45 days) in the study period. The characteristics of the included cohort are shown in <xref ref-type="table" rid="table1">Table 1</xref>. Data was collected remotely through the application programming interfaces (APIs) provided by Samsung and Omron, as shown in <xref rid="fig1" ref-type="fig">Fig. 1</xref>. The primary metrics used to measure BP are systolic and diastolic blood pressure (SBP and DBP), which are defined as the maximum and minimum BP, respectively, during a pulse.<table-wrap id="table1" position="float" orientation="portrait"><label>TABLE 1</label><caption><title>Cohort Statistics (n = 25)</title></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="chian.t1-3098173.jpg"><?image-name chian.t1-3098173.jpg?><?image-size 42863?><?image-md5 753af66e2ff50ac2cf7d5103d1979972?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 1146?><?image-original-width 2400?><?image-scaled-height 388?><?image-scaled-width 813?><?image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/753af66e2ff5/chian.t1-3098173.jpg?><?thumb-name chian.t1-3098173.gif?><?thumb-size 3598?><?thumb-md5 f41e644dafc2c1d6145d98b422a41831?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 79?><?thumb-scaled-width 166?><?thumb-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/f41e644dafc2/chian.t1-3098173.gif?></graphic><table frame="box" rules="all" cellpadding="5"><colgroup span="1"><col span="2"/></colgroup><thead><tr><th rowspan="1" colspan="1">Age (yrs +/-SD)</th><th rowspan="1" colspan="1">50.2+/- 14.3</th></tr></thead><tbody><tr><td rowspan="1" colspan="1">Male</td><td rowspan="1" colspan="1">16</td></tr><tr><td rowspan="1" colspan="1">Female</td><td rowspan="1" colspan="1">9</td></tr><tr><td rowspan="1" colspan="1">SBP (Mean +/- SD)</td><td rowspan="1" colspan="1">126.2+/- 8.3</td></tr><tr><td rowspan="1" colspan="1">DBP (Mean +/- SD)</td><td rowspan="1" colspan="1">78.5+/- 6.3</td></tr><tr><td rowspan="1" colspan="1">Average Resting Heart rate</td><td rowspan="1" colspan="1">69.6+/- 10.1</td></tr><tr><td rowspan="1" colspan="1">Peak Heart rate</td><td rowspan="1" colspan="1">92.9+/- 12.3</td></tr></tbody></table></alternatives></table-wrap>
+<fig id="fig1" orientation="portrait" position="float"><label>FIGURE 1.</label><caption><p>Block diagram of data storage and access.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="chian1-3098173.jpg"><?image-name chian1-3098173.jpg?><?image-size 58291?><?image-md5 719d1b8c77dfad8ac7e6a04dcca5c221?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 1377?><?image-original-width 2400?><?image-scaled-height 443?><?image-scaled-width 773?><?image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/719d1b8c77df/chian1-3098173.jpg?><?thumb-name chian1-3098173.gif?><?thumb-size 3800?><?thumb-md5 9319d4971b46a71d5db40963c848c071?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 139?><?thumb-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/9319d4971b46/chian1-3098173.gif?></graphic></fig></p><p>The objectives of our proposed system, shown in <xref rid="fig2" ref-type="fig">Fig. 2</xref>, are prediction of BP for an individual, identification of the most important features that impact the individual’s BP trend and providing personalized and precise recommendations on lifestyle factors that will positively impact his/her BP trend. To achieve the objectives, we train a ML model to predict the current BP level using one’s historical BP readings as well as activity, sleep and heart rate data collected from the Galaxy Watch. The raw data are then filtered, extracted and imputed as features. To better capture temporal information in BP time series, we extract time-series features of BP using ARIMA, as discussed in <xref rid="sec3c" ref-type="sec">Sec. III-C</xref>. The feature selection based on a pre-trained RF model and Shapley value is performed to remove redundant and/or irrelevant features in BP prediction. In addition to building a predictive model of BP, we will provide personalized lifestyle recommendations to our subjects by pointing out the most important factors affecting their BP based on Shapley value.
+<fig id="fig2" orientation="portrait" position="float"><label>FIGURE 2.</label><caption><p>System architecture of the proposed method.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="chian2-3098173.jpg"><?image-name chian2-3098173.jpg?><?image-size 359030?><?image-md5 26655fec0af86532147d89fd78c76d8d?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 257?><?image-original-width 854?><?image-scaled-height 1069?><?image-scaled-width 3554?><?image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/26655fec0af8/chian2-3098173.jpg?><?thumb-name chian2-3098173.gif?><?thumb-size 4228?><?thumb-md5 b62be89a14f3935211b19023f4270467?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 60?><?thumb-scaled-width 200?><?thumb-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/b62be89a14f3/chian2-3098173.gif?></graphic></fig></p></sec><sec id="sec3b"><label>B.</label><title>Data Characteristics and Features Extraction</title><p>The Galaxy Watch provides heart rate (HR), number of steps, walking/running speed, floors climbed, sleep duration and sleep stages of the user. Also, we discretize the activity data into different levels of active time (sedentary, lightly active, very active) based on subjects’ steps and heart rate every minute. Maximum HR (<inline-formula><tex-math id="M1"><?equation-image-name M1.gif?><?equation-image-status READY?><?equation-image-md5 30fd55a1d38ac3bbe93cca864321a76c?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/30fd55a1d38a/M1.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}${HR}^{max}$
+\end{document}</tex-math></inline-formula>) of each subject is calculated as <xref rid="ref29" ref-type="bibr">[29]</xref>:<disp-formula id="deqn1"><tex-math id="M2"><?equation-image-name M2.gif?><?equation-image-status READY?><?equation-image-md5 fd6afe347f3b286335dce0c5a190636a?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/fd6afe347f3b/M2.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}\begin{equation*}220-age.\tag{1}\end{equation*}
+\end{document}</tex-math></disp-formula></p><p>Three HR zones (zone 1, 2, and 3) are defined as <xref rid="ref27" ref-type="bibr">[27]</xref>:<disp-formula id="deqn2"><tex-math id="M3"><?equation-image-name M3.gif?><?equation-image-status READY?><?equation-image-md5 b1b52730711badf67a3d4f79625fdff6?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/b1b52730711b/M3.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}\begin{equation*} Z\ast {HR}^{max},\quad Z\in \left [{.5,.7,1 }\right].\tag{2}\end{equation*}
+\end{document}</tex-math></disp-formula></p><p>We define three active levels as follows: sedentary (steps &lt; 10 or HR in zone 1), lightly active (steps ≥10 and HR is in zone 2), and very active (steps ≥10 and HR in zone 3). Sleep data includes sleep duration, bedtime, wake-up time and sleep stages. Bedtime and wake-up time represent the time subjects go to sleep and wake up, respectively. Sleep stages include light sleep, REM sleep and deep sleep. We also define the average heart rate during sleep as slpHR.</p><p>Data from the Galaxy Watch is mostly recorded every minute while BP is measured by subjects twice per day, so the data consists of time series with different frequencies. Moreover, although the guideline for BP measurement in this study is to measure in the morning (8-10 am) and at night (7-9 pm), there are missing values, time deviations (e.g., measurement in the afternoon) and redundant values (e.g., two-morning measurements at 7 am and 9 am, respectively). Thirdly, most of the lifestyle factors such as sleep and activity, have a daily cycle. Based on the above observations, we extracted the lifestyle factors data as a summary of 24-hours, 48-hours and 72-hours before each BP reading and extracted features using the above non-overlapping and contiguous time windows. For example, for each pair of (SBP, DBP), the feature “steps_24” was defined as the total number of steps in the previous 24 hours before the measured BP and “step_48” was the average of the total daily steps in the previous 48 hours. Note that instead of summation, HR and walking/running speed were averaged over the previous 24/48/72 hours and MaxHR is the maximum HR over the previous 24/48/72 hours. Finally, “measure_time” denotes the time in a day when BP was measured. The statistics of the representative features over the previous 24 hours and the method of feature extraction are shown in <xref rid="fig3" ref-type="fig">Fig. 3</xref>. The original and derived features are summarized in <xref ref-type="table" rid="table2">Table 2</xref>.<table-wrap id="table2" position="float" orientation="portrait"><label>TABLE 2</label><caption><title>Features and Target Variables</title></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="chian.t2-3098173.jpg"><?image-name chian.t2-3098173.jpg?><?image-size 493950?><?image-md5 2e59450e66dbb6fb4b93284e113f895a?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 188?><?image-original-width 1000?><?image-scaled-height 783?><?image-scaled-width 4159?><?image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/2e59450e66db/chian.t2-3098173.jpg?><?thumb-name chian.t2-3098173.gif?><?thumb-size 5162?><?thumb-md5 858e5e4306cb0452cadaded47b304f6a?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 38?><?thumb-scaled-width 200?><?thumb-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/858e5e4306cb/chian.t2-3098173.gif?></graphic><table frame="box" rules="all" cellpadding="5"><colgroup span="1"><col span="3"/></colgroup><thead><tr><th rowspan="1" colspan="1">Target Variables</th><th rowspan="1" colspan="1">Original Features</th><th rowspan="1" colspan="1">Derived Features</th></tr></thead><tbody><tr><td rowspan="1" colspan="1">SBP, DBP</td><td rowspan="1" colspan="1">heart_rate_24, maxHR_24, steps_24, speed_24, floors_24, bed_time_24, up_time_24, sleep_duration_24 (sleep_24), light_sleep_24 (Lsleep_24), REM_24, deepsleep_24 (Dsleep_24), heart_rate_48, maxHR_48, steps_48, speed_48, floors_48, bed_time_48, up_time_48, sleep_duration48 (sleep_48), light_sleep_48 (Lsleep_48), REM48, deep_sleep48 (Dsleep_48), heart_rate_72, maxHR_72, steps_72, speed_72, floors_72, bed_time_72, up_time_72, sleepduration72 (sleep_72), light_sleep_72 (Lsleep_72), REM72, deep_sleep_72 (Dsleep_24), measure_time</td><td rowspan="1" colspan="1">SBP_arima, DBP_arima, sedentary_24, lightly_active_24, very_active_24, slpHR_24, sedentary_48, lightly_active_48, very_active_48, slpHR_48, sedentary_72, lightly_active_72, very_active_72, slpHR_72,</td></tr></tbody></table></alternatives></table-wrap>
+<fig id="fig3" orientation="portrait" position="float"><label>FIGURE 3.</label><caption><p>Left: Statistics of representative features. Right: Illustration of feature extraction.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="chian3ab-3098173.jpg"><?image-name chian3ab-3098173.jpg?><?image-size 831328?><?image-md5 1be5d9f07f7ea10b8ef231199352630b?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 383?><?image-original-width 856?><?image-scaled-height 1595?><?image-scaled-width 3566?><?image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/1be5d9f07f7e/chian3ab-3098173.jpg?><?thumb-name chian3ab-3098173.gif?><?thumb-size 4328?><?thumb-md5 fd9f5390238eb719100587360f6c368d?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 178?><?thumb-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/fd9f5390238e/chian3ab-3098173.gif?></graphic></fig></p></sec><sec id="sec3c"><label>C.</label><title>ARIMA Feature Extraction from BP Time Series</title><p>Time series prediction problems include a set of time-ordered observations <inline-formula><tex-math id="M4"><?equation-image-name M4.gif?><?equation-image-status READY?><?equation-image-md5 0d18a6bdf4ea05ba18d13a89d2c14949?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/0d18a6bdf4ea/M4.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$s_{j}=\left ({X_{j},y_{j} }\right),j=1,2\ldots J$
+\end{document}</tex-math></inline-formula> where <inline-formula><tex-math id="M5"><?equation-image-name M5.gif?><?equation-image-status READY?><?equation-image-md5 8a3e2dae3e4791d726e0deec0fe969b2?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/8a3e2dae3e47/M5.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$X_{j}$
+\end{document}</tex-math></inline-formula> are the values of features <inline-formula><tex-math id="M6"><?equation-image-name M6.gif?><?equation-image-status READY?><?equation-image-md5 59df33db49d19d0089610ea8f1704225?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/59df33db49d1/M6.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$X$
+\end{document}</tex-math></inline-formula> and <inline-formula><tex-math id="M7"><?equation-image-name M7.gif?><?equation-image-status READY?><?equation-image-md5 da3f885749290c2a2c15ce7162f4f3fc?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/da3f88574929/M7.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$y_{j}$
+\end{document}</tex-math></inline-formula> is the value of target <inline-formula><tex-math id="M8"><?equation-image-name M8.gif?><?equation-image-status READY?><?equation-image-md5 efcc4ad69ea70082650b0fe3e3d7b17e?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/efcc4ad69ea7/M8.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$y$
+\end{document}</tex-math></inline-formula> observed at time <inline-formula><tex-math id="M9"><?equation-image-name M9.gif?><?equation-image-status READY?><?equation-image-md5 c4ddf470d238cd5df4d08bba957356f6?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/c4ddf470d238/M9.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$j$
+\end{document}</tex-math></inline-formula>, and the task is defined as predicting the future values of <inline-formula><tex-math id="M10"><?equation-image-name M10.gif?><?equation-image-status READY?><?equation-image-md5 a09295135b078cccc7615adbb475b72b?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/a09295135b07/M10.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$y_{u}$
+\end{document}</tex-math></inline-formula> for time <inline-formula><tex-math id="M11"><?equation-image-name M11.gif?><?equation-image-status READY?><?equation-image-md5 1679c1cde7dd43699c08a32a9d687e29?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/1679c1cde7dd/M11.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$u&gt;j$
+\end{document}</tex-math></inline-formula> given <inline-formula><tex-math id="M12"><?equation-image-name M12.gif?><?equation-image-status READY?><?equation-image-md5 e0df215939a6fc73ba5df96af1a6731e?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/e0df215939a6/M12.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$s_{1}{,s}_{2}\ldots,s_{j}$
+\end{document}</tex-math></inline-formula>. In addition to using <inline-formula><tex-math id="M13"><?equation-image-name M13.gif?><?equation-image-status READY?><?equation-image-md5 59df33db49d19d0089610ea8f1704225?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/59df33db49d1/M13.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$X$
+\end{document}</tex-math></inline-formula> as features, time-series features can be extracted from <inline-formula><tex-math id="M14"><?equation-image-name M14.gif?><?equation-image-status READY?><?equation-image-md5 b26b4de9ddfdc0efde1d24a595e8cbdc?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/b26b4de9ddfd/M14.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$y_{1}{,y}_{2}\ldots,y_{j}$
+\end{document}</tex-math></inline-formula> to capture the temporal relationship of <inline-formula><tex-math id="M15"><?equation-image-name M15.gif?><?equation-image-status READY?><?equation-image-md5 efcc4ad69ea70082650b0fe3e3d7b17e?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/efcc4ad69ea7/M15.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$y$
+\end{document}</tex-math></inline-formula>. In this paper, we use ARIMA <xref rid="ref10" ref-type="bibr">[10]</xref> to capture the temporal pattern of BP series.</p><p>Three parameters <inline-formula><tex-math id="M16"><?equation-image-name M16.gif?><?equation-image-status READY?><?equation-image-md5 ffe6d35e54e9b7a96deaf8b38f4e8435?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/ffe6d35e54e9/M16.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$(p,d,q)$
+\end{document}</tex-math></inline-formula> are used to construct the ARIMA model, and <inline-formula><tex-math id="M17"><?equation-image-name M17.gif?><?equation-image-status READY?><?equation-image-md5 ffe6d35e54e9b7a96deaf8b38f4e8435?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/ffe6d35e54e9/M17.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$(p,d,q)$
+\end{document}</tex-math></inline-formula> stands for the order of the autoregressive model, the order of differencing, and the order of the moving average model, respectively, and the prediction <inline-formula><tex-math id="M18"><?equation-image-name M18.gif?><?equation-image-status READY?><?equation-image-md5 da3f885749290c2a2c15ce7162f4f3fc?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/da3f88574929/M18.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$y_{j}$
+\end{document}</tex-math></inline-formula> can be expressed by:<disp-formula id="deqn3"><tex-math id="M19"><?equation-image-name M19.gif?><?equation-image-status READY?><?equation-image-md5 1ec7ef41f2c14417252d80bddf669191?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/1ec7ef41f2c1/M19.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}\begin{align*}&amp;\hspace {-.5pc} {(1-S)}^{d}y_{j}=\delta +\alpha _{1}y_{j-1}+\alpha _{2}y_{j-2}+\ldots +\alpha _{p}y_{j-p}+\varepsilon _{1} \\&amp;\qquad\qquad\qquad\qquad-\beta _{1}\varepsilon _{j-1}-\beta _{2}\varepsilon _{j-2}-\ldots -\beta _{q}\varepsilon _{j-q}\tag{3}\end{align*}
+\end{document}</tex-math></disp-formula> where <inline-formula><tex-math id="M20"><?equation-image-name M20.gif?><?equation-image-status READY?><?equation-image-md5 81a375e774fff1c5cd2e6c11193ef4cd?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/81a375e774ff/M20.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$S$
+\end{document}</tex-math></inline-formula> stands for the backward shift operator for <inline-formula><tex-math id="M21"><?equation-image-name M21.gif?><?equation-image-status READY?><?equation-image-md5 6a1472ddf826d814911c7d0c0807cca1?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/6a1472ddf826/M21.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$S\left ({y_{j} }\right)=y_{j-1}$
+\end{document}</tex-math></inline-formula>, <inline-formula><tex-math id="M22"><?equation-image-name M22.gif?><?equation-image-status READY?><?equation-image-md5 549c4fa8ad3b18f3d686300640eaf1c4?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/549c4fa8ad3b/M22.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$\delta $
+\end{document}</tex-math></inline-formula> is the constant, <inline-formula><tex-math id="M23"><?equation-image-name M23.gif?><?equation-image-status READY?><?equation-image-md5 8b4d361dc9aa99277e5ecda1d969807e?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/8b4d361dc9aa/M23.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$\alpha _{1},\alpha _{2,}\ldots,\alpha _{p}$
+\end{document}</tex-math></inline-formula> are the autoregressive parameters, <inline-formula><tex-math id="M24"><?equation-image-name M24.gif?><?equation-image-status READY?><?equation-image-md5 f656a96b6af6ee1bfa7aa96b75c1facc?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/f656a96b6af6/M24.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$\varepsilon _{j}$
+\end{document}</tex-math></inline-formula> is the random error at time <inline-formula><tex-math id="M25"><?equation-image-name M25.gif?><?equation-image-status READY?><?equation-image-md5 391609a27f82f32ab01d56e0381b9eaa?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/391609a27f82/M25.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$t$
+\end{document}</tex-math></inline-formula> and <inline-formula><tex-math id="M26"><?equation-image-name M26.gif?><?equation-image-status READY?><?equation-image-md5 458159fd21da52fc5237c7c4051abe9a?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/458159fd21da/M26.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$\varepsilon _{j}\sim N(0,\sigma ^{2})$
+\end{document}</tex-math></inline-formula>, and <inline-formula><tex-math id="M27"><?equation-image-name M27.gif?><?equation-image-status READY?><?equation-image-md5 e89f6b930481262556f26e5c78fc90d6?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/e89f6b930481/M27.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$\beta _{1},\beta _{2},\ldots,\beta _{q}$
+\end{document}</tex-math></inline-formula> are the moving average parameters. To cope with seasonality, the authors in <xref rid="ref30" ref-type="bibr">[30]</xref> proposed Seasonal ARIMA (SARIMA). In SARIMA, additional seasonal AR and MA terms are used for prediction using values at times with lags that are multiples of pre-defined periods <inline-formula><tex-math id="M28"><?equation-image-name M28.gif?><?equation-image-status READY?><?equation-image-md5 2608698f928fc32d292702cb3d32b89f?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/2608698f928f/M28.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$T$
+\end{document}</tex-math></inline-formula> (the span of the seasonality). In this paper, we set <inline-formula><tex-math id="M29"><?equation-image-name M29.gif?><?equation-image-status READY?><?equation-image-md5 bcfca99f918b05c93ea2545aac8a2352?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/bcfca99f918b/M29.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$T=1$
+\end{document}</tex-math></inline-formula> days. To determine these three parameters <inline-formula><tex-math id="M30"><?equation-image-name M30.gif?><?equation-image-status READY?><?equation-image-md5 ffe6d35e54e9b7a96deaf8b38f4e8435?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/ffe6d35e54e9/M30.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$(p,d,q)$
+\end{document}</tex-math></inline-formula>, we run an exhaustive search to determine the best ARIMA model for each subjects’ BPs and the corresponding set of optimal parameters. After the model is developed, one-step forecasts from the ARIMA model are defined as additional features, namely SBP_arima and DBP_arima.</p><p>As described in the previous section, the BP series is not evenly spaced due to manual measurements. For example, a subject may measure his/her BP at 7 am, 3 pm and 9 pm on one day while measuring his/her BP only at 6 pm on another day. However, ARIMA can only model evenly spaced time series. To address this issue, we transform the BP data into evenly spaced observations by resampling and linearly interpolating the closest two BP readings before and after each resample point. Note that the resampled BP series is not the actual BP measurement and is used only to generate ARIMA features.</p></sec><sec id="sec3d"><label>D.</label><title>Predictive Modeling Using Random Forest (RF)</title><p>To select the best ML methods for our task, we evaluate popular machine learning techniques, including Random Forest, Support Vector Machine <xref rid="ref45" ref-type="bibr">[45]</xref>, Gradient Boosting Decision Trees <xref rid="ref46" ref-type="bibr">[46]</xref>, LSTM <xref rid="ref47" ref-type="bibr">[47]</xref>, and ARIMA <xref rid="ref10" ref-type="bibr">[10]</xref>. Although neural network-based approaches outperform in unstructured data like image and language, tree-based ensemble ML models constantly have the best performance in structured data where data is essentially in tabular form <xref rid="ref31" ref-type="bibr">[31]</xref>. Moreover, neural networks are highly prone to overfitting when the underlying data sizes are small and no domain-specific insight can be used to design the architecture of the underlying neural network <xref rid="ref32" ref-type="bibr">[32]</xref>. In this study, the number of BP samples for each subject is less than 180 (subjects are requested to measure their BP twice per day for 90 days) and the data is structured for interpretation purposes, which is best suited for tree-based ensemble ML models. Among the ML models, we find that RF gives the best performance through the evaluation in <xref rid="sec4" ref-type="sec">Sec. IV-B</xref> (<xref ref-type="table" rid="table3">Table 3</xref>). Therefore, RF is used to model BP and lifestyle factors in this study.<table-wrap id="table3" position="float" orientation="portrait"><label>TABLE 3</label><caption><title>Prediction Error of RFSV and Related Models</title></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="chian.t3-3098173.jpg"><?image-name chian.t3-3098173.jpg?><?image-size 241506?><?image-md5 ac0553cb061f4792c2cb128d73a2a8d5?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 155?><?image-original-width 900?><?image-scaled-height 647?><?image-scaled-width 3745?><?image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/ac0553cb061f/chian.t3-3098173.jpg?><?thumb-name chian.t3-3098173.gif?><?thumb-size 3386?><?thumb-md5 5caac169fe7c5f11ed0a423f3f268fd9?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 35?><?thumb-scaled-width 200?><?thumb-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/5caac169fe7c/chian.t3-3098173.gif?></graphic><table frame="box" rules="all" cellpadding="5"><colgroup span="1"><col span="9"/></colgroup><thead><tr><th rowspan="1" colspan="1"/><th colspan="4" rowspan="1">SBP</th><th colspan="4" rowspan="1">DBP</th></tr><tr><th rowspan="1" colspan="1"/><th rowspan="1" colspan="1">MAE</th><th rowspan="1" colspan="1">RMSE</th><th rowspan="1" colspan="1">MAPE (%)</th><th rowspan="1" colspan="1">R<sup>2</sup></th><th rowspan="1" colspan="1">MAE</th><th rowspan="1" colspan="1">RMSE</th><th rowspan="1" colspan="1">MAPE (%)</th><th rowspan="1" colspan="1">R<sup>2</sup></th></tr></thead><tbody><tr><td rowspan="1" colspan="1">SimpleMean</td><td rowspan="1" colspan="1">6.87</td><td rowspan="1" colspan="1">10.32</td><td rowspan="1" colspan="1">5.46</td><td rowspan="1" colspan="1">0.29</td><td rowspan="1" colspan="1">4.70</td><td rowspan="1" colspan="1">7.86</td><td rowspan="1" colspan="1">5.99</td><td rowspan="1" colspan="1">0.27</td></tr><tr><td rowspan="1" colspan="1">SVM</td><td rowspan="1" colspan="1">6.15</td><td rowspan="1" colspan="1">9.67</td><td rowspan="1" colspan="1">4.87</td><td rowspan="1" colspan="1">0.46</td><td rowspan="1" colspan="1">4.26</td><td rowspan="1" colspan="1">7.21</td><td rowspan="1" colspan="1">5.40</td><td rowspan="1" colspan="1">0.44</td></tr><tr><td rowspan="1" colspan="1">GBDT</td><td rowspan="1" colspan="1">6.03</td><td rowspan="1" colspan="1">9.64</td><td rowspan="1" colspan="1">4.71</td><td rowspan="1" colspan="1">0.46</td><td rowspan="1" colspan="1">4.11</td><td rowspan="1" colspan="1">7.01</td><td rowspan="1" colspan="1">5.22</td><td rowspan="1" colspan="1">0.45</td></tr><tr><td rowspan="1" colspan="1">LSTM</td><td rowspan="1" colspan="1">8.21</td><td rowspan="1" colspan="1">13.10</td><td rowspan="1" colspan="1">6.64</td><td rowspan="1" colspan="1">0.21</td><td rowspan="1" colspan="1">6.01</td><td rowspan="1" colspan="1">10.23</td><td rowspan="1" colspan="1">7.54</td><td rowspan="1" colspan="1">0.19</td></tr><tr><td rowspan="1" colspan="1">ARIMA</td><td rowspan="1" colspan="1">5.94</td><td rowspan="1" colspan="1">9.98</td><td rowspan="1" colspan="1">4.70</td><td rowspan="1" colspan="1">0.41</td><td rowspan="1" colspan="1">4.05</td><td rowspan="1" colspan="1">6.68</td><td rowspan="1" colspan="1">5.24</td><td rowspan="1" colspan="1">0.47</td></tr><tr><td rowspan="1" colspan="1">RFSV</td><td rowspan="1" colspan="1">5.34</td><td rowspan="1" colspan="1">8.24</td><td rowspan="1" colspan="1">4.19</td><td rowspan="1" colspan="1">0.51</td><td rowspan="1" colspan="1">3.80</td><td rowspan="1" colspan="1">6.05</td><td rowspan="1" colspan="1">4.83</td><td rowspan="1" colspan="1">0.52</td></tr></tbody></table></alternatives></table-wrap></p><p>RF is an ensemble predictor of several decision tree predictors. We will first introduce the decision tree and its application in ML tasks, Classification and Regression Tree (CART) model. CART <xref rid="ref33" ref-type="bibr">[33]</xref> is a non-parametric method used to build decision tree predictors in ML problems. CART arranges a sequence of questions (decision rules) based on input features into a tree-lie structure. A decision tree consists of two types of nodes: 1) internal nodes, which split the samples into two sub-trees or leaf nodes based on decision rules. Each internal node is labeled with a single input feature and a corresponding split threshold of that feature. 2) leaf nodes, where no more split is performed. In regression tasks, the target variable is continuous, so the prediction of the target variable is the average of all training samples at that node. In the training phase, the topmost internal node (root node) contains all training samples. At each internal node, the feature and its split threshold are selected to minimize the mean squared error of the prediction. In the prediction phase, the new sample moves down from the root node to one of the leaf nodes according to the splitting criteria along its path. The predicted value is then the average training sample at that leaf node.</p><p>RF is an enhanced approach by aggregating a collection of decision trees to reduce overfitting of the data and the resulting high variance of the prediction <xref rid="ref8" ref-type="bibr">[8]</xref>. Compared with CARTs, RF introduces two major enhancements: bootstrap aggregation (bagging) and feature bagging. RF produces bootstrap datasets that are randomly and independently drawn with replacement from the training dataset. Each bootstrap dataset with the same size as the original training set is used to train a decision tree. Bootstrap aggregation in RF averages the prediction of decision trees trained with bootstrap samples, which greatly reduces the variance of prediction from a single decision tree. Moreover, since individual trees generated in the bagging process are identically distributed, the expected prediction of RF is the same as the expected prediction of individual trees. As a result, RF has a lower variance than individual trees, while its bias remains the same <xref rid="ref34" ref-type="bibr">[34]</xref>. In addition to bootstrap aggregation, RF further reduces the correlation between its member decision trees by introducing feature bagging, which randomly selects a subset of features when constructing each tree.</p></sec><sec id="sec3e"><label>E.</label><title>Feature Importance with Shapley Value</title><p>Although RF performs well on classification and regression tasks, high-dimensional data will degrade the performance, especially when the number of samples is relatively small. There may be redundant features, which provide no more information than the currently selected features, or irrelevant features, which may introduce noise instead of any useful information.</p><p>Feature selection techniques improve the prediction accuracy and reliability by removing irrelevant or redundant features across the datasets. In our study, the candidate feature selection method should not only improve the prediction performance but also measure the relevance between BP and the features. With the relevant information, the most relevant (important) feature can be used for personalized and precise recommendations. Based on the above objectives, we choose four representative feature selection methods, namely, Pearson Correlation-based Feature Selection <xref rid="ref35" ref-type="bibr">[35]</xref>, Information Gain-based Feature Selection <xref rid="ref36" ref-type="bibr">[36]</xref>, Random Forest Feature Importance (mean decrease impurity) <xref rid="ref37" ref-type="bibr">[37]</xref>, and Shapley Value Feature Importance <xref rid="ref38" ref-type="bibr">[38]</xref>, <xref rid="ref39" ref-type="bibr">[39]</xref>. All four methods provide a numerical importance or relevance measure for each feature, which can be used to select the features for ML tasks and provide recommendations based on the importance score. Based on the empirical evaluation of prediction accuracy, which is detailed in <xref rid="sec4" ref-type="sec">Sec. IV</xref>, we select Shapley Value Feature Importance to select the features.</p><p>Shapley value, derived from Game Theory, assumes that each feature in a data sample is a ‘player’ in a game, and the prediction is the payout <xref rid="ref11" ref-type="bibr">[11]</xref>. The Shapley value aims to distribute the payout among the features based on their contribution. To calculate feature importance for each feature <inline-formula><tex-math id="M31"><?equation-image-name M31.gif?><?equation-image-status READY?><?equation-image-md5 c22388ac7bc5ce99e904c001bc8974f3?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/c22388ac7bc5/M31.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$x_{k},k=1,2\ldots K$
+\end{document}</tex-math></inline-formula>, based on Shapley value, the model is evaluated over all possible feature value combinations with and without <inline-formula><tex-math id="M32"><?equation-image-name M32.gif?><?equation-image-status READY?><?equation-image-md5 44fe0369eee0d55dd444db67c7e96057?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/44fe0369eee0/M32.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$x_{k}$
+\end{document}</tex-math></inline-formula>. The Shapley value is calculated by <xref rid="ref40" ref-type="bibr">[40]</xref>:<disp-formula id="deqn4"><tex-math id="M33"><?equation-image-name M33.gif?><?equation-image-status READY?><?equation-image-md5 ef98a6e8df869a338485017e949fcf9d?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/ef98a6e8df86/M33.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}\begin{equation*} \phi _{k}=\sum \nolimits _{S\subseteq X\mathrm {\backslash \{}x_{k}\}} \frac {\left |{ S }\right |\mathrm {!}\left ({p-\left |{ S }\right |-1 }\right)\mathrm {!}}{p\mathrm {!}} (f(S\cup x_{k}\mathrm {)-}f(S\mathrm {)) }\tag{4}\end{equation*}
+\end{document}</tex-math></disp-formula> where <inline-formula><tex-math id="M34"><?equation-image-name M34.gif?><?equation-image-status READY?><?equation-image-md5 81a375e774fff1c5cd2e6c11193ef4cd?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/81a375e774ff/M34.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$S$
+\end{document}</tex-math></inline-formula> represents all possible feature sets <inline-formula><tex-math id="M35"><?equation-image-name M35.gif?><?equation-image-status READY?><?equation-image-md5 7572e02044629c9d34cf43792744067f?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/7572e0204462/M35.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$S\subseteq X\backslash \{x_{k}\}$
+\end{document}</tex-math></inline-formula> and <inline-formula><tex-math id="M36"><?equation-image-name M36.gif?><?equation-image-status READY?><?equation-image-md5 59df33db49d19d0089610ea8f1704225?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/59df33db49d1/M36.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$X$
+\end{document}</tex-math></inline-formula> is the set of all features. <inline-formula><tex-math id="M37"><?equation-image-name M37.gif?><?equation-image-status READY?><?equation-image-md5 3a27c7db809da75f694b6f06e67cd087?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/3a27c7db809d/M37.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$p$
+\end{document}</tex-math></inline-formula> is the number of the features in <inline-formula><tex-math id="M38"><?equation-image-name M38.gif?><?equation-image-status READY?><?equation-image-md5 59df33db49d19d0089610ea8f1704225?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/59df33db49d1/M38.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$X$
+\end{document}</tex-math></inline-formula> and <inline-formula><tex-math id="M39"><?equation-image-name M39.gif?><?equation-image-status READY?><?equation-image-md5 c07630418545cbd75bb4f01af1046fae?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/c07630418545/M39.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$\left |{ S }\right |$
+\end{document}</tex-math></inline-formula> is the number of features in <inline-formula><tex-math id="M40"><?equation-image-name M40.gif?><?equation-image-status READY?><?equation-image-md5 81a375e774fff1c5cd2e6c11193ef4cd?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/81a375e774ff/M40.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$S$
+\end{document}</tex-math></inline-formula>. <inline-formula><tex-math id="M41"><?equation-image-name M41.gif?><?equation-image-status READY?><?equation-image-md5 c8426a96bd1d5f0aecdcd8f80d9518e5?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/c8426a96bd1d/M41.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$f(S\cup \{x_{k}\})-f(S)$
+\end{document}</tex-math></inline-formula> is calculated by the marginalized prediction using the model trained with feature set <inline-formula><tex-math id="M42"><?equation-image-name M42.gif?><?equation-image-status READY?><?equation-image-md5 aa7ceda8c187bbdca2db00ce828b3ddf?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/aa7ceda8c187/M42.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$S\cup \{x_{k}\}$
+\end{document}</tex-math></inline-formula> minus the prediction using model trained with feature <inline-formula><tex-math id="M43"><?equation-image-name M43.gif?><?equation-image-status READY?><?equation-image-md5 81a375e774fff1c5cd2e6c11193ef4cd?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/81a375e774ff/M43.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$S$
+\end{document}</tex-math></inline-formula>.</p><p>The complexity to compute the exact form of <inline-formula><tex-math id="M44"><?equation-image-name M44.gif?><?equation-image-status READY?><?equation-image-md5 33d6985ebb31d3c9b6a13898977bf2d3?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/33d6985ebb31/M44.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$\phi _{k}$
+\end{document}</tex-math></inline-formula> is prohibitively high since the number of possible sets <inline-formula><tex-math id="M45"><?equation-image-name M45.gif?><?equation-image-status READY?><?equation-image-md5 81a375e774fff1c5cd2e6c11193ef4cd?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/81a375e774ff/M45.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$S$
+\end{document}</tex-math></inline-formula> in <xref rid="deqn4" ref-type="disp-formula">(4)</xref> is <inline-formula><tex-math id="M46"><?equation-image-name M46.gif?><?equation-image-status READY?><?equation-image-md5 5bb218e4631fe482dd37e7be90a8517c?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/5bb218e4631f/M46.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$2^{n}$
+\end{document}</tex-math></inline-formula> where <inline-formula><tex-math id="M47"><?equation-image-name M47.gif?><?equation-image-status READY?><?equation-image-md5 8c6f618fcae152441eaf85c2e6525e54?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/8c6f618fcae1/M47.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$n$
+\end{document}</tex-math></inline-formula> is the number of features. In <xref rid="ref41" ref-type="bibr">[41]</xref>, the authors propose Tree Shapley Additive exPlanation (SHAP) algorithm to approximate Shapley value in polynomial time for tree-based ML models. This algorithm has been used in this work to calculate the feature importance. By averaging the absolute value of all Shapley values across all training samples, we can get the average contribution of a feature to the prediction of our pre-trained model. We define the feature importance vector for the <inline-formula><tex-math id="M48"><?equation-image-name M48.gif?><?equation-image-status READY?><?equation-image-md5 fec6fd29f3c154718f9a269e3a9cfb7b?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/fec6fd29f3c1/M48.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$j^{th}$
+\end{document}</tex-math></inline-formula> sample as <inline-formula><tex-math id="M49"><?equation-image-name M49.gif?><?equation-image-status READY?><?equation-image-md5 a27bbae4c73d30af5f0a67b41faa80de?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/a27bbae4c73d/M49.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$I_{Xy}(j) = [\phi _{1},\phi _{2}\ldots,\phi _{k}]$
+\end{document}</tex-math></inline-formula> where <inline-formula><tex-math id="M50"><?equation-image-name M50.gif?><?equation-image-status READY?><?equation-image-md5 f65c94472032c96d48ec4b1897c87bd2?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/f65c94472032/M50.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$j =1,2\ldots J,k=1,2\ldots K$
+\end{document}</tex-math></inline-formula>. The average feature importance can then be calculated by <disp-formula id="deqn5"><tex-math id="M51"><?equation-image-name M51.gif?><?equation-image-status READY?><?equation-image-md5 59fded83187c1fe52b2aae171e52ac08?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/59fded83187c/M51.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}\begin{equation*} \bar {I}_{Xy}=\frac {\sum \nolimits _{j=1}^{J} {\left |{ I_{Xy}(j) }\right |} }{J}.\tag{5}\end{equation*}
+\end{document}</tex-math></disp-formula></p></sec><sec id="sec3f"><label>F.</label><title>RF with Shapley-Value Based Feature Selection (RFSV) and Personalized Recommendations</title><p>To select the best features for BP prediction, we first train a RF model using all features of training samples and calculate the feature importance <inline-formula><tex-math id="M52"><?equation-image-name M52.gif?><?equation-image-status READY?><?equation-image-md5 70f3a6f55ada6a7b8a9806636866ff4a?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/70f3a6f55ada/M52.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$\bar {I}_{Xy}$
+\end{document}</tex-math></inline-formula> for all features. Based on <inline-formula><tex-math id="M53"><?equation-image-name M53.gif?><?equation-image-status READY?><?equation-image-md5 70f3a6f55ada6a7b8a9806636866ff4a?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/70f3a6f55ada/M53.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$\bar {I}_{Xy}$
+\end{document}</tex-math></inline-formula>, we select a subset of features with higher feature importance. To decide the selection ratio of total features, we compare the performance between different ratios. <xref rid="fig4" ref-type="fig">Fig. 4</xref> shows the BP prediction performance, measured by mean absolute error (MAE) of the final RF models trained with features under different selection ratios. We can observe that the ratio of 0.5 performs the best in terms of MAE. Based on the empirical results, we select 0.5 as the ratio of feature selection. The resulting BP prediction model is the RF model re-trained with only the selected features based on <inline-formula><tex-math id="M54"><?equation-image-name M54.gif?><?equation-image-status READY?><?equation-image-md5 70f3a6f55ada6a7b8a9806636866ff4a?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/70f3a6f55ada/M54.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$\bar {I}_{Xy}$
+\end{document}</tex-math></inline-formula>.
+<fig id="fig4" orientation="portrait" position="float"><label>FIGURE 4.</label><caption><p>Prediction error with different ratios of selected features.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="chian4-3098173.jpg"><?image-name chian4-3098173.jpg?><?image-size 62046?><?image-md5 79791cb92fa1238b7db35d3d6f41e5c3?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 1506?><?image-original-width 2400?><?image-scaled-height 492?><?image-scaled-width 784?><?image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/79791cb92fa1/chian4-3098173.jpg?><?thumb-name chian4-3098173.gif?><?thumb-size 3647?><?thumb-md5 f26de9069c463fb289b9666e3cf06773?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 127?><?thumb-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/f26de9069c46/chian4-3098173.gif?></graphic></fig></p><p>In addition to prediction performance, Shapley value suggests how each feature contributes to the deviation of BP prediction from the average BP prediction among the dataset. Therefore, we select the top three lifestyle factors with the highestShapley importance for each person as his/her personalized and precise recommendation. Note that in the recommendation, we exclude measure_time, heart rate and BP time-series features derived in <xref rid="sec3" ref-type="sec">Sec. III-B</xref>, even if they are selected as the top factors. The rationale is that those factors are not actionable for subjects although they might contribute to BP prediction.</p></sec></sec><sec id="sec4"><label>IV.</label><title>Results and Discussion</title><p>In this section, we will first discuss the experiment settings. We will present the results obtained by using the proposed RFSV and compare the results with existing ML models. Secondly, we will validate the effectiveness of personalized and precise recommendations of lifestyle factors generated by our BP model using RFSV.</p><sec id="sec4a"><label>A.</label><title>Experiment Setting</title><p>Of the 25 subjects, we sorted out the 13 subjects to train and evaluate the BP-lifestyle model based on the quality, length, and availability of their data. Each person’s model is trained with only his/her data. The other 12 subjects had sufficient BP data but less than 45 effective days of continuous lifestyle data. However, their BP data was included in <xref rid="sec4c" ref-type="sec">Sec. IV-C</xref> as in the control group to evaluate the effectiveness of personalized recommendation. We implement and evaluate our proposed methods in the Python environment. We also use the Tree SHAP <xref rid="ref41" ref-type="bibr">[41]</xref>, Scikit-learn library <xref rid="ref42" ref-type="bibr">[42]</xref>, Keras <xref rid="ref43" ref-type="bibr">[43]</xref> and Auto. Arima <xref rid="ref44" ref-type="bibr">[44]</xref> to implement RFSV and other ML models. MAE, root mean square error (RMSE), mean absolute percentage error (MAPE) and Coefficient of determination (<inline-formula><tex-math id="M55"><?equation-image-name M55.gif?><?equation-image-status READY?><?equation-image-md5 97ad5a66b6d3ee88b3552861ad97594f?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/97ad5a66b6d3/M55.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$R^{2}$
+\end{document}</tex-math></inline-formula>) are calculated and used as our evaluation metrics. Their definitions are as follows:<disp-formula id="deqn6-deqn9"><tex-math id="M56"><?equation-image-name M56.gif?><?equation-image-status READY?><?equation-image-md5 d4158acec2e18eed516c4fc6422b168a?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/d4158acec2e1/M56.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}\begin{align*} MAE=&amp;\frac {\sum \nolimits _{i=1}^{n} \left |{ \widehat {BP}^{i}-{BP}^{i} }\right | }{n} \tag{6}\\ RMSE=&amp;\sqrt {\frac {\sum \nolimits _{i=1}^{n} \left ({\widehat {BP}^{i}-{BP}^{i} }\right)^{2}}{n}} \tag{7}\\ MAPE=&amp;\frac {nMAE}{\sum \nolimits _{i=1}^{n} \left |{ {BP}^{i} }\right | }\times 100\% \tag{8}\\ R^{2}=&amp;1-\frac {\sum \nolimits _{i=1}^{n} \left ({\widehat {BP}^{i}-\widehat {BP}^{i} }\right)^{2}}{\sum \nolimits _{i=1}^{n} \left ({{BP}^{i}-\widehat {BP}^{i} }\right)^{2} }\tag{9}\end{align*}
+\end{document}</tex-math></disp-formula> where <inline-formula><tex-math id="M57"><?equation-image-name M57.gif?><?equation-image-status READY?><?equation-image-md5 95b780e1c826d4d59a7cf3eb23c43767?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/95b780e1c826/M57.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$\widehat {BP}^{i}$
+\end{document}</tex-math></inline-formula> is the <inline-formula><tex-math id="M58"><?equation-image-name M58.gif?><?equation-image-status READY?><?equation-image-md5 a086866e21601ad74805d6570a71c210?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/a086866e2160/M58.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$i$
+\end{document}</tex-math></inline-formula>th prediction of BP made by trained models and <inline-formula><tex-math id="M59"><?equation-image-name M59.gif?><?equation-image-status READY?><?equation-image-md5 d81aa3a06d9769e5c7eb30cb4cbc75fc?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/d81aa3a06d97/M59.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}${BP}^{i}$
+\end{document}</tex-math></inline-formula> is the actual value of the <inline-formula><tex-math id="M60"><?equation-image-name M60.gif?><?equation-image-status READY?><?equation-image-md5 a086866e21601ad74805d6570a71c210?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/a086866e2160/M60.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$i$
+\end{document}</tex-math></inline-formula>th BP.</p><p>We use 5-fold cross-validation to randomly split our dataset into training (80%), and test (20%) sets five times and average the prediction results. To show the effectiveness of RFSV, we compare the predictive performance with several representative ML algorithms referenced earlier in <xref rid="sec2" ref-type="sec">Sec. II</xref>, including Support Vector Machine (SVM), Gradient Boosting Decision Trees (GBDT), Long Short-Term Memory (LSTM), and ARIMA. We also compare our performance against a regressor (termed as SimpleMean), which always predicts the mean of the training data. The rationale is that the prediction error may largely depend on the underlying BP fluctuation of the subject. By comparing SimpleMean and other ML algorithms, we can exclude the dependency of the underlying fluctuation. In ARIMA, we take SBP_arima and DBP_arima, the ARIMA forecasts introduced in <xref rid="sec3c" ref-type="sec">Sec. III-C</xref>. For setting details of other models, we set the number of trees to 500 for all RF models. We set the maximum ratio of total features used in each tree as 0.33 and the minimum number of samples to split as 2. For SVM, the RBF kernel is used, and the best <inline-formula><tex-math id="M61"><?equation-image-name M61.gif?><?equation-image-status READY?><?equation-image-md5 020274b3a0723174b649b22151a0a490?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/020274b3a072/M61.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$\gamma $
+\end{document}</tex-math></inline-formula> and <inline-formula><tex-math id="M62"><?equation-image-name M62.gif?><?equation-image-status READY?><?equation-image-md5 73bf1af2851cbf6f5d2ad4e133640b2f?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/73bf1af2851c/M62.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$C$
+\end{document}</tex-math></inline-formula> are selected using cross-validation. For GBDT, the number of trees as 500 and the learning rate as 0.05. LSTM was trained using 0.001 and 20 as the learning rate and batch size with Adam optimizer <xref rid="ref48" ref-type="bibr">[48]</xref>. The total depth of the fully connected layers in LSTM models was set to 4 and the maximum neurons in each layer to 50. We also use early stopping and dropout layers with a dropout rate of 0.2 to avoid overfitting.</p></sec><sec id="sec4b"><label>B.</label><title>BP Prediction Using RFSV</title><p>The MAE and RMSE of BP prediction of the proposed method and other methods are summarized in <xref ref-type="table" rid="table3">Table 3</xref>. Note that the values in <xref ref-type="table" rid="table3">Table 3</xref> are the average MAE and RMSE over all the users. As shown in <xref ref-type="table" rid="table3">Table 3</xref>, most of the methods outperform SimpleMean, which suggests the prediction power of lifestyle factors. The possible reason why LSTM performs the worst of all methods is LSTM may overfit the small training dataset (~ 180 samples for each user). GBDT and SVM perform similarly while GBDT has a slightly better prediction error. ARIMA is the second-best method based on MAE for SBP and MAE and RMSE for DBP. The possible reason is the temporal dependency in historical BP contains enough information, that with proper modeling, it outperforms ML models only based on lifestyle factors. However, worse RMSE for SBP using ARIMA may suggest overfitting to the SBP series. Among all methods, our proposed RFSV model achieves the lowest prediction error in terms of MAE, MAPE and RMSE. Our proposed RFSV performs better than ARIMA by 10.1% and 6.2% in terms of MAE for SBP and DBP; 10.9% and 7.5% in terms of MAPE for SBP and DBP; 14.4% and 10.4% in terms of RMSE for SBP and DBP, respectively (RMSE of SBP is compared with GBDT). In terms of <inline-formula><tex-math id="M63"><?equation-image-name M63.gif?><?equation-image-status READY?><?equation-image-md5 97ad5a66b6d3ee88b3552861ad97594f?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/97ad5a66b6d3/M63.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$R^{2}$
+\end{document}</tex-math></inline-formula>, RFSV achieve 0.51 and 0.52 for SBP and DBP, which means the most proportion of the variance is explained by RFSV compared to other methods.</p><p>We carry out a Paired Student’s t-test <xref rid="ref49" ref-type="bibr">[49]</xref> separately for each subject to assess the statistical significance of the difference in estimation errors between our method RFSV and two methods, ARIMA and GBDT, which achieve the closest performance to our method shown in <xref ref-type="table" rid="table4">Table 4</xref>. The null hypothesis of the Paired Student’s t-test is that there is no difference between the performance of two ML models. We then calculate the p-value using the method in <xref rid="ref49" ref-type="bibr">[49]</xref> for each subject and compare it with a significance level <inline-formula><tex-math id="M64"><?equation-image-name M64.gif?><?equation-image-status READY?><?equation-image-md5 73975112fc4af6327c4481c683e5f958?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/73975112fc4a/M64.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$\alpha $
+\end{document}</tex-math></inline-formula>, the probability of rejecting the null hypothesis given that it is true (<inline-formula><tex-math id="M65"><?equation-image-name M65.gif?><?equation-image-status READY?><?equation-image-md5 c5c88882073a9aed0ef3d7351ac249d4?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/c5c88882073a/M65.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$\alpha =0.05$
+\end{document}</tex-math></inline-formula> is used in most studies). If the p-value is smaller than <inline-formula><tex-math id="M66"><?equation-image-name M66.gif?><?equation-image-status READY?><?equation-image-md5 73975112fc4af6327c4481c683e5f958?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/73975112fc4a/M66.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$\alpha $
+\end{document}</tex-math></inline-formula>, the null hypothesis is rejected. Therefore, the results statistically provide convincing evidence that two ML models perform differently. For 16 out of the 25 subjects, the performance difference between RFSV and ARIMA is statistically significant at the level <inline-formula><tex-math id="M67"><?equation-image-name M67.gif?><?equation-image-status READY?><?equation-image-md5 c5c88882073a9aed0ef3d7351ac249d4?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/c5c88882073a/M67.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$\alpha =0.05$
+\end{document}</tex-math></inline-formula> for both SBP and DBP. Similarly, for 20 out of the 25 subjects, the performance difference between RFSV and GBDT show statistical significance at the level <inline-formula><tex-math id="M68"><?equation-image-name M68.gif?><?equation-image-status READY?><?equation-image-md5 c5c88882073a9aed0ef3d7351ac249d4?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/c5c88882073a/M68.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$\alpha =0.05$
+\end{document}</tex-math></inline-formula> for both SBP and DBP.<table-wrap id="table4" position="float" orientation="portrait"><label>TABLE 4</label><caption><title>MAE in Different Prediction Horizons Using RF, RF-ARIMA and RFSV MAE (SBP/DBP)</title></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="chian.t4-3098173.jpg"><?image-name chian.t4-3098173.jpg?><?image-size 38008?><?image-md5 fb66321d5b433bc6acb4a3dc91cc1992?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 803?><?image-original-width 2400?><?image-scaled-height 274?><?image-scaled-width 819?><?image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/fb66321d5b43/chian.t4-3098173.jpg?><?thumb-name chian.t4-3098173.gif?><?thumb-size 3990?><?thumb-md5 608ae03061276df980baba1a194151d8?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 67?><?thumb-scaled-width 200?><?thumb-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/608ae0306127/chian.t4-3098173.gif?></graphic><table frame="box" rules="all" cellpadding="5"><colgroup span="1"><col span="9"/></colgroup><thead><tr><th rowspan="1" colspan="1"/><th rowspan="1" colspan="1">Current</th><th rowspan="1" colspan="1">12hr</th><th rowspan="1" colspan="1">24hr</th><th rowspan="1" colspan="1">48hr</th></tr></thead><tbody><tr><td rowspan="1" colspan="1">RF</td><td rowspan="1" colspan="1">6.15/4.26</td><td rowspan="1" colspan="1">6.89/5.16</td><td rowspan="1" colspan="1">6.45/4.83</td><td rowspan="1" colspan="1">6.79/5.01</td></tr><tr><td rowspan="1" colspan="1">RF-ARIMA</td><td rowspan="1" colspan="1">5.79/3.95</td><td rowspan="1" colspan="1">6.61/4.82</td><td rowspan="1" colspan="1">6.21/4.48</td><td rowspan="1" colspan="1">6.51/4.60</td></tr><tr><td rowspan="1" colspan="1">RFSV</td><td rowspan="1" colspan="1">5.34/3.80</td><td rowspan="1" colspan="1">6.32/4.5</td><td rowspan="1" colspan="1">6.01/4.21</td><td rowspan="1" colspan="1">6.25/4.38</td></tr></tbody></table></alternatives></table-wrap></p><p>Besides the prediction of current BP, we will discuss the effect of applying ARIMA prediction of BP and Shapley-based feature selection for different prediction time horizons. The BP predictions of current BP (the MAEs in <xref ref-type="table" rid="table3">Table 3</xref>), 12 hours, 24 hours and 48 hours ahead are summarized in <xref ref-type="table" rid="table4">Table 4</xref>, comparing our proposed RFSV with: 1) RF, which does not include SBP_arima and DBP_arima and feature selection, and 2) RF-ARIMA, which includes SBP_arima and DBP_arima but without feature selection. As shown in <xref ref-type="table" rid="table4">Table 4</xref>, we can make the following observations: 1) RFSV consistently gives the best BP prediction, which shows the effectiveness of ARIMA feature extraction and Shapley-based feature selection. 2) For each method, the MAE worsens as the prediction horizon expands, except for 12-hours ahead prediction, which is the worst performer. The result indicates that the accuracy of the prediction based on lifestyle factors and historical BP decreases with time. The worst performance for 12-hours ahead prediction suggests that the proposed technique may work better when the prediction horizons are multiples of 24 hours.</p><p>Finally, we compare the average MAE of RFSV (which uses Shapley value for feature selection) with three other feature selection methods introduced in <xref rid="sec3e" ref-type="sec">Sec. III-E</xref>, namely Pearson Correlation-based Feature Selection (PCFS), Information Gain-based Feature Selection (IGFS), and Random Forest Feature Importance (RFFI). As shown in <xref ref-type="table" rid="table5">Table 5</xref>, all feature selection methods result in lower MAE than the prediction without feature selection. While RFSV and RFFI perform significantly better than PCFS and IGFS, RFSV has the lowest MAE. We also carry out a Paired Student’s t-test to assess the statistical significance of the difference in estimation errors between feature selection methods. Between RFSV and No Feature Selection, 12 out of the 25 subjects show statistical significance at the level alpha = 0.05 for both SBP and DBP. However, only 4 out of the 25 subjects show statistical significance when we compare RFSV and RFFI. This is consistent with the observation that feature selection can reduce the MAE, and RFSV performs just slightly better than RFFI in terms of MAE. We decide to use RFSV because of its lowest MAE and strong interpretability base on Game Theory.<table-wrap id="table5" position="float" orientation="portrait"><label>TABLE 5</label><caption><title>MAEs Using Different Feature Selection Methods</title></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="chian.t5-3098173.jpg"><?image-name chian.t5-3098173.jpg?><?image-size 25802?><?image-md5 cc590804829c0c173d52db3f3c75199c?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 634?><?image-original-width 2400?><?image-scaled-height 217?><?image-scaled-width 822?><?image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/cc590804829c/chian.t5-3098173.jpg?><?thumb-name chian.t5-3098173.gif?><?thumb-size 2886?><?thumb-md5 8e798726ae5ae0acf7b9734f609f0e6d?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 53?><?thumb-scaled-width 200?><?thumb-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/8e798726ae5a/chian.t5-3098173.gif?></graphic><table frame="box" rules="all" cellpadding="5"><colgroup span="1"><col span="6"/></colgroup><thead><tr><th rowspan="1" colspan="1"/><th rowspan="1" colspan="1">No Feature Selection</th><th rowspan="1" colspan="1">PCFS</th><th rowspan="1" colspan="1">IGFS</th><th rowspan="1" colspan="1">RFFI</th><th rowspan="1" colspan="1">RFSV</th></tr></thead><tbody><tr><td rowspan="1" colspan="1">SBP</td><td rowspan="1" colspan="1">5.79</td><td rowspan="1" colspan="1">5.64</td><td rowspan="1" colspan="1">5.71</td><td rowspan="1" colspan="1">5.36</td><td rowspan="1" colspan="1">5.34</td></tr><tr><td rowspan="1" colspan="1">DBP</td><td rowspan="1" colspan="1">3.95</td><td rowspan="1" colspan="1">3.87</td><td rowspan="1" colspan="1">3.92</td><td rowspan="1" colspan="1">3.83</td><td rowspan="1" colspan="1">3.80</td></tr></tbody></table></alternatives></table-wrap></p></sec><sec id="sec4c"><label>C.</label><title>Personalized and Precise Recommendation</title><p>In <xref rid="fig5" ref-type="fig">Fig. 5</xref>, we illustrate the contribution from each feature to an increase (or decrease) in SBP prediction for two subjects using SHAP <xref rid="ref41" ref-type="bibr">[41]</xref>. Each dot represents the Shapley value for the feature listed on the Y-axis to the BP prediction of a sample. The placement on the X-axis represents the amount of positive/negative contribution to BP prediction. The color represents the actual value of the feature (red is high while blue is low). The feature list is sorted by contribution to the model from most to least. For example, from heart_rate_1 of subject 1 we can observe most blue dots (lower heart rate) are associated with higher BP prediction and most red dots (higher heart rate) are associated with lower BP. On the contrary, heart_rate_1 of subject 2 has the opposite relationship with his/her SBP. Moreover, the order of the top features from the two subjects is very different. The above observations confirm that different lifestyle factors may affect the BP of different individuals differently, with the top factors different for different individuals, and hence the motivation to provide personalized recommendations based on his/her data. With high granularity of lifestyle data collected from individuals and interpretation by Shapley values, patients and doctors can understand how lifestyle factors affect BP in a more precise and personalized fashion. In addition to using two subjects as examples to discuss the SHAP results above, we next expand the discussion to all subjects in this study. We first calculate the mean absolute value of SHAP values (which are the dots plotted in <xref rid="fig5" ref-type="fig">Fig. 5</xref>) of each feature. Based on the mean SHAP values of each subject, we provide a box plot of representative features over the previous 24 hours used in <xref rid="sec3b" ref-type="sec">Sec. III-B</xref> to show the minimum, the maximum, the median, and the first and third quartiles of the SHAP values among all subjects, as shown in <xref rid="fig6" ref-type="fig">Fig. 6</xref>. We can observe that heart_rate24, speed_24, and bed_time_24 (the time when subjects go to sleep) have the highest median SHAP values while sleep_24 (total sleep duration) and up_time_24 (the time when subjects wake up) have the lowest median. Among the 17 features in <xref rid="fig6" ref-type="fig">Fig. 6</xref>, heart_rate24 has the highest SHAP values in 3 of 25 subjects; speed24 has the highest SHAP values in 7 of 25 subjects and bed_time_24 has the highest SHAP values in 5 of 25 subjects. For the other 10 subjects, their top features are not the three features with the highest median SHAP values shown. The above result validates our motivation to provide recommendations based on each subject’s SHAP values. However, the statistical analysis of SHAP values from all subjects may still provide valuable insights for designing population health management solutions.
+<fig id="fig5" orientation="portrait" position="float"><label>FIGURE 5.</label><caption><p>Left: SHAP values of features on SBP for subject 1. Right: SHAP values of features on SBP for subject 2.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="chian5ab-3098173.jpg"><?image-name chian5ab-3098173.jpg?><?image-size 820604?><?image-md5 e311086e7167adf8c36728caf776cd35?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 503?><?image-original-width 974?><?image-scaled-height 2095?><?image-scaled-width 4054?><?image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/e311086e7167/chian5ab-3098173.jpg?><?thumb-name chian5ab-3098173.gif?><?thumb-size 4889?><?thumb-md5 b6d18ff1e1df8ec5c49d99f37f261993?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 154?><?thumb-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/b6d18ff1e1df/chian5ab-3098173.gif?></graphic></fig>
+<fig id="fig6" orientation="portrait" position="float"><label>FIGURE 6.</label><caption><p>Box plot of SHAP values of lifestyle features (over the previous 24 hours).</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="chian6-3098173.jpg"><?image-name chian6-3098173.jpg?><?image-size 95461?><?image-md5 705bd68de05275d0d7dea94074e31652?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 1634?><?image-original-width 2400?><?image-scaled-height 560?><?image-scaled-width 822?><?image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/705bd68de052/chian6-3098173.jpg?><?thumb-name chian6-3098173.gif?><?thumb-size 4020?><?thumb-md5 0e9a3729eef5ce7d3fba778e812c17a1?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 117?><?thumb-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/0e9a3729eef5/chian6-3098173.gif?></graphic></fig></p><p>To further validate the correlation between BP and the features, <xref rid="fig7" ref-type="fig">Fig. 7</xref> displays a heatmap of the Pearson correlation between all features and SBP for the two subjects shown in <xref rid="fig5" ref-type="fig">Fig.5</xref>. For subject 1, the top three factors based on SHAP are heart_rate_1, speed_24 and steps_72, and all of them are negatively correlated to SBP. For subject 2, the top three factors based on SHAP are heart_rate_1 (positive correlation), measure_time (positive correlation) and up_time72 (negative correlation). We can observe the top features selected based on SHAP are largely consistent with the correlation heatmap, in terms of both direction and intensity.
+<fig id="fig7" orientation="portrait" position="float"><label>FIGURE 7.</label><caption><p>Left: Pearson Correlation Heatmap for subject 1. Right: Pearson Correlation Heatmap for subject 2.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="chian7ab-3098173.jpg"><?image-name chian7ab-3098173.jpg?><?image-size 1666750?><?image-md5 ae4624e789f434186cf790d94af1f166?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 412?><?image-original-width 918?><?image-scaled-height 1714?><?image-scaled-width 3817?><?image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/ae4624e789f4/chian7ab-3098173.jpg?><?thumb-name chian7ab-3098173.gif?><?thumb-size 14321?><?thumb-md5 576fac67a5bef70b1ab12bacf6f93bf7?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 178?><?thumb-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/576fac67a5be/chian7ab-3098173.gif?></graphic></fig></p><p>To validate the effectiveness of the lifestyle recommendations suggested by the RFSV model, we randomly selected 6 of the 13 eligible subjects to form the experimental group which would receive personalized recommendations. That is, one month before the end of the study, we sent each subject in the experimental group an email consisting of 1) basic statistics of their BP during the study period, including the average, minimum and maximum blood pressure during the trial and 2) top lifestyle features for his/her BP prediction model based on Shapley value. The design of recommendation language for each feature is done in consultation with the physician collaborator in our research team. Lastly, we plot the figures which show the daily values of BPs and the corresponding top features to serve as subjects’ reference. An example of the recommendation for subject 1 is shown in <xref rid="fig8" ref-type="fig">Fig. 8</xref>. Although heart_rate_1 is the top feature for subject 1 (<xref rid="fig5" ref-type="fig">Fig. 5</xref>), it is not an actionable factor. Therefore, we recommend the next top feature, walking/running speed (speed_24), as the top factor. From <xref rid="fig5" ref-type="fig">Fig. 5</xref>, we can observe most red dots (higher speed) of speed_24 are associated with lower BP, so our personalized recommendations suggest the subject increase his walking/running speed. Following this email feedback, we collect BP data for a month for the experimental group and compare it with the control group.
+<fig id="fig8" orientation="portrait" position="float"><label>FIGURE 8.</label><caption><p>Example of personalized recommendation of subject 1.</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="chian8-3098173.jpg"><?image-name chian8-3098173.jpg?><?image-size 159188?><?image-md5 c29bbb5089fc18ee06d2342b062ff7ed?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 2344?><?image-original-width 2400?><?image-scaled-height 772?><?image-scaled-width 791?><?image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/c29bbb5089fc/chian8-3098173.jpg?><?thumb-name chian8-3098173.gif?><?thumb-size 4933?><?thumb-md5 845cbec93258017c18e15dc4f2af0ba1?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 98?><?thumb-scaled-width 100?><?thumb-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/845cbec93258/chian8-3098173.gif?></graphic></fig></p><p>The other 7 subjects are assigned to be in the control group which did not receive any feedback. As mentioned in <xref rid="sec4a" ref-type="sec">Sec. IV-A</xref>, the other 12 subjects complete BP measurements across the study period, but they did not have enough lifestyle factor data collected from wearables. Those subjects are assigned to the control group since they had the same treatment (not receive feedback) as the 7 subjects in the control group and we only focus on their BP measurements.</p><p>In <xref ref-type="table" rid="table6">Table 6</xref>, we list the top features (recommendations) of the subjects in the experimental group and their BP statistics before and after receiving the recommendations. For the same type of feature in different time windows, we give the same recommendation without mentioning the time windows. For example, if user 1’s top feature is steps_24 and user 2’s top feature is steps_48, we will give both users the same recommendation as steps. The rationale is that features extracted based on different time windows may be useful to enhance predictive accuracy, but they are not intuitive for people to follow. From <xref ref-type="table" rid="table6">Table 6</xref>, we can observe that the top features can be very different for different subjects. For example, BP is mainly correlated to activity-related features for some subjects (1, 3, 4), sleep-related features for others (2, 5). To evaluate the change in BP, we calculate the mean and maximum of daily BP in the first week and the last week of the study since BP fluctuates with time and each single measurement may not reflect the actual BP of an individual. Additionally, we use longitudinal linear regression to calculate the linear slope of BP trend before and after receiving the recommendation to further understand their BP changes.<table-wrap id="table6" position="float" orientation="portrait"><label>TABLE 6</label><caption><title>Cohort Statistics and Summary of the BP Changes in the Experimental Group and the Control Group</title></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="chian.t6-3098173.jpg"><?image-name chian.t6-3098173.jpg?><?image-size 366568?><?image-md5 129f2c9f036a6dca4f4721ee70e5821f?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 239?><?image-original-width 884?><?image-scaled-height 996?><?image-scaled-width 3681?><?image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/129f2c9f036a/chian.t6-3098173.jpg?><?thumb-name chian.t6-3098173.gif?><?thumb-size 4804?><?thumb-md5 c0cecc208cc955869b28caf0443ab5ad?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 54?><?thumb-scaled-width 200?><?thumb-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/c0cecc208cc9/chian.t6-3098173.gif?></graphic><table frame="box" rules="all" cellpadding="5"><colgroup span="1"><col span="8"/></colgroup><thead><tr><th rowspan="1" colspan="1"/><th colspan="3" rowspan="1">Before recommendation (SBP, DBP)</th><th rowspan="1" colspan="1"/><th colspan="3" rowspan="1">After recommendation (SBP, DBP)</th></tr><tr><th rowspan="1" colspan="1">Subject ID</th><th rowspan="1" colspan="1">Mean BP</th><th rowspan="1" colspan="1">Max BP</th><th rowspan="1" colspan="1">slope</th><th rowspan="1" colspan="1">Recommendations based on top features</th><th rowspan="1" colspan="1">Mean BP</th><th rowspan="1" colspan="1">Max BP</th><th rowspan="1" colspan="1">slope</th></tr></thead><tbody><tr><td rowspan="1" colspan="1">1</td><td rowspan="1" colspan="1">129, 81</td><td rowspan="1" colspan="1">142, 90</td><td rowspan="1" colspan="1">−0.12, −0.04</td><td rowspan="1" colspan="1">speed, steps</td><td rowspan="1" colspan="1">123, 80</td><td rowspan="1" colspan="1">139, 85</td><td rowspan="1" colspan="1">−0.27, −0.14</td></tr><tr><td rowspan="1" colspan="1">2</td><td rowspan="1" colspan="1">128, 82</td><td rowspan="1" colspan="1">137, 89</td><td rowspan="1" colspan="1">−0.04, −0.06</td><td rowspan="1" colspan="1">wake up time</td><td rowspan="1" colspan="1">120, 75</td><td rowspan="1" colspan="1">132, 79</td><td rowspan="1" colspan="1">−0.12, −0.21</td></tr><tr><td rowspan="1" colspan="1">3</td><td rowspan="1" colspan="1">117, 69</td><td rowspan="1" colspan="1">134, 79</td><td rowspan="1" colspan="1">0.05, 0.03</td><td rowspan="1" colspan="1">steps, floors</td><td rowspan="1" colspan="1">117, 68</td><td rowspan="1" colspan="1">122, 72</td><td rowspan="1" colspan="1">−0.08, 0.21</td></tr><tr><td rowspan="1" colspan="1">4</td><td rowspan="1" colspan="1">134, 83</td><td rowspan="1" colspan="1">157, 100</td><td rowspan="1" colspan="1">−0.04, −0.03</td><td rowspan="1" colspan="1">steps, speed</td><td rowspan="1" colspan="1">133, 80</td><td rowspan="1" colspan="1">142, 86</td><td rowspan="1" colspan="1">−0.27, −0.13</td></tr><tr><td rowspan="1" colspan="1">5</td><td rowspan="1" colspan="1">127, 82</td><td rowspan="1" colspan="1">152, 94</td><td rowspan="1" colspan="1">0.03, 0.01</td><td rowspan="1" colspan="1">steps, speed, sleep duration</td><td rowspan="1" colspan="1">121, 81</td><td rowspan="1" colspan="1">127, 85</td><td rowspan="1" colspan="1">−0.41, −0.32</td></tr><tr><td rowspan="1" colspan="1">6</td><td rowspan="1" colspan="1">122, 79</td><td rowspan="1" colspan="1">127, 91</td><td rowspan="1" colspan="1">0.04, 0.07</td><td rowspan="1" colspan="1">wake up time, floors</td><td rowspan="1" colspan="1">120, 78</td><td rowspan="1" colspan="1">126, 83</td><td rowspan="1" colspan="1">−0.08, −0.07</td></tr></tbody></table></alternatives></table-wrap></p><p>In <xref ref-type="table" rid="table6">Table 6</xref>, we show that the mean and maximum BP of most subjects in the experimental group improved (decreased) after the recommendation, except for subject 3 whose mean SBP remained the same. The average changes in mean BP for all subjects were −3.8 and −2.3 for SBP and DBP, respectively, and the average changes of maximum BP were −10.5 and −8.8 for SBP and DBP, respectively. For the slope of BP trend, we observe the BP trend turns from slightly increasing to decreasing for subjects 5 and 6 and from slightly decreasing to a steeper decreasing trend for subjects 1, 2 and 4. The exception is the DBP trend for subject 3. The change in BP varies significantly among the subjects where the change ranges from −10 to 0 points for mean BP and −25 to −1 points for maximum BP, from the first week to the last week of the study. One possible reason for such variation is that the stableness of BP and its correlation to lifestyle factors may differ among people. Finally, we discuss subject 3, whose BP remained mostly unchanged during the study. Although his BP records satisfied the initial subject screening criteria (SBP between 120–140 and DBP under 90), his measured BP was mostly recorded to be under 120/80 during the study. Therefore, lifestyle recommendations may have less effect on his BP which is already in a normal range.</p><p>Next, we compare the change of BP between the control group and the experimental group, as shown in <xref ref-type="table" rid="table7">Table 7</xref>. For consistency, we use the same method to derive the mean BP, max BP, and BP trend slopes for subjects in the control group. The average mean and max BPs of subjects in both groups decreased by the end of the study, suggesting a positive effect of awareness through only using the wearable device and measuring BP daily. However, the decreases in mean BPs (−3.8 and −2.3 for SBP and DBP) and max BPs (−10.5 and −8.8 for SBP and DBP) for the subjects in the experimental group are meaningfully greater than subjects in the control group, which are (−0.3, −0.9) and (−3.3, −2.5) for mean BPs and max BPs respectively. A two-sided Student’s t-test <xref rid="ref49" ref-type="bibr">[49]</xref> is done to compare the reduction of mean BPs and max BPs for the two groups. The null hypothesis is that the mean BPs and the max BPs for the two groups have no difference. The p-values for mean BPs are 0.15 and 0.22 for SBP and DBP, and the p-values for max BPs are 0.07 and 0.05 for SBP and DBP respectively. The result does not reject the null hypothesis for significance level <inline-formula><tex-math id="M69"><?equation-image-name M69.gif?><?equation-image-status READY?><?equation-image-md5 c5c88882073a9aed0ef3d7351ac249d4?><?equation-image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/c5c88882073a/M69.gif?>\documentclass[12pt]{minimal}
+\usepackage{amsmath}
+\usepackage{wasysym} 
+\usepackage{amsfonts} 
+\usepackage{amssymb} 
+\usepackage{amsbsy}
+\usepackage{upgreek}
+\usepackage{mathrsfs}
+\setlength{\oddsidemargin}{-69pt}
+\begin{document}
+}{}$\alpha =0.05$
+\end{document}</tex-math></inline-formula> except for max DBP. One possible reason for higher p-values is the impact of random error due to the smaller sample size, especially for the experimental group. Since the average changes cannot fully represent the individual effect, we also calculate the ratio of subjects in each group who improved (reduced) their mean and max BP. In the experimental group, 83% (5 of 6 subjects) and 100% (6 of 6 subjects) improved their mean SBP and DBP, respectively, compared to only 47% (9 of 19 subjects) and 53% (10 of 19 subjects) of the control group. Similarly, all subjects in the experimental group improved their max SBP and DBP, respectively, compared to only 63% and 58% of the subjects in the control group, respectively. Finally, in the last 30 days, the BP trend slope of subjects in the control group is relatively flat, while a decreasing trend is observed in the experimental group. In summary, subjects who received personalized recommendations about their lifestyle factors and BP were more likely to have demonstrated a decrease in their mean and max BP by the end of the study. Furthermore, the magnitude of this decrease in BP was greater in this experimental group compared to the control group.<table-wrap id="table7" position="float" orientation="portrait"><label>TABLE 7</label><caption><title>Recommendations and BP of Subjects in the Experimental Group Before and After their Personalized Recommendation</title></caption><alternatives><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="float" orientation="portrait" xlink:href="chian.t7-3098173.jpg"><?image-name chian.t7-3098173.jpg?><?image-size 354685?><?image-md5 d88f480af1da4c4154ca56d951272932?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 303?><?image-original-width 976?><?image-scaled-height 1260?><?image-scaled-width 4064?><?image-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/d88f480af1da/chian.t7-3098173.jpg?><?thumb-name chian.t7-3098173.gif?><?thumb-size 3684?><?thumb-md5 af1c87bf90ca761524b8b6b2aa5ff3f3?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 62?><?thumb-scaled-width 200?><?thumb-cloudpmc-urn urn:cdn:blobs/bb7c/8577573/af1c87bf90ca/chian.t7-3098173.gif?></graphic><table frame="box" rules="all" cellpadding="5"><colgroup span="1"><col span="5"/></colgroup><thead><tr><th rowspan="1" colspan="1">Measures</th><th colspan="2" rowspan="1">Experimental group (n = 6)</th><th colspan="2" rowspan="1">Control group (n = 19)</th></tr></thead><tbody><tr><td rowspan="1" colspan="1">Age</td><td colspan="2" rowspan="1">50.1+/- 15.0</td><td colspan="2" rowspan="1">52.9+/- 13.1</td></tr><tr><td rowspan="1" colspan="1">Female ratio (%)</td><td colspan="2" rowspan="1">33%</td><td colspan="2" rowspan="1">37%</td></tr><tr><td rowspan="1" colspan="1"/><td rowspan="1" colspan="1">SBP</td><td rowspan="1" colspan="1">DBP</td><td rowspan="1" colspan="1">SBP</td><td rowspan="1" colspan="1">DBP</td></tr><tr><td rowspan="1" colspan="1">Initial BP (Mean +/- SD)</td><td rowspan="1" colspan="1">125.4+/-5.9</td><td rowspan="1" colspan="1">80.8+/-6.7</td><td rowspan="1" colspan="1">127.2+/-7.3</td><td rowspan="1" colspan="1">80.0+/-5.9</td></tr><tr><td rowspan="1" colspan="1">Mean BP change</td><td rowspan="1" colspan="1">−3.8</td><td rowspan="1" colspan="1">−2.3</td><td rowspan="1" colspan="1">−0.3</td><td rowspan="1" colspan="1">−0.9</td></tr><tr><td rowspan="1" colspan="1">Subjects with decreasing mean BP (%)</td><td rowspan="1" colspan="1">5 (83%)</td><td rowspan="1" colspan="1">6 (100%)</td><td rowspan="1" colspan="1">9 (47%)</td><td rowspan="1" colspan="1">10 (53%)</td></tr><tr><td rowspan="1" colspan="1">Max BP change</td><td rowspan="1" colspan="1">−10.5</td><td rowspan="1" colspan="1">−8.8</td><td rowspan="1" colspan="1">−3.3</td><td rowspan="1" colspan="1">−2.5</td></tr><tr><td rowspan="1" colspan="1">Subjects with decreasing max BP (%)</td><td rowspan="1" colspan="1">6 (100%)</td><td rowspan="1" colspan="1">6 (100%)</td><td rowspan="1" colspan="1">12 (63%)</td><td rowspan="1" colspan="1">11 (58%)</td></tr><tr><td rowspan="1" colspan="1">Trend slope in the last 30 days</td><td rowspan="1" colspan="1">−0.26</td><td rowspan="1" colspan="1">−0.13</td><td rowspan="1" colspan="1">−0.04</td><td rowspan="1" colspan="1">0.01</td></tr></tbody></table></alternatives></table-wrap></p><p>Limitations to this experiment include, by definition, the relatively small number of subjects who had complete BP and lifestyle data for analysis by study end (13 of the original 36 subjects enrolled), due to early participant drop-off and missing data. The lower ratio of eligible subjects demonstrates the universal challenge of keeping patients engaged in their health and the need to create more automated and convenient means of remote health monitoring. In addition, while this snapshot in time showed promising results, the lasting effect of any intervention is best demonstrated over longer study periods. In summary, while the results presented above are encouraging, future studies with a greater number of participants monitored over a longer duration are needed.</p></sec></sec><sec id="sec5"><label>V.</label><title>Conclusion</title><p>In this paper, we investigate the personal effect of lifestyle factors on BP using data collected from wearables and home BP monitors, on 25 subjects in a clinical trial conducted in collaboration with UC San Diego Health and Altman Clinical and Translational Research Institute. Our proposed approach includes developing a personalized BP model for each individual using BP and lifestyle data for that individual, identify the most important lifestyle attributes that impact an individual’s BP trend and provide precise recommendations to improve the individual’s BP. Specifically, we propose a RFSV personalized model which we demonstrate can outperform other existing ML techniques in terms of prediction accuracy - by 10.1% and 6.2% in terms of MAE for SBP and DBP; 10.9% and 7.5% in terms of MAPE for SBP and DBP; 14.4% and 10.4% in terms of RMSE, for SBP and DBP respectively, and also achieving the highest R^2. We also propose a method based on Shapley value to identify the top features which affect the BP for each individual and provide personalized recommendations. Using a randomized control experiment, we show that significant improvement in BP can be achieved with personalized lifestyle recommendations. After receiving recommendations, the subjects in the experimental group decreased their BPs by 3.8 and 2.3 for systolic and diastolic BP, compared to a decrease of 0.3 and 0.9 for the subjects who did not receive recommendations.</p></sec></body><back><ref-list><title>References</title><ref id="ref1"><label>[1]</label><mixed-citation publication-type="journal" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>C.</given-names>
+<surname>Fryar</surname></string-name>, <string-name name-style="western"><given-names>Y.</given-names>
+<surname>Ostchega</surname></string-name>, <string-name name-style="western"><given-names>C.</given-names>
+<surname>Hales</surname></string-name>, <string-name name-style="western"><given-names>G.</given-names>
+<surname>Zhang</surname></string-name>, and <string-name name-style="western"><given-names>D.</given-names>
+<surname>Kruszon-Moran</surname></string-name></person-group>, “<article-title>Hypertension prevalence and control among adults: United States, 2015–2016</article-title>,” <source>NCHS Data Brief</source>, vol. <volume>289</volume>, pp. <fpage>1</fpage>–<lpage>8</lpage>, <year>2017</year>.<pub-id pub-id-type="pmid">29155682</pub-id></mixed-citation></ref><ref id="ref2"><label>[2]</label><mixed-citation publication-type="journal" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>L.</given-names>
+<surname>Appel</surname></string-name></person-group><etal/>, “<article-title>Effects of comprehensive lifestyle modification on blood pressure control: Main results of the PREMIER clinical trial</article-title>,” <source>J. Amer. Med. Assoc.</source>, vol. <volume>289</volume>, pp. <fpage>2083</fpage>–<lpage>2093</lpage>, <season>Apr.</season>
+<year>2003</year>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1001/jama.289.16.2083</pub-id><pub-id pub-id-type="pmid">12709466</pub-id></mixed-citation></ref><ref id="ref3"><label>[3]</label><mixed-citation publication-type="journal" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>K.</given-names>
+<surname>Doughty</surname></string-name>, <string-name name-style="western"><given-names>N.</given-names>
+<surname>Del Pilar</surname></string-name>, <string-name name-style="western"><given-names>A.</given-names>
+<surname>Audette</surname></string-name>, and <string-name name-style="western"><given-names>D.</given-names>
+<surname>Katz</surname></string-name></person-group>, “<article-title>Lifestyle medicine and the management of cardiovascular disease</article-title>,” <source>Current Cardiol. Rep.</source>, vol. <volume>19</volume>, no. <issue>11</issue>, p. <fpage>116</fpage>, <year>2017</year>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s11886-017-0925-z</pub-id><pub-id pub-id-type="pmid">28980137</pub-id></mixed-citation></ref><ref id="ref4"><label>[4]</label><mixed-citation publication-type="journal" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>N.</given-names>
+<surname>Covassin</surname></string-name> and <string-name name-style="western"><given-names>P.</given-names>
+<surname>Singh</surname></string-name></person-group>, “<article-title>Sleep duration and cardiovascular disease risk: Epidemiologic and experimental evidence</article-title>,” <source>Sleep Med. Clinics</source>, vol. <volume>11</volume>, no. <issue>1</issue>, pp. <fpage>81</fpage>–<lpage>89</lpage>, <year>2016</year>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jsmc.2015.10.007</pub-id><pub-id pub-id-type="pmcid">PMC4791534</pub-id><pub-id pub-id-type="pmid">26972035</pub-id></mixed-citation></ref><ref id="ref5"><label>[5]</label><mixed-citation publication-type="journal" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>V. A.</given-names>
+<surname>Cornelissen</surname></string-name> and <string-name name-style="western"><given-names>N. A.</given-names>
+<surname>Smart</surname></string-name></person-group>, “<article-title>Exercise training for blood pressure: A systematic review and meta-analysis</article-title>,” <source>J. Amer. Heart Assoc.</source>, vol. <volume>2</volume>, no. <issue>1</issue>, <season>Jan.</season>
+<year>2013</year>, Art. no. <pub-id pub-id-type="publisher-id">e004473</pub-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1161/JAHA.112.004473</pub-id><pub-id pub-id-type="pmcid">PMC3603230</pub-id><pub-id pub-id-type="pmid">23525435</pub-id></mixed-citation></ref><ref id="ref6"><label>[6]</label><mixed-citation publication-type="journal" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>A.</given-names>
+<surname>Siu</surname></string-name></person-group>, “<article-title>Screening for high blood pressure in adults: US preventive services task force recommendation statement</article-title>,” <source>Ann. Internal Med.</source>, vol. <volume>163</volume>, no. <issue>10</issue>, pp. <fpage>778</fpage>–<lpage>786</lpage>, <year>2015</year>.<pub-id pub-id-type="pmid">26458123</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.7326/M15-2223</pub-id></mixed-citation></ref><ref id="ref7"><label>[7]</label><mixed-citation publication-type="confproc" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>P.-H.</given-names>
+<surname>Chiang</surname></string-name> and <string-name name-style="western"><given-names>S.</given-names>
+<surname>Dey</surname></string-name></person-group>, “<article-title>Personalized effect of health behavior on blood pressure: Machine learning based prediction and recommendation</article-title>,” in <source specific-use="IEEE">Proc. IEEE 20th Int. Conf. e-Health Netw., Appl. Services (Healthcom)</source>, <conf-date>Sep. 2018</conf-date>, pp. <fpage>1</fpage>–<lpage>6</lpage>.</mixed-citation></ref><ref id="ref8"><label>[8]</label><mixed-citation publication-type="journal" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>L.</given-names>
+<surname>Breiman</surname></string-name></person-group>, “<article-title>Random forest</article-title>,” <source>Mach. Learn.</source>, vol. <volume>45</volume>, no. <issue>1</issue>, pp. <fpage>5</fpage>–<lpage>32</lpage>, <year>2001</year>.</mixed-citation></ref><ref id="ref9"><label>[9]</label><mixed-citation publication-type="journal" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>P.-H.</given-names>
+<surname>Chiang</surname></string-name> and <string-name name-style="western"><given-names>S.</given-names>
+<surname>Dey</surname></string-name></person-group>, “<article-title>Offline and online learning techniques for personalized blood pressure prediction and health behavior recommendations</article-title>,” <source specific-use="IEEE">IEEE Access</source>, vol. <volume>7</volume>, pp. <fpage>130854</fpage>–<lpage>130864</lpage>, <year>2019</year>.</mixed-citation></ref><ref id="ref10"><label>[10]</label><mixed-citation publication-type="book" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>G.</given-names>
+<surname>Box</surname></string-name>, <string-name name-style="western"><given-names>G.</given-names>
+<surname>Jenkins</surname></string-name>, <string-name name-style="western"><given-names>G.</given-names>
+<surname>Reinsel</surname></string-name>, and <string-name name-style="western"><given-names>G.</given-names>
+<surname>Ljung</surname></string-name></person-group>, <source>Time Series Analysis: Forecasting and Control</source>. <publisher-loc>Hoboken, NJ, USA</publisher-loc>: <publisher-name>Wiley</publisher-name>, <year>2015</year>.</mixed-citation></ref><ref id="ref11"><label>[11]</label><mixed-citation publication-type="book" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>L. S.</given-names>
+<surname>Shapley</surname></string-name></person-group>, “<part-title>A value for n-person games</part-title>,” in <source>Contributions to Theory Games</source>, vol. <volume>2</volume>. <publisher-loc>Princeton, NJ, USA</publisher-loc>: <publisher-name>Princeton Univ. Press</publisher-name>, <year>1953</year>, pp. <fpage>307</fpage>–<lpage>317</lpage>.</mixed-citation></ref><ref id="ref12"><label>[12]</label><mixed-citation publication-type="journal" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>J. S.</given-names>
+<surname>Alpert</surname></string-name></person-group><etal/>, “<article-title>Prevention, detection, evaluation, and management of high blood pressure in adults: Executive summary: A report of the American college of cardiology/American heart association task force on clinical practice guidelines</article-title>,” <source>J. Amer. College Cardiol.</source>, vol. <volume>71</volume>, no. <issue>19</issue>, pp. <fpage>2273</fpage>–<lpage>2275</lpage>, <year>2018</year>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jacc.2017.11.006</pub-id><pub-id pub-id-type="pmid">29146535</pub-id></mixed-citation></ref><ref id="ref13"><label>[13]</label><mixed-citation publication-type="confproc" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>T. H.</given-names>
+<surname>Wu</surname></string-name>, <string-name name-style="western"><given-names>G. K.-H.</given-names>
+<surname>Pang</surname></string-name>, and <string-name name-style="western"><given-names>E. W.-Y.</given-names>
+<surname>Kwong</surname></string-name></person-group>, “<article-title>Predicting systolic blood pressure using machine learning</article-title>,” in <source>Proc. 7th Int. Conf. Inf. Autom. Sustainability</source>, <conf-date>Dec. 2014</conf-date>, pp. <fpage>1</fpage>–<lpage>6</lpage>.</mixed-citation></ref><ref id="ref14"><label>[14]</label><mixed-citation publication-type="journal" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>N.</given-names>
+<surname>Hasanzadeh</surname></string-name>, <string-name name-style="western"><given-names>M. M.</given-names>
+<surname>Ahmadi</surname></string-name>, and <string-name name-style="western"><given-names>H.</given-names>
+<surname>Mohammadzade</surname></string-name></person-group>, “<article-title>Blood pressure estimation using photoplethysmogram signal and its morphological features</article-title>,” <source specific-use="IEEE">IEEE Sensors J.</source>, vol. <volume>20</volume>, no. <issue>8</issue>, pp. <fpage>4300</fpage>–<lpage>4310</lpage>, <season>Apr.</season>
+<year>2020</year>.</mixed-citation></ref><ref id="ref15"><label>[15]</label><mixed-citation publication-type="journal" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>G.</given-names>
+<surname>Slapničar</surname></string-name>, <string-name name-style="western"><given-names>M.</given-names>
+<surname>Luštrek</surname></string-name>, and <string-name name-style="western"><given-names>M.</given-names>
+<surname>Marinko</surname></string-name></person-group>, “<article-title>Continuous blood pressure estimation from PPG signal</article-title>,” <source>Informatica</source>, vol. <volume>42</volume>, no. <issue>1</issue>, pp. <fpage>33</fpage>–<lpage>42</lpage>, <year>2018</year>.</mixed-citation></ref><ref id="ref16"><label>[16]</label><mixed-citation publication-type="journal" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>B.</given-names>
+<surname>Zhang</surname></string-name>, <string-name name-style="western"><given-names>Z.</given-names>
+<surname>Wei</surname></string-name>, <string-name name-style="western"><given-names>J.</given-names>
+<surname>Ren</surname></string-name>, <string-name name-style="western"><given-names>Y.</given-names>
+<surname>Cheng</surname></string-name>, and <string-name name-style="western"><given-names>Z.</given-names>
+<surname>Zheng</surname></string-name></person-group>, “<article-title>An empirical study on predicting blood pressure using classification and regression trees</article-title>,” <source specific-use="IEEE">IEEE Access</source>, vol. <volume>6</volume>, pp. <fpage>21758</fpage>–<lpage>21768</lpage>, <year>2018</year>.</mixed-citation></ref><ref id="ref17"><label>[17]</label><mixed-citation publication-type="confproc" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>S.</given-names>
+<surname>Shimazaki</surname></string-name>, <string-name name-style="western"><given-names>H.</given-names>
+<surname>Kawanaka</surname></string-name>, <string-name name-style="western"><given-names>H.</given-names>
+<surname>Ishikawa</surname></string-name>, <string-name name-style="western"><given-names>K.</given-names>
+<surname>Inoue</surname></string-name>, and <string-name name-style="western"><given-names>K.</given-names>
+<surname>Oguri</surname></string-name></person-group>, “<article-title>Cuffless blood pressure estimation from only the waveform of photoplethysmography using CNN</article-title>,” in <source specific-use="IEEE">Proc. 41st Annu. Int. Conf. IEEE Eng. Med. Biol. Soc. (EMBC)</source>, <conf-date>Jul. 2019</conf-date>, pp. <fpage>5042</fpage>–<lpage>5045</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1109/EMBC.2019.8856706</pub-id><pub-id pub-id-type="pmid">31946992</pub-id></mixed-citation></ref><ref id="ref18"><label>[18]</label><mixed-citation publication-type="confproc" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>P.</given-names>
+<surname>Su</surname></string-name>, <string-name name-style="western"><given-names>X.-R.</given-names>
+<surname>Ding</surname></string-name>, <string-name name-style="western"><given-names>Y.-T.</given-names>
+<surname>Zhang</surname></string-name>, <string-name name-style="western"><given-names>J.</given-names>
+<surname>Liu</surname></string-name>, <string-name name-style="western"><given-names>F.</given-names>
+<surname>Miao</surname></string-name>, and <string-name name-style="western"><given-names>N.</given-names>
+<surname>Zhao</surname></string-name></person-group>, “<article-title>Long-term blood pressure prediction with deep recurrent neural networks</article-title>,” in <source specific-use="IEEE">Proc. IEEE EMBS Int. Conf. Biomed. Health Informat. (BHI)</source>, <conf-date>Mar. 2018</conf-date>, pp. <fpage>323</fpage>–<lpage>328</lpage>.</mixed-citation></ref><ref id="ref19"><label>[19]</label><mixed-citation publication-type="confproc" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>S.</given-names>
+<surname>Abrar</surname></string-name></person-group>, “<article-title>A personalized blood pressure prediction model using recurrent kernel extreme reservoir machine</article-title>,” in <source>Proc. Future Inf. Commun. Conf.</source>
+<conf-loc>Cham, Switzerland</conf-loc>: <conf-name>Springer</conf-name>, <conf-date>2019</conf-date>, pp. <fpage>913</fpage>–<lpage>929</lpage>.</mixed-citation></ref><ref id="ref20"><label>[20]</label><mixed-citation publication-type="confproc" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>X.</given-names>
+<surname>Li</surname></string-name>, <string-name name-style="western"><given-names>S.</given-names>
+<surname>Wu</surname></string-name>, and <string-name name-style="western"><given-names>L.</given-names>
+<surname>Wang</surname></string-name></person-group>, “<article-title>Blood pressure prediction via recurrent models with contextual layer</article-title>,” in <source>Proc. 26th Int. Conf. World Wide Web</source>, <conf-date>Apr. 2017</conf-date>, pp. <fpage>685</fpage>–<lpage>693</lpage>.</mixed-citation></ref><ref id="ref21"><label>[21]</label><mixed-citation publication-type="journal" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>J. E.</given-names>
+<surname>Sharman</surname></string-name> and <string-name name-style="western"><given-names>A.</given-names>
+<surname>LaGerche</surname></string-name></person-group>, “<article-title>Exercise blood pressure: Clinical relevance and correct measurement</article-title>,” <source>J. Hum. Hypertension</source>, vol. <volume>29</volume>, no. <issue>6</issue>, pp. <fpage>351</fpage>–<lpage>358</lpage>, <season>Jun.</season>
+<year>2015</year>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1038/jhh.2014.84</pub-id><pub-id pub-id-type="pmid">25273859</pub-id></mixed-citation></ref><ref id="ref22"><label>[22]</label><mixed-citation publication-type="journal" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>J. W.</given-names>
+<surname>Sacre</surname></string-name>, <string-name name-style="western"><given-names>G. L. R.</given-names>
+<surname>Jennings</surname></string-name>, and <string-name name-style="western"><given-names>B. A.</given-names>
+<surname>Kingwell</surname></string-name></person-group>, “<article-title>Exercise and dietary influences on arterial stiffness in cardiometabolic disease</article-title>,” <source>Hypertension</source>, vol. <volume>63</volume>, no. <issue>5</issue>, pp. <fpage>888</fpage>–<lpage>893</lpage>, <month>5</month>
+<year>2014</year>.<pub-id pub-id-type="pmid">24516111</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1161/HYPERTENSIONAHA.113.02277</pub-id></mixed-citation></ref><ref id="ref23"><label>[23]</label><mixed-citation publication-type="journal" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>S. M.</given-names>
+<surname>Gold</surname></string-name>, <string-name name-style="western"><given-names>I.</given-names>
+<surname>Dziobek</surname></string-name>, <string-name name-style="western"><given-names>K.</given-names>
+<surname>Rogers</surname></string-name>, <string-name name-style="western"><given-names>A.</given-names>
+<surname>Bayoumy</surname></string-name>, <string-name name-style="western"><given-names>P. F.</given-names>
+<surname>McHugh</surname></string-name>, and <string-name name-style="western"><given-names>A.</given-names>
+<surname>Convit</surname></string-name></person-group>, “<article-title>Hypertension and hypothalamo-pituitary-adrenal axis hyperactivity affect frontal lobe integrity</article-title>,” <source>J. Clin. Endocrinol. Metabolism</source>, vol. <volume>90</volume>, no. <issue>6</issue>, pp. <fpage>3262</fpage>–<lpage>3267</lpage>, <season>Jun.</season>
+<year>2005</year>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1210/jc.2004-2181</pub-id><pub-id pub-id-type="pmid">15784710</pub-id></mixed-citation></ref><ref id="ref24"><label>[24]</label><mixed-citation publication-type="journal" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>F. M.</given-names>
+<surname>Sacks</surname></string-name></person-group>, “<article-title>Effects on blood pressure of reduced dietary sodium and the dietary approaches to stop hypertension (DASH) diet</article-title>,” <source>New England J. Med.</source>, vol. <volume>344</volume>, no. <issue>1</issue>, pp. <fpage>3</fpage>–<lpage>10</lpage>, <year>2001</year>.<pub-id pub-id-type="pmid">11136953</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1056/NEJM200101043440101</pub-id></mixed-citation></ref><ref id="ref25"><label>[25]</label><mixed-citation publication-type="journal" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>H. L.</given-names>
+<surname>McClung</surname></string-name></person-group>, “<article-title>Dietary intake and physical activity assessment: Current tools, techniques, and technologies for use in adult populations</article-title>,” <source>Amer. J. Preventive Med.</source>, vol. <volume>55</volume>, no. <issue>4</issue>, pp. <fpage>93</fpage>–<lpage>104</lpage>, <year>2018</year>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.amepre.2018.06.011</pub-id><pub-id pub-id-type="pmid">30241622</pub-id></mixed-citation></ref><ref id="ref26"><label>[26]</label><mixed-citation publication-type="confproc" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>B.</given-names>
+<surname>Ballinger</surname></string-name></person-group><etal/>, “<article-title>DeepHeart: Semi-supervised sequence learning for cardiovascular risk prediction</article-title>,” in <source>Proc. 32nd AAAI Conf. Artif. Intell.</source>, <conf-loc>New Orleans, LA, USA</conf-loc>, <conf-date>2018</conf-date>, pp. <fpage>1</fpage>–<lpage>9</lpage>.</mixed-citation></ref><ref id="ref27"><label>[27]</label><mixed-citation publication-type="journal" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>R.</given-names>
+<surname>Elshawi</surname></string-name>, <string-name name-style="western"><given-names>M. H.</given-names>
+<surname>Al-Mallah</surname></string-name>, and <string-name name-style="western"><given-names>S.</given-names>
+<surname>Sakr</surname></string-name></person-group>, “<article-title>On the interpretability of machine learning-based model for predicting hypertension</article-title>,” <source>BMC Med. Informat. Decis. Making</source>, vol. <volume>19</volume>, no. <issue>1</issue>, p. <fpage>146</fpage>, <season>Dec.</season>
+<year>2019</year>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12911-019-0874-0</pub-id><pub-id pub-id-type="pmcid">PMC6664803</pub-id><pub-id pub-id-type="pmid">31357998</pub-id></mixed-citation></ref><ref id="ref28"><label>[28]</label><mixed-citation publication-type="journal" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>N. L.</given-names>
+<surname>Guthrie</surname></string-name></person-group><etal/>, “<article-title>Achieving rapid blood pressure control with digital therapeutics: Retrospective cohort and machine learning study</article-title>,” <source>JMIR Cardio</source>, vol. <volume>3</volume>, no. <issue>1</issue>, <season>Mar.</season>
+<year>2019</year>, Art. no. <pub-id pub-id-type="publisher-id">e13030</pub-id>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.2196/13030</pub-id><pub-id pub-id-type="pmcid">PMC6834235</pub-id><pub-id pub-id-type="pmid">31758792</pub-id></mixed-citation></ref><ref id="ref29"><label>[29]</label><mixed-citation publication-type="manual" publication-format="online"><collab>American Heart Association</collab>. <source>Target Heart Rates Chart</source>. Accessed: <season>Mar.</season>
+<day>9</day>, <year>2021</year>. [Online]. Available: <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.heart.org/en/healthy-living/fitness/fitness-basics/target-heart-rates">https://www.heart.org/en/healthy-living/fitness/fitness-basics/target-heart-rates</uri></mixed-citation></ref><ref id="ref30"><label>[30]</label><mixed-citation publication-type="confproc" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>A.</given-names>
+<surname>Guin</surname></string-name></person-group>, “<article-title>Travel time prediction using a seasonal autoregressive integrated moving average time series model</article-title>,” in <source specific-use="IEEE">Proc. IEEE Intell. Transp. Syst. Conf.</source>, <conf-date>Sep. 2006</conf-date>, pp. <fpage>493</fpage>–<lpage>498</lpage>.</mixed-citation></ref><ref id="ref31"><label>[31]</label><mixed-citation publication-type="journal" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>M.</given-names>
+<surname>Fernández-Delgado</surname></string-name>, <string-name name-style="western"><given-names>E.</given-names>
+<surname>Cernadas</surname></string-name>, <string-name name-style="western"><given-names>S.</given-names>
+<surname>Barro</surname></string-name>, and <string-name name-style="western"><given-names>D.</given-names>
+<surname>Amorim</surname></string-name></person-group>, “<article-title>Do we need hundreds of classifiers to solve real world classification problems?</article-title>” <source>J. Mach. Learn. Res.</source>, vol. <volume>15</volume>, no. <issue>1</issue>, pp. <fpage>3133</fpage>–<lpage>3181</lpage>, <year>2014</year>.</mixed-citation></ref><ref id="ref32"><label>[32]</label><mixed-citation publication-type="confproc" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>S.</given-names>
+<surname>Wang</surname></string-name>, <string-name name-style="western"><given-names>C.</given-names>
+<surname>Aggarwal</surname></string-name>, and <string-name name-style="western"><given-names>H.</given-names>
+<surname>Liu</surname></string-name></person-group>, “<article-title>Using a random forest to inspire a neural network and improving on it</article-title>,” in <source>Proc. SIAM Int. Conf. Data Mining</source>. <conf-loc>Houston, TX, USA</conf-loc>, <conf-date>2017</conf-date>, pp. <fpage>1</fpage>–<lpage>9</lpage>.</mixed-citation></ref><ref id="ref33"><label>[33]</label><mixed-citation publication-type="journal" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>W.-Y.</given-names>
+<surname>Loh</surname></string-name></person-group>, “<article-title>Classification and regression trees</article-title>,” <source>Wiley Interdiscipl. Rev., Data Mining Knowl. Discovery</source>, vol. <volume>1</volume>, no. <issue>1</issue>, pp. <fpage>14</fpage>–<lpage>23</lpage>, <year>2011</year>.</mixed-citation></ref><ref id="ref34"><label>[34]</label><mixed-citation publication-type="book" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>B.</given-names>
+<surname>Efron</surname></string-name> and <string-name name-style="western"><given-names>R.</given-names>
+<surname>Tibshirani</surname></string-name></person-group>, <source>An Introduction to the Bootstrap</source>. <publisher-loc>Boca Raton, FL, USA</publisher-loc>: <publisher-name>CRC Press</publisher-name>, <year>1994</year>.</mixed-citation></ref><ref id="ref35"><label>[35]</label><mixed-citation publication-type="confproc" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>M.</given-names>
+<surname>Hall</surname></string-name></person-group>, “<article-title>Correlation-based feature selection for discrete and numeric class machine learning</article-title>,” <source>Proc. 17th Int. Conf. Mach. Learn.</source>, <conf-date>2000</conf-date>, pp. <fpage>359</fpage>–<lpage>366</lpage>.</mixed-citation></ref><ref id="ref36"><label>[36]</label><mixed-citation publication-type="journal" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>S.</given-names>
+<surname>Lei</surname></string-name></person-group>, “<article-title>A feature selection method based on information gain and genetic algorithm</article-title>,” in <source>Proc. Int. Conf. Comput. Sci. Electron. Eng.</source>, vol. <volume>2</volume>, <conf-date>Mar. 2012</conf-date>, pp. <fpage>355</fpage>–<lpage>358</lpage>.</mixed-citation></ref><ref id="ref37"><label>[37]</label><mixed-citation publication-type="journal" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>A.</given-names>
+<surname>Behnamian</surname></string-name>, <string-name name-style="western"><given-names>K.</given-names>
+<surname>Millard</surname></string-name>, <string-name name-style="western"><given-names>S. N.</given-names>
+<surname>Banks</surname></string-name>, <string-name name-style="western"><given-names>L.</given-names>
+<surname>White</surname></string-name>, <string-name name-style="western"><given-names>M.</given-names>
+<surname>Richardson</surname></string-name>, and <string-name name-style="western"><given-names>J.</given-names>
+<surname>Pasher</surname></string-name></person-group>, “<article-title>A systematic approach for variable selection with random forests: Achieving stable variable importance values</article-title>,” <source specific-use="IEEE">IEEE Geosci. Remote Sens. Lett.</source>, vol. <volume>14</volume>, no. <issue>11</issue>, pp. <fpage>1988</fpage>–<lpage>1992</lpage>, <season>Nov.</season>
+<year>2017</year>.</mixed-citation></ref><ref id="ref38"><label>[38]</label><mixed-citation publication-type="journal" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>S.</given-names>
+<surname>Cohen</surname></string-name>, <string-name name-style="western"><given-names>E.</given-names>
+<surname>Ruppin</surname></string-name>, and <string-name name-style="western"><given-names>G.</given-names>
+<surname>Dror</surname></string-name></person-group>, “<article-title>Feature selection based on the Shapley value</article-title>,” in <source>Proc. Int. Joint Conf. Artif. Intell.</source>, vol. <volume>5</volume>, <conf-date>2005</conf-date>, pp. <fpage>665</fpage>–<lpage>670</lpage>.</mixed-citation></ref><ref id="ref39"><label>[39]</label><mixed-citation publication-type="confproc" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>S.</given-names>
+<surname>Lundberg</surname></string-name> and <string-name name-style="western"><given-names>S.</given-names>
+<surname>Lee</surname></string-name></person-group>, “<article-title>A unified approach to interpreting model predictions</article-title>,” in <source>Proc. Adv. Neural Inf. Process. Syst.</source>, <conf-date>2017</conf-date>, pp. <fpage>4765</fpage>–<lpage>4774</lpage>.</mixed-citation></ref><ref id="ref40"><label>[40]</label><mixed-citation publication-type="book" publication-format="online"><person-group person-group-type="author"><string-name name-style="western"><given-names>C.</given-names>
+<surname>Molnar</surname></string-name></person-group>. (<year>2019</year>). <source>Interpretable machine learning. A Guide for Making Black Box Models Explainable</source>. [Online]. Available: <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://christophm.github.io/interpretable-ml-book/">https://christophm.github.io/interpretable-ml-book/</uri></mixed-citation></ref><ref id="ref41"><label>[41]</label><mixed-citation publication-type="periodical" publication-format="online"><person-group person-group-type="author"><string-name name-style="western"><given-names>S. M.</given-names>
+<surname>Lundberg</surname></string-name>, <string-name name-style="western"><given-names>G. G.</given-names>
+<surname>Erion</surname></string-name>, and <string-name name-style="western"><given-names>S.-I.</given-names>
+<surname>Lee</surname></string-name></person-group>, “<article-title>Consistent individualized feature attribution for tree ensembles</article-title>,” <year>2018</year>, <source>arXiv:1802.03888</source>. [Online]. Available: <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://arxiv.org/abs/1802.03888">http://arxiv.org/abs/1802.03888</uri></mixed-citation></ref><ref id="ref42"><label>[42]</label><mixed-citation publication-type="manual" publication-format="online">(<year>2015</year>). <source>Scikit-Learn Machine Learning in Python</source>. [Online]. Available: <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://scikit-learn.org/">http://scikit-learn.org/</uri></mixed-citation></ref><ref id="ref43"><label>[43]</label><mixed-citation publication-type="book" publication-format="online"><person-group person-group-type="author"><string-name name-style="western"><given-names>F.</given-names>
+<surname>Chollet</surname></string-name></person-group><etal/> (<year>2015</year>). <source>Keras</source>. [Online]. Available: <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://github.com/fchollet/keras">https://github.com/fchollet/keras</uri></mixed-citation></ref><ref id="ref44"><label>[44]</label><mixed-citation publication-type="journal" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>R.</given-names>
+<surname>Hyndman</surname></string-name> and <string-name name-style="western"><given-names>Y.</given-names>
+<surname>Khandakar</surname></string-name></person-group>, “<article-title>Automatic time series forecasting: The forecast package for R</article-title>,” <source>J. Stat. Softw.</source>, vol. <volume>26</volume>, no. <issue>3</issue>, pp. <fpage>1</fpage>–<lpage>22</lpage>, <year>2008</year>.19777145</mixed-citation></ref><ref id="ref45"><label>[45]</label><mixed-citation publication-type="journal" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>J. A. K.</given-names>
+<surname>Suykens</surname></string-name> and <string-name name-style="western"><given-names>J.</given-names>
+<surname>Vandewalle</surname></string-name></person-group>, “<article-title>Least squares support vector machine classifiers</article-title>,” <source>Neural Process. Lett.</source>, vol. <volume>9</volume>, no. <issue>3</issue>, pp. <fpage>293</fpage>–<lpage>300</lpage>, <year>1999</year>.</mixed-citation></ref><ref id="ref46"><label>[46]</label><mixed-citation publication-type="journal" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>J. H.</given-names>
+<surname>Friedman</surname></string-name></person-group>, “<article-title>Greedy function approximation: A gradient boosting machine</article-title>,” <source>Ann. Statist.</source>, vol. <volume>29</volume>, no. <issue>5</issue>, pp. <fpage>1189</fpage>–<lpage>1232</lpage>, <season>Oct.</season>
+<year>2001</year>.</mixed-citation></ref><ref id="ref47"><label>[47]</label><mixed-citation publication-type="journal" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>S.</given-names>
+<surname>Hochreiter</surname></string-name> and <string-name name-style="western"><given-names>J.</given-names>
+<surname>Schmidhuber</surname></string-name></person-group>, “<article-title>Long short-term memory</article-title>,” <source>Neural Comput.</source>, vol. <volume>9</volume>, no. <issue>8</issue>, pp. <fpage>1735</fpage>–<lpage>1780</lpage>, <year>1998</year>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1162/neco.1997.9.8.1735</pub-id><pub-id pub-id-type="pmid">9377276</pub-id></mixed-citation></ref><ref id="ref48"><label>[48]</label><mixed-citation publication-type="periodical" publication-format="online"><person-group person-group-type="author"><string-name name-style="western"><given-names>D. P.</given-names>
+<surname>Kingma</surname></string-name> and <string-name name-style="western"><given-names>J.</given-names>
+<surname>Ba</surname></string-name></person-group>, “<article-title>Adam: A method for stochastic optimization</article-title>,” <year>2014</year>, <source>arXiv:1412.6980</source>. [Online]. Available: <uri xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://arxiv.org/abs/1412.6980">http://arxiv.org/abs/1412.6980</uri></mixed-citation></ref><ref id="ref49"><label>[49]</label><mixed-citation publication-type="journal" publication-format="print"><person-group person-group-type="author"><string-name name-style="western"><given-names>B. L.</given-names>
+<surname>Welch</surname></string-name></person-group>, “<article-title>The generalization of student’s’ problem when several different population variances are involved</article-title>,” <source>Biometrika</source>, vol. <volume>34</volume>, no. <issue>1</issue>, pp. <fpage>28</fpage>–<lpage>35</lpage>, <year>1947</year>.<pub-id pub-id-type="pmid">20287819</pub-id><pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/biomet/34.1-2.28</pub-id></mixed-citation></ref></ref-list></back></article>

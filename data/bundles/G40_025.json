@@ -1,0 +1,238 @@
+{
+  "paper_id": "G40_025",
+  "title": "Predicting optimal CPAP by neural network reduces titration failure: a randomized study",
+  "tool": "Artificial neural network CPAP pressure predictor (academic)",
+  "search_terms": [
+    "ANN-guided CPAP titration",
+    "CPAP pressure predictor",
+    "artificial neural network"
+  ],
+  "pubmed_title_match": 1.0,
+  "pubmed": {
+    "pmid": "19259717",
+    "title": "Predicting optimal CPAP by neural network reduces titration failure: a randomized study.",
+    "journal": "Sleep & breathing = Schlaf & Atmung",
+    "abstract": "PURPOSE: Continuous positive airway pressure (CPAP) is considered the standard therapy for obstructive sleep apnea syndrome. In the absence of standard protocol, CPAP titration may be unsuccessful. The purpose of this study was to test the hypothesis that application of an artificial neural network (ANN) to CPAP titration would achieve an optimal CPAP pressure within a shorter time interval and would lead to a decrease in CPAP titration failure. METHODS: One hundred fifteen patients were randomized 1:1 to either conventional CPAP titration (n = 58) or to an ANN-guided CPAP titration (n = 57). Both groups were assessed for time to optimal CPAP pressure, for titration failure, and for CPAP compliance therapy. RESULTS: Patients in the ANN-guided CPAP titration arm were able to achieve optimal CPAP at a shorter time interval compared to the conventional group (198.7 +/- 143.8 min versus 284.0 +/- 126.5 min) (p < 0.001). There was also a lower titration failure in patients randomized to the ANN-guided CPAP titration arm (16%) compared to the conventional arm (36%) (p = 0.02). Compliance with treatment did not differ across the two arms. CONCLUSIONS: The use of ANN for guiding CPAP titration may be superior to the conventional method in maximizing the time to achieve optimal CPAP and in reducing CPAP titration failure.",
+    "article_date_electronic": "2009-03-04",
+    "journal_issue_date": "2009-11",
+    "history": {
+      "received": "2008-10-17",
+      "accepted": "2009-01-25",
+      "revised": "2009-01-11",
+      "entrez": "2009-03-05",
+      "pubmed": "2009-03-05"
+    },
+    "doi": "10.1007/s11325-009-0247-5",
+    "pmcid": null,
+    "databank_ids": [],
+    "crossref_online": [
+      "2009-03-04",
+      "published-online"
+    ]
+  },
+  "fulltext_note": "no PMCID",
+  "fulltext_snippets": [],
+  "registries": [],
+  "followon_registry_candidates": [
+    {
+      "nct": "NCT02875509",
+      "title": "Wound Inflammatory Cells After Cardiac Surgery",
+      "start": "1998-03",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "Turku University Hospital"
+    },
+    {
+      "nct": "NCT00610467",
+      "title": "Combined MRI and Optical Imaging to Improved Breast Cancer Diagnosis",
+      "start": "2006-10-01",
+      "start_type": "ACTUAL",
+      "status": "TERMINATED",
+      "sponsor": "University of California, Irvine"
+    },
+    {
+      "nct": "NCT00497640",
+      "title": "CPAP Titration Using an Artificial Neural Network: A Randomized Controlled Study",
+      "start": "2007-05",
+      "start_type": "ACTUAL",
+      "status": "WITHDRAWN",
+      "sponsor": "State University of New York at Buffalo"
+    },
+    {
+      "nct": "NCT00956189",
+      "title": "Identification and Treatment Response Prediction of Antipsychotic-Related Metabolic Syndrome",
+      "start": "2009-11",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "National Taiwan University Hospital"
+    },
+    {
+      "nct": "NCT01826760",
+      "title": "Study of the Model to Predict 3-month Mortality Risk of Acute-on-chronic Hepatitis B Liver Failure",
+      "start": "2010-04",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "Wenzhou Medical University"
+    },
+    {
+      "nct": "NCT01286636",
+      "title": "Artificial Neural Network Directed Therapy of Severe Obstructive Sleep Apnea",
+      "start": "2011-01",
+      "start_type": null,
+      "status": "WITHDRAWN",
+      "sponsor": "State University of New York at Buffalo"
+    },
+    {
+      "nct": "NCT01870258",
+      "title": "Myocardial Infarction Prediction",
+      "start": "2011-01",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "Shiraz University of Medical Sciences"
+    },
+    {
+      "nct": "NCT03257020",
+      "title": "The Diagnostic Performance of BMO-MRW and RNFL Thickness and Their Combinational Index Using Artificial Neural Network",
+      "start": "2015-08-01",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "Pusan National University Hospital"
+    },
+    {
+      "nct": "NCT02682875",
+      "title": "The Evaluation With Artificial Neural Network of Pain Scales in Children (ANN)",
+      "start": "2015-11",
+      "start_type": null,
+      "status": "UNKNOWN",
+      "sponsor": "Cukurova University"
+    },
+    {
+      "nct": "NCT02765958",
+      "title": "Analyze Sleep Stages by Portable ECG Device",
+      "start": "2016-05-04",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "Far Eastern Memorial Hospital"
+    },
+    {
+      "nct": "NCT04423497",
+      "title": "ESTIMATION OF BALANCE STATUS IN HEMIPARETICS",
+      "start": "2016-07-31",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "Pamukkale University"
+    },
+    {
+      "nct": "NCT04234880",
+      "title": "High-resolution Phosphocreatine and Creatine Mapping of Human Muscle and Brain",
+      "start": "2018-01-01",
+      "start_type": "ACTUAL",
+      "status": "RECRUITING",
+      "sponsor": "Hugo W. Moser Research Institute at Kennedy Krieger, Inc."
+    },
+    {
+      "nct": "NCT04859530",
+      "title": "Automated Cervical Cancer Screening Using a Smartphone-based Artificial Intelligence Classifier",
+      "start": "2018-08-01",
+      "start_type": "ACTUAL",
+      "status": "RECRUITING",
+      "sponsor": "Prof. Patrick Petignat"
+    },
+    {
+      "nct": "NCT05222594",
+      "title": "Computational Neuroscience of Language Processing in the Human Brain",
+      "start": "2021-04-02",
+      "start_type": "ACTUAL",
+      "status": "RECRUITING",
+      "sponsor": "Massachusetts General Hospital"
+    },
+    {
+      "nct": "NCT04883294",
+      "title": "Validation of the Diagnostic Accuracy of the Electronic Nose in the Detection of Thyroid Cancer",
+      "start": "2021-05-01",
+      "start_type": "ESTIMATED",
+      "status": "UNKNOWN",
+      "sponsor": "Maastricht University Medical Center"
+    }
+  ],
+  "fda_510k_candidates": [],
+  "later_paper_candidates": [
+    {
+      "pmid": "36856067",
+      "pmcid": "PMC10315608",
+      "title": "Application of artificial intelligence in the diagnosis of sleep apnea.",
+      "first_publication_date": "2023-07-01",
+      "abstract_start": " Study objectives Machine learning (ML) models have been employed in the setting of sleep disorders. This review aims to summarize the existing data about the role of ML techniques in the diagnosis, classification, and treatment of sleep-related breathing disorders. Methods A systematic search in Medline, EMBASE, and Cochrane databases through January 2022 was performed. Results Our search strategy revealed 132 studi"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Artificial Neural Network and Genetic Algorithm-Based Multi-Objective Optimization of EDM Process Parameters for Sustainable Machining of hastelloy Using Biodegradable",
+      "first_publication_date": "2026-12-03",
+      "abstract_start": " Abstract   Electrical discharge machining (EDM) of nickel-based superalloys remains challenging because the machining responses are governed by complex interactions between discharge energy and dielectric characteristics. In the present investigation, sustainable EDM machining of Hastelloy C-276 was performed using biodegradable neem oil as the dielectric medium to improve machining efficiency and surface integrity."
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Effects of mixing speed and phosphite antioxidant content on high-impact polystyrene: experiments and neural network modelling",
+      "first_publication_date": "2026-12-04",
+      "abstract_start": " Abstract   High-impact polystyrene (HIPS) is a tough plastic used in packaging and appliances, and its properties depend on both formulation and processing. We studied how a phosphite antioxidant (0, 0.01, 0.02 and 0.03 wt%) and the speed at which it was mixed with the polymer (30, 40, 50 and 60 rpm) affect impact strength, melt flow and softening temperature, using a full factorial design of 16 conditions. Adding a"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Explainable ANN-SHAP Modelling and Metaheuristic Optimisation for Wire-Breakage Prediction in WEDM of Inconel 718",
+      "first_publication_date": "2026-12-08",
+      "abstract_start": " Abstract   Wire breakage during Wire Electrical Discharge Machining (WEDM) of Inconel 718 interrupts machining and reduces process reliability. This study develops an explainable artificial neural network (ANN)-based framework integrating SHapley Additive exPlanations (SHAP), particle swarm optimisation (PSO), genetic algorithm (GA), and hybrid PSO–GA for wire-breakage prediction and parameter optimisation. A full f"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Phase-Aware, Explainable and Edge-Deployable Fault Diagnosis of Three-Phase Induction Motors Using Hybrid Machine Learning and Physics-Informed Features Under Practical Load Conditions",
+      "first_publication_date": "2026-12-08",
+      "abstract_start": "Early identification of stator inter-turn short circuits and broken rotor bars is essential to avoid unplanned outages of industrial induction motors (IMs). This paper presents a simulation-driven framework that detects, localizes and classifies these faults in a 45 kW submersible IM. The motor is modeled in MATLAB/Simulink in the d–q reference frame, including stator inter-turn and broken-rotor-bar faults, and is su"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "<span data-teams=\"true\">A Digital Twin-Based ANN–Walrus Optimization Framework for Real-Time Voltage Stability Prediction and Reactive Power Pricing in Deregulated Power Systems",
+      "first_publication_date": "2026-12-08",
+      "abstract_start": "Voltage stability and reactive power management have become increasingly important challenges in deregulated power systems due to the growing integration of renewable energy resources, fluctuating load demands, and evolving market conditions. This study proposes a Digital Twin-Based Artificial Neural Network and Walrus Optimization Algorithm (ANN - WaOA) framework for real-time voltage stability prediction and reacti"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Estimating Daily Actual Evapotranspiration Between Satellite Overpasses: Machine Learning Versus Temporal Interpolation",
+      "first_publication_date": "2026-12-08",
+      "abstract_start": "This study investigates machine learning as an alternative to temporal interpolation for estimating daily actual evapotranspiration (ETₐ) between satellite overpasses. Using a 769-day dataset from the Lower Seyhan Plain, Türkiye, artificial neural network (ANN), support vector regression (SVM), and random forest (RF) models were trained on METRIC-derived ETₐ from 38 satellite overpass days to estimate ETₐ for 731 non"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "New-onset delirium in ICU patients with pulmonary embolism: incidence, right-heart load, and a temporally validated prediction model",
+      "first_publication_date": "2026-12-09",
+      "abstract_start": " Abstract   Background Delirium is common in critically ill patients and is associated with adverse outcomes, but its occurrence in patients admitted to the intensive care unit (ICU) with acute pulmonary embolism (PE) is poorly characterised, and no validated prediction tool exists for this population. We aimed to develop and internally validate an interpretable machine learning model that predicts new-onset delirium"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Artificial Neural Network-Driven Prediction of Compressive Strength of Concrete",
+      "first_publication_date": "2026-12-09",
+      "abstract_start": " Abstract   Concrete remains the most widely used construction material worldwide due to its strength, durability, and versatility. However, traditional methods for assessing its properties are often slow, expensive, and resource-intensive. As the construction industry moves toward faster completion times, sustainability, and digital transformation, there is a growing need for intelligent systems that can quickly and"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Variational and Neural Network Predictive Modelling of Aggregated Viscoelastic Nanofluid through Convergent-Divergent Porous Channel",
+      "first_publication_date": "2026-12-10",
+      "abstract_start": " Abstract   Blood flow through arteries often narrows or widens along its path, resembling a convergent-divergent channel (C-D channel). Such channels are useful to study flow through diseased or stenosed arterial segments. Motivated by this analogy, this work investigates the irreversibility analysis of a second-grade viscoelastic nanofluid, representing blood infused with titanium dioxide ($TiO_2$) nanoparticles, t"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Machine-learning Prediction of Atomized Droplet Size for Spray Drying Process Design and Particle Engineering",
+      "first_publication_date": "2026-12-10",
+      "abstract_start": " Abstract   Spray drying is central to pharmaceutical particle engineering because atomization and droplet drying govern spray-dried particle formation, powder attribute development, and downstream manufacturability. However, predictive tools that connect nozzle geometry and operating conditions to droplet-size control remain limited. This study developed and evaluated machine-learning-based approaches to predict spr"
+    }
+  ]
+}

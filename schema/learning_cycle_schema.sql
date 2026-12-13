@@ -1,4 +1,4 @@
--- A3 learning-cycle schema: object-centric event log in three tables
+-- Learning-cycle schema: object-centric event log in three tables
 -- (object, event, event_object), as described on slides 3 and 13 of the
 -- course project deck. One cycle = the events sharing a cycle_id.
 

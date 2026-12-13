@@ -1,0 +1,280 @@
+paper_id,step,adjudicated_value,adjudication_basis,adjudication_source,confidence,notes
+G40_007,obs_develop_validate,u,agreed (both coders); not re-verified,"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0255261
+https://clinicaltrials.gov/study/NCT02865967
+https://clinicaltrials.gov/study/NCT06062433
+https://www.mayo.edu/research/clinical-trials/cls-20559268
+https://www.sciencedirect.com/science/article/pii/S0027968426000647
+https://pubmed.ncbi.nlm.nih.gov/41453519/",medium,
+G40_007,obs_approve,2016-07-08,agreed (both coders); not re-verified,"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0255261
+https://clinicaltrials.gov/study/NCT02865967
+https://clinicaltrials.gov/study/NCT06062433
+https://www.mayo.edu/research/clinical-trials/cls-20559268
+https://www.sciencedirect.com/science/article/pii/S0027968426000647
+https://pubmed.ncbi.nlm.nih.gov/41453519/",medium,"outcome=review/approval reported in the cited public record Recorded date (day precision): PLOS ONE states Mayo IRB #15-004435 approved the study on July 8, 2016."
+G40_007,obs_deploy_or_start,2016-12-13,agreed; spot-check: confirmed,"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0255261
+https://clinicaltrials.gov/study/NCT02865967
+https://clinicaltrials.gov/study/NCT06062433
+https://www.mayo.edu/research/clinical-trials/cls-20559268
+https://www.sciencedirect.com/science/article/pii/S0027968426000647
+https://pubmed.ncbi.nlm.nih.gov/41453519/",high,"Spot-check: PLOS ONE: one-year RCT 'Dec 13, 2016, to Dec 12, 2017'. Registry start 2016-08 (month)."
+G40_007,obs_evaluation_end,2017-12-12,agreed (both coders); not re-verified,"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0255261
+https://clinicaltrials.gov/study/NCT02865967
+https://clinicaltrials.gov/study/NCT06062433
+https://www.mayo.edu/research/clinical-trials/cls-20559268
+https://www.sciencedirect.com/science/article/pii/S0027968426000647
+https://pubmed.ncbi.nlm.nih.gov/41453519/",medium,
+G40_007,obs_publish,2021-08-02,agreed; publish audit: consistent with PubMed,"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0255261
+https://clinicaltrials.gov/study/NCT02865967
+https://clinicaltrials.gov/study/NCT06062433
+https://www.mayo.edu/research/clinical-trials/cls-20559268
+https://www.sciencedirect.com/science/article/pii/S0027968426000647
+https://pubmed.ncbi.nlm.nih.gov/41453519/
+https://pubmed.ncbi.nlm.nih.gov/34339438/",high,Publish audit: PubMed PMID 34339438: ArticleDate(Electronic)=2021-08-02; Entrez=2021-08-02
+G40_007,obs_post_evaluation,2023-12-05,agreed (both coders); not re-verified,"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0255261
+https://clinicaltrials.gov/study/NCT02865967
+https://clinicaltrials.gov/study/NCT06062433
+https://www.mayo.edu/research/clinical-trials/cls-20559268
+https://www.sciencedirect.com/science/article/pii/S0027968426000647
+https://pubmed.ncbi.nlm.nih.gov/41453519/
+https://ichgcp.net/clinical-trials-registry/NCT06062433",medium,
+G40_007,C1_loop_closed,yes,agreed (both coders); not re-verified,"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0255261
+https://clinicaltrials.gov/study/NCT02865967
+https://clinicaltrials.gov/study/NCT06062433
+https://www.mayo.edu/research/clinical-trials/cls-20559268
+https://www.sciencedirect.com/science/article/pii/S0027968426000647
+https://pubmed.ncbi.nlm.nih.gov/41453519/
+https://ichgcp.net/clinical-trials-registry/NCT06062433",medium,
+G40_007,S1_sustained,yes,agreed (both coders); not re-verified,"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0255261
+https://clinicaltrials.gov/study/NCT02865967
+https://clinicaltrials.gov/study/NCT06062433
+https://www.mayo.edu/research/clinical-trials/cls-20559268
+https://www.sciencedirect.com/science/article/pii/S0027968426000647
+https://pubmed.ncbi.nlm.nih.gov/41453519/
+https://ichgcp.net/clinical-trials-registry/NCT06062433",medium,
+G40_025,obs_develop_validate,u,agreed (both coders); not re-verified,https://pubmed.ncbi.nlm.nih.gov/19259717/,medium,
+G40_025,obs_approve,-,agreed (both coders); not re-verified,https://pubmed.ncbi.nlm.nih.gov/19259717/,medium,"outcome=public decision/date not located No public evidence for this event was located in the cited article, registry, or related records reviewed through 2026-12-11."
+G40_025,obs_deploy_or_start,u,agreed (both coders); not re-verified,https://pubmed.ncbi.nlm.nih.gov/19259717/,medium,
+G40_025,obs_evaluation_end,u,agreed; spot-check: confirmed,https://pubmed.ncbi.nlm.nih.gov/19259717/,high,"Spot-check: Abstract reports 115 randomized patients, no calendar dates; paper received 2008-10-17."
+G40_025,obs_publish,2009-03-04,agreed; spot-check: confirmed,"https://pubmed.ncbi.nlm.nih.gov/19259717/
+https://link.springer.com/article/10.1007/s11325-009-0247-5",high,Spot-check: PubMed ArticleDate (Electronic) 2009-03-04.
+G40_025,obs_post_evaluation,-,agreed (both coders); not re-verified,"https://pubmed.ncbi.nlm.nih.gov/19259717/
+https://link.springer.com/article/10.1007/s11325-009-0247-5
+https://ichgcp.net/clinical-trials-registry/NCT00497640",medium,
+G40_025,C1_loop_closed,unknown,disagreement -> coder2 value adopted [T1],derived from the adjudicated obs_post_evaluation row of the same paper (see its sources),high,
+G40_025,S1_sustained,unknown,agreed (both coders); not re-verified,"https://pubmed.ncbi.nlm.nih.gov/19259717/
+https://link.springer.com/article/10.1007/s11325-009-0247-5
+https://ichgcp.net/clinical-trials-registry/NCT00497640",medium,
+G40_033,obs_develop_validate,u,agreed (both coders); not re-verified,"https://pmc.ncbi.nlm.nih.gov/articles/PMC5687546/
+https://clinicaltrials.gov/study/NCT03015454
+https://bmjopenrespres.bmj.com/content/4/1/e000234
+https://pubmed.ncbi.nlm.nih.gov/29435343/",medium,
+G40_033,obs_approve,u,agreed (both coders); not re-verified,"https://pmc.ncbi.nlm.nih.gov/articles/PMC5687546/
+https://clinicaltrials.gov/study/NCT03015454
+https://bmjopenrespres.bmj.com/content/4/1/e000234",medium,outcome=IRB/ethics approval or exemption reported.
+G40_033,obs_deploy_or_start,2016-12,agreed (both coders); not re-verified,"https://pmc.ncbi.nlm.nih.gov/articles/PMC5687546/
+https://clinicaltrials.gov/study/NCT03015454
+https://bmjopenrespres.bmj.com/content/4/1/e000234
+https://pubmed.ncbi.nlm.nih.gov/29435343/",medium,
+G40_033,obs_evaluation_end,2017-02,agreed (both coders); not re-verified,"https://pmc.ncbi.nlm.nih.gov/articles/PMC5687546/
+https://clinicaltrials.gov/study/NCT03015454
+https://bmjopenrespres.bmj.com/content/4/1/e000234
+https://pubmed.ncbi.nlm.nih.gov/29435343/",medium,
+G40_033,obs_publish,2017-11-09,agreed; publish audit: consistent with PubMed,"https://pmc.ncbi.nlm.nih.gov/articles/PMC5687546/
+https://clinicaltrials.gov/study/NCT03015454
+https://bmjopenrespres.bmj.com/content/4/1/e000234
+https://pubmed.ncbi.nlm.nih.gov/29435343/
+https://pubmed.ncbi.nlm.nih.gov/29435343/",high,Publish audit: PubMed PMID 29435343: ArticleDate(Electronic)=2017-11-09; Entrez=2018-02-14
+G40_033,obs_post_evaluation,u,disagreement -> adjudicator value (differs from both coders) [T2],https://pmc.ncbi.nlm.nih.gov/articles/PMC7245419/,medium,kind=continue; scope=product at other sites; observed use through mid-2018.
+G40_033,C1_loop_closed,yes,disagreement -> coder2 value adopted [T2],derived from the adjudicated obs_post_evaluation row of the same paper (see its sources),medium,
+G40_033,S1_sustained,yes,disagreement -> coder2 value adopted [T2],derived from the adjudicated obs_post_evaluation row of the same paper (see its sources),medium,
+G40_049,obs_develop_validate,u,agreed (both coders); not re-verified,"https://pubmed.ncbi.nlm.nih.gov/36892545/
+https://clinicaltrials.gov/study/NCT04555135",medium,
+G40_049,obs_approve,u,agreed; spot-check: not verifiable,"https://pubmed.ncbi.nlm.nih.gov/36892545/
+https://clinicaltrials.gov/study/NCT04555135
+https://www.wjgnet.com/2644-3260/full/v4/i1/1.htm",medium,"outcome=IRB/ethics approval or exemption reported. Spot-check: Coders' source (wjgnet.com) returned HTTP 403 to the adjudicator; PubMed abstract has no ethics statement. Value retained, confidence medium."
+G40_049,obs_deploy_or_start,2020-09-28,agreed (both coders); not re-verified,"https://pubmed.ncbi.nlm.nih.gov/36892545/
+https://clinicaltrials.gov/study/NCT04555135",medium,
+G40_049,obs_evaluation_end,2021-09-24,agreed (both coders); not re-verified,"https://pubmed.ncbi.nlm.nih.gov/36892545/
+https://clinicaltrials.gov/study/NCT04555135",medium,
+G40_049,obs_publish,2023-03-09,agreed; publish audit: consistent with PubMed,"https://pubmed.ncbi.nlm.nih.gov/36892545/
+https://clinicaltrials.gov/study/NCT04555135
+https://pubmed.ncbi.nlm.nih.gov/36892545/",high,Publish audit: PubMed PMID 36892545: ArticleDate(Electronic)=2023-03-09; Entrez=2023-03-09
+G40_049,obs_post_evaluation,-,agreed (both coders); not re-verified,"https://pubmed.ncbi.nlm.nih.gov/36892545/
+https://clinicaltrials.gov/study/NCT04555135
+https://ichgcp.net/clinical-trials-registry/NCT04555135",medium,
+G40_049,C1_loop_closed,unknown,disagreement -> coder2 value adopted [T1],derived from the adjudicated obs_post_evaluation row of the same paper (see its sources),high,
+G40_049,S1_sustained,unknown,agreed (both coders); not re-verified,"https://pubmed.ncbi.nlm.nih.gov/36892545/
+https://clinicaltrials.gov/study/NCT04555135
+https://ichgcp.net/clinical-trials-registry/NCT04555135",medium,
+G40_051,obs_develop_validate,u,agreed (both coders); not re-verified,"https://pubmed.ncbi.nlm.nih.gov/33958795/
+https://clinicaltrials.gov/study/NCT04000087
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11975989/
+https://pubmed.ncbi.nlm.nih.gov/39454741/
+https://www.nature.com/articles/s41591-021-01335-4",medium,
+G40_051,obs_approve,u,disagreement -> coder1 value adopted [T5],"https://www.nature.com/articles/s41591-021-01335-4
+https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K232699
+https://anumana.ai/anumana-receives-u-s-fda-510k-clearance-for-ecg-ai-algorithm-to-detect-low-ejection-fraction/",medium,outcome=approved (ethics; date not public).
+G40_051,obs_deploy_or_start,2019-08-05,disagreement -> coder1 value adopted [T5],"https://pmc.ncbi.nlm.nih.gov/articles/PMC11975989/
+https://clinicaltrials.gov/api/v2/studies/NCT04000087",medium,"Registry start 2019-06-26 (actual). Note: coder1's source list for G40_051 includes PMID 39454741, which is an unrelated biochemistry article (citation error)."
+G40_051,obs_evaluation_end,2020-03-31,agreed (both coders); not re-verified,"https://pubmed.ncbi.nlm.nih.gov/33958795/
+https://clinicaltrials.gov/study/NCT04000087
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11975989/
+https://pubmed.ncbi.nlm.nih.gov/39454741/
+https://ichgcp.net/clinical-trials-registry/NCT04000087",medium,
+G40_051,obs_publish,2021-05-06,agreed; publish audit: consistent with PubMed,"https://pubmed.ncbi.nlm.nih.gov/33958795/
+https://clinicaltrials.gov/study/NCT04000087
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11975989/
+https://pubmed.ncbi.nlm.nih.gov/39454741/
+https://www.nature.com/articles/s41591-021-01335-4
+https://pubmed.ncbi.nlm.nih.gov/33958795/",high,Publish audit: PubMed PMID 33958795: ArticleDate(Electronic)=2021-05-06; Entrez=2021-05-07
+G40_051,obs_post_evaluation,u,agreed (both coders); not re-verified,"https://pubmed.ncbi.nlm.nih.gov/33958795/
+https://clinicaltrials.gov/study/NCT04000087
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11975989/
+https://pubmed.ncbi.nlm.nih.gov/39454741/
+https://www.accessdata.fda.gov/cdrh_docs/pdf25/K250652.pdf
+https://anumana.ai/faqs/",medium,
+G40_051,C1_loop_closed,yes,agreed; spot-check: confirmed (basis differs),"https://pubmed.ncbi.nlm.nih.gov/33958795/
+https://clinicaltrials.gov/study/NCT04000087
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11975989/
+https://pubmed.ncbi.nlm.nih.gov/39454741/
+https://www.accessdata.fda.gov/cdrh_docs/pdf25/K250652.pdf
+https://anumana.ai/faqs/",high,Spot-check: Coders agree 'yes' on different grounds (coder1: cost-effectiveness reanalysis; coder2: product revision). Adjudicated basis: Anumana ECG-AI LEF K232699/K250652 (revise).
+G40_051,S1_sustained,yes,disagreement -> coder2 value adopted [T2],"https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/pmn.cfm?ID=K232699
+https://www.accessdata.fda.gov/cdrh_docs/pdf25/K250652.pdf
+https://anumana.ai/anumana-receives-u-s-fda-510k-clearance-for-ecg-ai-algorithm-to-detect-low-ejection-fraction/",medium,scope=product (commercial descendant).
+G40_064,obs_develop_validate,u,agreed (both coders); not re-verified,"https://pmc.ncbi.nlm.nih.gov/articles/PMC10507590/
+https://clinicaltrials.gov/study/NCT05838456
+https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN170073.pdf
+https://pubmed.ncbi.nlm.nih.gov/37572556/
+https://pubmed.ncbi.nlm.nih.gov/37721738/",medium,
+G40_064,obs_approve,2018-02-13,disagreement -> coder1 value adopted [T5],"https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfpmn/denovo.cfm?ID=DEN170073
+https://pmc.ncbi.nlm.nih.gov/articles/PMC10507590/
+https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223042.pdf",medium,"outcome=approved (De Novo granted). IRB approval also exists, undated."
+G40_064,obs_deploy_or_start,2021-01-01,agreed (both coders); not re-verified,"https://pmc.ncbi.nlm.nih.gov/articles/PMC10507590/
+https://clinicaltrials.gov/study/NCT05838456
+https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN170073.pdf
+https://pubmed.ncbi.nlm.nih.gov/37572556/
+https://pubmed.ncbi.nlm.nih.gov/37721738/",medium,
+G40_064,obs_evaluation_end,2022-02-27,agreed; spot-check: confirmed,"https://pmc.ncbi.nlm.nih.gov/articles/PMC10507590/
+https://clinicaltrials.gov/study/NCT05838456
+https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN170073.pdf
+https://pubmed.ncbi.nlm.nih.gov/37572556/
+https://pubmed.ncbi.nlm.nih.gov/37721738/",high,"Spot-check: PMC10507590: trial 'from January 1, 2021, through February 27, 2022'. Registry primary completion 2022-02-28."
+G40_064,obs_publish,2023-09-18,agreed; publish audit: consistent with PubMed,"https://pmc.ncbi.nlm.nih.gov/articles/PMC10507590/
+https://clinicaltrials.gov/study/NCT05838456
+https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN170073.pdf
+https://pubmed.ncbi.nlm.nih.gov/37572556/
+https://pubmed.ncbi.nlm.nih.gov/37721738/
+https://pubmed.ncbi.nlm.nih.gov/37721738/",high,Publish audit: PubMed PMID 37721738: ArticleDate(Electronic)=None; Entrez=2023-09-18
+G40_064,obs_post_evaluation,u,disagreement -> coder2 value adopted [T5],"https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223042.pdf
+https://pubmed.ncbi.nlm.nih.gov/37572556/",medium,kind=revise; scope=product. Clearance letter 2022-10-21 = upper bound.
+G40_064,C1_loop_closed,yes,agreed; spot-check: confirmed (basis: K223042 revision),"https://pmc.ncbi.nlm.nih.gov/articles/PMC10507590/
+https://clinicaltrials.gov/study/NCT05838456
+https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN170073.pdf
+https://pubmed.ncbi.nlm.nih.gov/37572556/
+https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223042.pdf",high,"Spot-check: See adjudicated event 6 (u, revise)."
+G40_064,S1_sustained,yes,agreed (both coders); not re-verified,"https://pmc.ncbi.nlm.nih.gov/articles/PMC10507590/
+https://clinicaltrials.gov/study/NCT05838456
+https://www.accessdata.fda.gov/cdrh_docs/reviews/DEN170073.pdf
+https://pubmed.ncbi.nlm.nih.gov/37572556/
+https://www.accessdata.fda.gov/cdrh_docs/pdf22/K223042.pdf",medium,
+G40_067,obs_develop_validate,u,agreed (both coders); not re-verified,"https://pubmed.ncbi.nlm.nih.gov/36519564/
+https://clinicaltrials.gov/study/NCT04710251
+https://www.tandfonline.com/doi/full/10.1080/00365521.2022.2154616",medium,
+G40_067,obs_approve,u,agreed (both coders); not re-verified,"https://pubmed.ncbi.nlm.nih.gov/36519564/
+https://clinicaltrials.gov/study/NCT04710251
+https://www.tandfonline.com/doi/full/10.1080/00365521.2022.2154616",medium,outcome=IRB/ethics approval or exemption reported.
+G40_067,obs_deploy_or_start,2021-03-05,disagreement -> coder1 value adopted [T5],"https://pubmed.ncbi.nlm.nih.gov/36519564/
+https://clinicaltrials.gov/api/v2/studies/NCT04710251",medium,Tool first in use 2021-04-29. Registry start 2021-03-01 is ESTIMATED (record never updated).
+G40_067,obs_evaluation_end,2021-06-30,agreed (both coders); not re-verified,"https://pubmed.ncbi.nlm.nih.gov/36519564/
+https://clinicaltrials.gov/study/NCT04710251
+https://www.tandfonline.com/doi/full/10.1080/00365521.2022.2154616",medium,
+G40_067,obs_publish,2022-12-15,agreed; publish audit: consistent with PubMed,"https://pubmed.ncbi.nlm.nih.gov/36519564/
+https://clinicaltrials.gov/study/NCT04710251
+https://www.tandfonline.com/doi/full/10.1080/00365521.2022.2154616
+https://pubmed.ncbi.nlm.nih.gov/36519564/",high,Publish audit: PubMed PMID 36519564: ArticleDate(Electronic)=2022-12-15; Entrez=2022-12-15
+G40_067,obs_post_evaluation,-,agreed (both coders); not re-verified,"https://pubmed.ncbi.nlm.nih.gov/36519564/
+https://clinicaltrials.gov/study/NCT04710251
+https://www.tandfonline.com/doi/full/10.1080/00365521.2022.2154616
+https://ichgcp.net/clinical-trials-registry/NCT04710251",medium,
+G40_067,C1_loop_closed,unknown,disagreement -> coder2 value adopted [T1],derived from the adjudicated obs_post_evaluation row of the same paper (see its sources),high,
+G40_067,S1_sustained,unknown,agreed (both coders); not re-verified,"https://pubmed.ncbi.nlm.nih.gov/36519564/
+https://clinicaltrials.gov/study/NCT04710251
+https://www.tandfonline.com/doi/full/10.1080/00365521.2022.2154616
+https://ichgcp.net/clinical-trials-registry/NCT04710251",medium,
+G40_070,obs_develop_validate,u,agreed (both coders); not re-verified,"https://pmc.ncbi.nlm.nih.gov/articles/PMC8577573/
+https://escholarship.org/uc/item/3q05m2r7
+https://pubmed.ncbi.nlm.nih.gov/34765324/",medium,
+G40_070,obs_approve,u,agreed (both coders); not re-verified,"https://pmc.ncbi.nlm.nih.gov/articles/PMC8577573/
+https://escholarship.org/uc/item/3q05m2r7",medium,outcome=IRB/ethics approval or exemption reported.
+G40_070,obs_deploy_or_start,u,agreed (both coders); not re-verified,"https://pmc.ncbi.nlm.nih.gov/articles/PMC8577573/
+https://escholarship.org/uc/item/3q05m2r7
+https://pubmed.ncbi.nlm.nih.gov/34765324/",medium,
+G40_070,obs_evaluation_end,u,agreed (both coders); not re-verified,"https://pmc.ncbi.nlm.nih.gov/articles/PMC8577573/
+https://escholarship.org/uc/item/3q05m2r7
+https://pubmed.ncbi.nlm.nih.gov/34765324/",medium,
+G40_070,obs_publish,2021-07-19,agreed; publish audit: consistent with PubMed,"https://pmc.ncbi.nlm.nih.gov/articles/PMC8577573/
+https://escholarship.org/uc/item/3q05m2r7
+https://pubmed.ncbi.nlm.nih.gov/34765324/
+https://pubmed.ncbi.nlm.nih.gov/34765324/",high,Publish audit: PubMed PMID 34765324: ArticleDate(Electronic)=2021-07-19; Entrez=2021-11-12
+G40_070,obs_post_evaluation,-,agreed (both coders); not re-verified,"https://pmc.ncbi.nlm.nih.gov/articles/PMC8577573/
+https://escholarship.org/uc/item/3q05m2r7
+https://pubmed.ncbi.nlm.nih.gov/34765324/",medium,
+G40_070,C1_loop_closed,unknown,disagreement -> coder2 value adopted [T1],derived from the adjudicated obs_post_evaluation row of the same paper (see its sources),high,
+G40_070,S1_sustained,unknown,agreed (both coders); not re-verified,"https://pmc.ncbi.nlm.nih.gov/articles/PMC8577573/
+https://escholarship.org/uc/item/3q05m2r7
+https://pubmed.ncbi.nlm.nih.gov/34765324/",medium,
+G40_090,obs_develop_validate,2018,disagreement -> coder1 value adopted [T3],"https://clinicaltrials.gov/api/v2/studies/NCT03976297
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11245651/",medium,Silent-mode validation from 2018-12.
+G40_090,obs_approve,u,agreed (both coders); not re-verified,"https://pubmed.ncbi.nlm.nih.gov/36842541/
+https://clinicaltrials.gov/study/NCT03976297
+https://pubmed.ncbi.nlm.nih.gov/34530871/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11245651/
+https://www.jpsmjournal.com/article/S0885-3924%2823%2900397-4/fulltext",medium,outcome=IRB/ethics approval or exemption reported.
+G40_090,obs_deploy_or_start,2019-08-19,agreed (both coders); not re-verified,"https://pubmed.ncbi.nlm.nih.gov/36842541/
+https://clinicaltrials.gov/study/NCT03976297
+https://pubmed.ncbi.nlm.nih.gov/34530871/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11245651/",medium,
+G40_090,obs_evaluation_end,2020-11-17,agreed (both coders); not re-verified,"https://pubmed.ncbi.nlm.nih.gov/36842541/
+https://clinicaltrials.gov/study/NCT03976297
+https://pubmed.ncbi.nlm.nih.gov/34530871/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11245651/",medium,
+G40_090,obs_publish,2023-02-23,agreed; spot-check: confirmed within 1 day,"https://pubmed.ncbi.nlm.nih.gov/36842541/
+https://clinicaltrials.gov/study/NCT03976297
+https://pubmed.ncbi.nlm.nih.gov/34530871/
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11245651/
+https://www.jpsmjournal.com/article/S0885-3924%2823%2900397-4/fulltext",high,"Spot-check: PubMed ArticleDate (Electronic) 2023-02-24 and Crossref created 2023-02-24 vs coders' 2023-02-23 (journal page, not openable: Elsevier). Retained agreed value; difference noted."
+G40_090,obs_post_evaluation,u,disagreement -> adjudicator value (differs from both coders) [T2],"https://pmc.ncbi.nlm.nih.gov/articles/PMC11245651/
+https://clinicaltrials.gov/api/v2/studies/NCT04604457",medium,"kind=continue (+ monitoring); scope=same sites. Observed in use as of 2023-07. Related: NCT04604457 (Mayo outpatient primary-care palliative ML study, start 2020-08-31) began BEFORE this trial ended, so it is a parallel extension, not a post-evaluation step."
+G40_090,C1_loop_closed,yes,disagreement -> coder1 value adopted [T2],derived from the adjudicated obs_post_evaluation row of the same paper (see its sources),medium,
+G40_090,S1_sustained,yes,disagreement -> coder1 value adopted [T2],derived from the adjudicated obs_post_evaluation row of the same paper (see its sources),medium,
+G40_101,obs_develop_validate,u,agreed; spot-check: confirmed,"https://pubmed.ncbi.nlm.nih.gov/28757316/
+https://clinicaltrials.gov/study/NCT03008980
+https://clinicaltrials.gov/study/NCT04312633",high,Spot-check: Abstract describes WATS neural-network analysis without development dates.
+G40_101,obs_approve,-,disagreement -> coder2 value adopted [T4],"https://pubmed.ncbi.nlm.nih.gov/28757316/
+https://clinicaltrials.gov/api/v2/studies/NCT03008980
+https://api.openalex.org/works/https://doi.org/10.1016/j.gie.2017.07.039",medium,"'-' = not publicly observed, not proof of no review (16-centre RCT). Open item: library access to doi 10.1016/j.gie.2017.07.039 ethics statement; if approval is reported -> u, outcome=approved."
+G40_101,obs_deploy_or_start,2014-05,agreed (both coders); not re-verified,"https://pubmed.ncbi.nlm.nih.gov/28757316/
+https://clinicaltrials.gov/study/NCT03008980
+https://clinicaltrials.gov/study/NCT04312633
+https://ichgcp.net/clinical-trials-registry/NCT03008980",medium,
+G40_101,obs_evaluation_end,2015-01,agreed (both coders); not re-verified,"https://pubmed.ncbi.nlm.nih.gov/28757316/
+https://clinicaltrials.gov/study/NCT03008980
+https://clinicaltrials.gov/study/NCT04312633
+https://ichgcp.net/clinical-trials-registry/NCT03008980",medium,
+G40_101,obs_publish,2017-07-27,disagreement -> coder1 value adopted [T5],"https://pubmed.ncbi.nlm.nih.gov/28757316/
+https://api.crossref.org/works/10.1016/j.gie.2017.07.039",high,Alternative anchor: DDW 2015 (Chicago) conference report.
+G40_101,obs_post_evaluation,2016-04,disagreement -> adjudicator value (differs from both coders) [T5],"https://clinicaltrials.gov/api/v2/studies/NCT02988934
+https://clinicaltrials.gov/api/v2/studies/NCT04312633
+https://clinicaltrials.gov/api/v2/studies/NCT05530343
+ClinicalTrials.gov API search 'WATS3D OR WATS-3D OR wide area transepithelial sampling'",medium,kind=continue; scope=product (manufacturer registry). Date depends on search depth.
+G40_101,C1_loop_closed,yes,agreed (both coders); not re-verified,"https://pubmed.ncbi.nlm.nih.gov/28757316/
+https://clinicaltrials.gov/study/NCT03008980
+https://clinicaltrials.gov/study/NCT04312633
+https://clinicaltrials.gov/study/NCT05530343
+https://ichgcp.net/clinical-trials-registry/NCT05530343",medium,
+G40_101,S1_sustained,yes,agreed (both coders); not re-verified,"https://pubmed.ncbi.nlm.nih.gov/28757316/
+https://clinicaltrials.gov/study/NCT03008980
+https://clinicaltrials.gov/study/NCT04312633
+https://clinicaltrials.gov/study/NCT05530343
+https://ichgcp.net/clinical-trials-registry/NCT05530343",medium,

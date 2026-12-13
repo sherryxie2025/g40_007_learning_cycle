@@ -1,0 +1,13 @@
+{
+  "terms": [
+    "Anumana ECG-AI LEF",
+    "ECG-AI LEF",
+    "Mayo AI-ECG low EF"
+  ],
+  "model": "gpt-5.4-mini-2026-03-17",
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 571,
+    "output_tokens": 115
+  }
+}

@@ -173,20 +173,17 @@ WHERE o.object_type = 'evaluation' AND json_extract(o.attributes, '$.role') = 'p
 ORDER BY o.cycle_id;
 
 -- name: S1
--- Tool still in use or revised after evaluation? Any reassess record dated after evaluation end.
+-- Tool still in use or revised after evaluation? Rank-1 reassess event present (D or u) with its kind (PDF p.7).
 WITH c AS (SELECT DISTINCT cycle_id FROM event),
-     ee AS (SELECT cycle_id, date_point FROM event WHERE event_type = 'evaluation_end' AND candidate_rank = 1),
-     r AS (SELECT ra.* FROM event ra JOIN ee ON ee.cycle_id = ra.cycle_id
-           WHERE ra.event_type = 'reassess' AND ra.status = 'D' AND ra.date_point > ee.date_point)
+     r AS (SELECT * FROM event WHERE event_type = 'reassess' AND candidate_rank = 1)
 SELECT c.cycle_id, 'S1' AS indicator,
-       CASE WHEN SUM(r.outcome LIKE '%retire%') > 0 THEN 'no'
-            WHEN SUM(r.outcome LIKE '%revise%' OR r.outcome LIKE '%continue%') > 0 THEN 'yes'
+       CASE WHEN r.status IN ('D', 'u') AND r.outcome LIKE 'retire%' THEN 'no'
+            WHEN r.status IN ('D', 'u') AND (r.outcome LIKE 'revise%' OR r.outcome LIKE 'continue%') THEN 'yes'
             ELSE 'unknown' END AS value,
-       COUNT(r.event_id) AS n_records,
-       MAX(r.date_point) AS latest_evidence,
-       GROUP_CONCAT(r.source_id || '=' || COALESCE(r.outcome, '?'), '; ') AS note
+       r.outcome AS kind,
+       COALESCE(r.status, '-') AS end_status,
+       COALESCE(r.date_point, '') || ' ' || COALESCE(r.source_id, '') AS note
 FROM c LEFT JOIN r ON r.cycle_id = c.cycle_id
-GROUP BY c.cycle_id
 ORDER BY c.cycle_id;
 
 -- name: OBS

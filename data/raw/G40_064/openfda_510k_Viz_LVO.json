@@ -1,0 +1,90 @@
+{
+  "meta": {
+    "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+    "terms": "https://open.fda.gov/terms/",
+    "license": "https://open.fda.gov/license/",
+    "last_updated": "2026-11-30",
+    "results": {
+      "skip": 0,
+      "limit": 50,
+      "total": 1
+    }
+  },
+  "results": [
+    {
+      "third_party_flag": "N",
+      "city": "San Francisco",
+      "advisory_committee_description": "Radiology",
+      "address_1": "201 Mission St., 12th Floor",
+      "address_2": "",
+      "statement_or_summary": "Summary",
+      "product_code": "QAS",
+      "openfda": {
+        "registration_number": [
+          "",
+          "3012453401",
+          "3014938447",
+          "3021032044",
+          "3021915828",
+          "3035495311",
+          "3015763655",
+          "3016727312",
+          "3017840913",
+          "3007301305",
+          "3017210169",
+          "3004977335",
+          "3038177848",
+          "3011205675",
+          "3034656245",
+          "3014678441",
+          "3017489096",
+          "3014665798",
+          "3023702863",
+          "3017604664"
+        ],
+        "fei_number": [
+          "",
+          "3012453401",
+          "3014938447",
+          "3021032044",
+          "3021915828",
+          "3035495311",
+          "3015763655",
+          "3016727312",
+          "3017840913",
+          "3007301305",
+          "3017210169",
+          "3004977335",
+          "3038177848",
+          "3034656245",
+          "3014678441",
+          "3014269683",
+          "3017489096",
+          "3014665798",
+          "3023702863",
+          "3017604664"
+        ],
+        "device_name": "Radiological Computer-Assisted Triage And Notification Software",
+        "medical_specialty_description": "Radiology",
+        "regulation_number": "892.2080",
+        "device_class": "2"
+      },
+      "zip_code": "94105",
+      "applicant": "Viz. Ai, Inc.",
+      "decision_date": "2022-10-21",
+      "decision_code": "SESE",
+      "country_code": "US",
+      "device_name": "Viz LVO ContaCT",
+      "advisory_committee": "RA",
+      "contact": "Gregory  Ramina",
+      "expedited_review_flag": "",
+      "k_number": "K223042",
+      "state": "CA",
+      "date_received": "2022-09-29",
+      "review_advisory_committee": "RA",
+      "postal_code": "94105",
+      "decision_description": "Substantially Equivalent",
+      "clearance_type": "Special"
+    }
+  ]
+}

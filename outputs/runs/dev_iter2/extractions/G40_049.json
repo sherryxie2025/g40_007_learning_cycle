@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "registry NCT04555135 / PubMed 36892545",
+      "basis": "AI tool was used in the randomized trial, so it had been built and validated beforehand, but no development/validation date is stated",
+      "quote": "\"The study subjects will be randomized to a procedure with or without the use of EndoVigilant software.\""
+    },
+    "review": {
+      "status": "-",
+      "date": null,
+      "source": "bundle",
+      "basis": "No dated IRB/ethics approval or FDA clearance/authorization for this study is stated in the bundle",
+      "quote": "",
+      "outcome": null
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2020-09-28",
+      "source": "registry NCT04555135",
+      "basis": "Actual study start date",
+      "quote": "\"start 2020-09-28 (ACTUAL)\""
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2021-09-24",
+      "source": "registry NCT04555135",
+      "basis": "Actual primary completion date",
+      "quote": "\"primary completion 2021-09-24 (ACTUAL)\""
+    },
+    "reassess": {
+      "status": "-",
+      "date": null,
+      "source": "bundle",
+      "basis": "No later dated public record in the bundle shows this specific tool was revised, continued, or retired after the evaluation ended",
+      "quote": "",
+      "kind": null,
+      "scope": null
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "The bundle mentions FDA guidance for the pivotal study, but not a dated approval/clearance decision for EndoVigilant itself. The later registry candidate NCT04195646 starts before this evaluation ended, so it is not a reassessment after 2021-09-24."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 3637,
+    "output_tokens": 1304
+  }
+}

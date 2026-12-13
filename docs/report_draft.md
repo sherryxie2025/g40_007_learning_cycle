@@ -27,7 +27,7 @@ Ten public records were collected (`config/sources.json`, hashes in `data/raw/MA
 - a Crossref record;
 - a bibliographic search for a pre-trial development paper.
 
-They are represented in the A3 schema (`schema/a3_schema.sql`) as an object-centric event log:
+They are represented in the learning-cycle schema (`schema/learning_cycle_schema.sql`) as an object-centric event log:
 
 - **object** (11 rows): tool versions ART_V1 and ART_V2 (v2 derived from v1); two evaluations; the IRB approval; four publications; the site; the organization.
 - **event** (17 candidate rows): the six core events plus an auxiliary `register` event. Each row has a status code, date bounds and precision, source, date basis, and the verbatim evidence snippet. When sources disagree, each candidate is kept and ranked by the precedence rule in the codebook.
@@ -101,5 +101,5 @@ What would make this cycle measurable in routine operation, without reading pape
 
 - One cycle: findings on definitions are general, but rates (observability share, agreement) need the 29-row set.
 - Public records only (project rule). Internal governance and deployment events are invisible by design, which bounds every claim (slide 17).
-- The A3 schema follows the deck's three-table description. **[team]** Confirm it against the A3 handout.
+- The learning-cycle schema follows the deck's three-table description. **[team]** Confirm it against the learning-cycle handout.
 - Keyword rules classify reassessment kind (revise/continue). They are transparent but coarse; the evidence snippet is stored for review.

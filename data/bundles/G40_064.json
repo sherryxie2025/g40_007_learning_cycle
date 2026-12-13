@@ -1,0 +1,221 @@
+{
+  "paper_id": "G40_064",
+  "title": "Automated Large Vessel Occlusion Detection Software and Thrombectomy Treatment Times: A Cl",
+  "tool": "Viz LVO (Viz.ai)",
+  "search_terms": [
+    "Viz LVO",
+    "Viz.ai",
+    "Viz LVO software"
+  ],
+  "pubmed_title_match": 1.0,
+  "pubmed": {
+    "pmid": "37721738",
+    "title": "Automated Large Vessel Occlusion Detection Software and Thrombectomy Treatment Times: A Cluster Randomized Clinical Trial.",
+    "journal": "JAMA neurology",
+    "abstract": "IMPORTANCE: The benefit of endovascular stroke therapy (EVT) in large vessel occlusion (LVO) ischemic stroke is highly time dependent. Process improvements to accelerate in-hospital workflows are critical. OBJECTIVE: To determine whether automated computed tomography (CT) angiogram interpretation coupled with secure group messaging can improve in-hospital EVT workflows. DESIGN, SETTING, AND PARTICIPANTS: This cluster randomized stepped-wedge clinical trial took place from January 1, 2021, through February 27, 2022, at 4 comprehensive stroke centers (CSCs) in the greater Houston, Texas, area. All 443 participants with LVO stroke who presented through the emergency department were treated with EVT at the 4 CSCs. Exclusion criteria included patients presenting as transfers from an outside hospital (n = 158), in-hospital stroke (n = 39), and patients treated with EVT through randomization in a large core clinical trial (n = 3). INTERVENTION: Artificial intelligence (AI)-enabled automated LVO detection from CT angiogram coupled with secure messaging was activated at the 4 CSCs in a random-stepped fashion. Once activated, clinicians and radiologists received real-time alerts to their mobile phones notifying them of possible LVO within minutes of CT imaging completion. MAIN OUTCOMES AND MEASURES: Primary outcome was the effect of AI-enabled LVO detection on door-to-groin (DTG) time and was measured using a mixed-effects linear regression model, which included a random effect for cluster (CSC) and a fixed effect for exposure status (pre-AI vs post-AI). Secondary outcomes included time from hospital arrival to intravenous tissue plasminogen activator (IV tPA) bolus in eligible patients, time from initiation of CT scan to start of EVT, and hospital length of stay. In exploratory analysis, the study team evaluated the impact of AI implementation on 90-day modified Rankin Scale disability outcomes. RESULTS: Among 243 patients who met inclusion criteria, 140 were treated during the unexposed period and 103 during the exposed period. Median age for the complete cohort was 70 (IQR, 58-79) years and 122 were female (50%). Median National Institutes of Health Stroke Scale score at presentation was 17 (IQR, 11-22) and the median DTG preexposure was 100 (IQR, 81-116) minutes. In mixed-effects linear regression, implementation of the AI algorithm was associated with a reduction in DTG time by 11.2 minutes (95% CI, -18.22 to -4.2). Time from CT scan initiation to EVT start fell by 9.8 minutes (95% CI, -16.9 to -2.6). There were no differences in IV tPA treatment times nor hospital length of stay. In multivariable logistic regression adjusted for age, National Institutes of Health Stroke scale score, and the Alberta Stroke Program Early CT Score, there was no difference in likelihood of functional independence (modified Rankin Scale score, 0-2; odds ratio, 1.3; 95% CI, 0.42-4.0). CONCLUSIONS AND RELEVANCE: Automated LVO detection coupled with secure mobile phone application-based communication improved in-hospital acute ischemic stroke workflows. Software implementation was associated with clinically meaningful reductions in EVT treatment times. TRIAL REGISTRATION: ClinicalTrials.gov Identifier: NCT05838456.",
+    "article_date_electronic": null,
+    "journal_issue_date": "2023-11-01",
+    "history": {
+      "pubmed": "2023-09-18",
+      "entrez": "2023-09-18"
+    },
+    "doi": "10.1001/jamaneurol.2023.3206",
+    "pmcid": "PMC10507590",
+    "databank_ids": [
+      "NCT05838456"
+    ],
+    "crossref_online": null
+  },
+  "fulltext_note": "PMC10507590: open-access full text",
+  "fulltext_snippets": [
+    "[Design, Setting, and Participants] This cluster randomized stepped-wedge clinical trial took place from January 1, 2021, through February 27, 2022, at 4 comprehensive stroke centers (CSCs) in the greater Houston, Texas, area.",
+    "[Trial Registration] ClinicalTrials.gov Identifier: NCT05838456",
+    "[Introduction] Artificial intelligence (AI)–enabled LVO AIS screening coupled with Health Insurance Portability and Accountability Act-compliant group messaging may improve treatment times.10,11,12,13,14 These algorithms analyze computed tomography (CT) imaging in patients presenting with possible AIS and can determine the presence or absence of LVO on CT angiography (CTA) imaging within minutes, alerting radiologists and clinicians to the patient.15,16 The impact of such software has previously been evaluated in predominantly single-center pre-post observational studies, which have suggested improvements in hospital arrival to EVT initiation, total inpatient length of stay, and reduced time to transfer in patients with LVO AIS who present to non–EVT performing centers.10,11,12,17 However, because accelerating treatment times and specifically the time from hospital arrival to EVT initiation (ie, door-to-groin time [DTG]) is a vital part of AIS care and hospital accreditation, it is also the target of continuous in-hospital process improvement efforts.6,7 As such, pre-post observational studies can suffer from secular trends, in which the postintervention group would be confounded by the benefit of the ongoing process improvement effects.18",
+    "[Data Availability and Trial Registration] Ethical approval was obtained from the UTHealth institutional review board and the requirement for patient consent was waived (HSC-MS-19-0630).",
+    "[Trial Design] We conducted a cluster randomized stepped-wedge clinical trial across 4 CSCs in the greater Houston-area from January 1, 2021, to February 27, 2022.",
+    "[Trial Design] In addition, literature had previously been published demonstrating improvements in clinical care using this platform and the software had achieved US Food and Drug Administration clearance for this purpose.17,22 Furthermore, in 2021, the US Centers for Medicare and Medicaid Services granted a New Technology Add-On Payment for automated LVO detection.",
+    "[Interventions] The purpose of these events was to remind the local team of the upcoming activation, demonstrate how to download and log in to the software, trouble shoot any other technical difficulties with software access, and send test images from the CT scanners to the cloud-based AI server to ensure that this process was functioning optimally."
+  ],
+  "registries": [
+    {
+      "nct": "NCT05838456",
+      "brief_title": "Deep Learning Enabled Endovascular Stroke Therapy Screening in Community Hospitals",
+      "first_submitted": "2023-04-17",
+      "first_posted": "2023-05-01",
+      "start": "2021-01-01",
+      "start_type": "ACTUAL",
+      "primary_completion": "2022-02-28",
+      "primary_completion_type": "ACTUAL",
+      "completion": "2022-05-27",
+      "completion_type": "ACTUAL",
+      "overall_status": "COMPLETED",
+      "study_type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "intervention_model": "CROSSOVER",
+      "sponsor": "The University of Texas Health Science Center, Houston",
+      "interventions": [
+        "Viz.AI software"
+      ],
+      "description_snippets": [
+        "A key delay occurs in the time between completion of computed tomography (CT) angiography of the head and neck and interpretation in the setting of AIS care.",
+        "The hypothesis is that integration of the software into the AIS care pathway will reduce delays in treatment.",
+        "A cluster-randomized stepped-wedge trial will be performed across 4 hospitals in the greater Houston area. "
+      ],
+      "role": "listed for this paper"
+    }
+  ],
+  "followon_registry_candidates": [
+    {
+      "nct": "NCT04142879",
+      "title": "Automated Detection and Triage of Large Vessel Occlusions Using Artificial Intelligence for Early and Rapid Treatment (ALERT)",
+      "start": "2019-12-01",
+      "start_type": "ESTIMATED",
+      "status": "UNKNOWN",
+      "sponsor": "Providence Little Company of Mary-Torrance"
+    },
+    {
+      "nct": "NCT03865979",
+      "title": "AI ENRICH - AI Detection of ICH",
+      "start": "2020-01-23",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "Viz.ai, Inc."
+    },
+    {
+      "nct": "NCT04733638",
+      "title": "ADVANCE- Automated Detection and Volumetric Assessment of ICH",
+      "start": "2021-01-26",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "Viz.ai, Inc."
+    },
+    {
+      "nct": "NCT04608617",
+      "title": "SYNCHRONISE: LVO Triage Timing and Outcome Study",
+      "start": "2021-03-09",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "Viz.ai, Inc."
+    },
+    {
+      "nct": "NCT06600256",
+      "title": "Viz HCM (ECG Assist) Utilization Workflow Pilot",
+      "start": "2022-01-10",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "Viz.ai, Inc."
+    },
+    {
+      "nct": "NCT07103057",
+      "title": "VIZ ACCESS HCM - Multi-Site Registry",
+      "start": "2025-06-13",
+      "start_type": "ACTUAL",
+      "status": "TERMINATED",
+      "sponsor": "Viz.ai, Inc."
+    },
+    {
+      "nct": "NCT07118306",
+      "title": "COPD Exacerbation Follow Up",
+      "start": "2026-02-27",
+      "start_type": "ACTUAL",
+      "status": "RECRUITING",
+      "sponsor": "Viz.ai, Inc."
+    }
+  ],
+  "fda_510k_candidates": [
+    {
+      "k_number": "K223042",
+      "decision_date": "2022-10-21",
+      "date_received": "2022-09-29",
+      "device_name": "Viz LVO ContaCT",
+      "applicant": "Viz. Ai, Inc.",
+      "decision": "Substantially Equivalent"
+    }
+  ],
+  "later_paper_candidates": [
+    {
+      "pmid": "41586040",
+      "pmcid": "PMC12778448",
+      "title": "Endovascular Surgery Revascularization of Chronic Cervical Carotid Occlusions: Systematic Review and Meta-Analysis.",
+      "first_publication_date": "2023-06-14",
+      "abstract_start": " Background Chronic symptomatic internal carotid artery occlusion is an important cause of ischemic strokes. Medical management alone remains suboptimal for secondary prevention, and randomized controlled trials failed to demonstrate the efficacy and safety of extracranial-intracranial vascular bypass. Carotid occlusion endovascular surgery (COES) is a promising technique, yet its efficacy and safety remain unclear. "
+    },
+    {
+      "pmid": "37878222",
+      "pmcid": "PMC10808481",
+      "title": "Artificial intelligence applied in acute ischemic stroke: from child to elderly.",
+      "first_publication_date": "2023-10-25",
+      "abstract_start": "This review will summarize artificial intelligence developments in acute ischemic stroke in recent years and forecasts for the future. Stroke is a major healthcare concern due to its effects on the patient's quality of life and its dependence on the timing of the identification as well as the treatment. In recent years, attention increased on the use of artificial intelligence (AI) systems to help categorize, prognos"
+    },
+    {
+      "pmid": "41586058",
+      "pmcid": "PMC12778462",
+      "title": "Impact of Successful Recanalization and Clinical Outcomes of Patients With Acute Ischemic Stroke with 5 or More Thrombectomy Passes.",
+      "first_publication_date": "2023-11-21",
+      "abstract_start": " Background As the number of thrombectomy passes increases during endovascular therapy (EVT) for acute stroke, neurointerventionalists must weigh the risks of potential complications against the risk of failing to recanalize the affected vessel. Thus, we investigated the effectiveness and safety of EVT for patients with acute stroke in which ≥5 EVT passes were performed. Methods This retrospective cohort study from J"
+    },
+    {
+      "pmid": "39712327",
+      "pmcid": "PMC11663002",
+      "title": "Optimization of Radiology Diagnostic Services for Patients with Stroke in Multidisciplinary Hospitals.",
+      "first_publication_date": "2024-01-01",
+      "abstract_start": " Background Effective radiology diagnostic services are crucial for the timely and precise diagnosis and treatment of stroke, a medical emergency, in multidisciplinary hospitals. However, the efficiency of these services might be impeded by various logistical and operational challenges present in a multidisciplinary hospital setup. Objective This review endeavours to explore the ways for optimizing stroke management "
+    },
+    {
+      "pmid": "39845982",
+      "pmcid": "PMC11752870",
+      "title": "Transforming Healthcare: Artificial Intelligence (AI) Applications in Medical Imaging and Drug Response Prediction.",
+      "first_publication_date": "2024-01-01",
+      "abstract_start": "Artificial intelligence (AI) offers a broad range of enhancements in medicine. Machine learning and deep learning techniques have shown significant potential in improving diagnosis and treatment outcomes, from assisting clinicians in diagnosing medical images to ascertaining effective drugs for a specific disease. Despite the prospective benefits, adopting AI in clinical settings requires careful consideration, parti"
+    },
+    {
+      "pmid": "38510336",
+      "pmcid": "PMC10951088",
+      "title": "Emerging artificial intelligence-aided diagnosis and management methods for ischemic strokes and vascular occlusions: A comprehensive review.",
+      "first_publication_date": "2024-02-25",
+      "abstract_start": "Large-vessel occlusion (LVO) stroke is a promising field for the use of AI, especially machine learning (ML) because optimal results are highly dependent on timely diagnosis, communication, and treatment. In order to better understand the current state of artificial intelligence (AI) in relation to LVO strokes, its efficacy, and potential future applications, we searched relevant literature to perform a comprehensive"
+    },
+    {
+      "pmid": "38512017",
+      "pmcid": null,
+      "title": "Software with artificial intelligence-derived algorithms for analysing CT brain scans in people with a suspected acute stroke: a systematic review and cost-effectiveness analysis.",
+      "first_publication_date": "2024-03-01",
+      "abstract_start": " Background Artificial intelligence-derived software technologies have been developed that are intended to facilitate the review of computed tomography brain scans in patients with suspected stroke. Objectives To evaluate the clinical and cost-effectiveness of using artificial intelligence-derived software to support review of computed tomography brain scans in acute stroke in the National Health Service setting. Met"
+    },
+    {
+      "pmid": "41584486",
+      "pmcid": "PMC12778512",
+      "title": "Door to Puncture in Large Vessel Occlusions Pre- and Postimplementation of an Automated Image Interpretation and Communication Platform: A Single Center Study.",
+      "first_publication_date": "2024-03-09",
+      "abstract_start": " Background Artificial intelligence platforms, like Viz.ai with large vessel occlusion detection, have been used for disease detection and interprovider communication. Whether this software expedites patient transfer and evaluation for treatment needs further exploration. Methods A single-center retrospective registry was queried for patients with acute large vessel occlusion of the intracranial internal carotid, mid"
+    },
+    {
+      "pmid": "38681375",
+      "pmcid": "PMC11052925",
+      "title": "Early Experience With Artificial Intelligence Software to Detect Intracranial Occlusive Stroke in Trauma Patients.",
+      "first_publication_date": "2024-03-27",
+      "abstract_start": "Objective Identifying ischemic stroke is a diagnostic challenge in the trauma subpopulation. We describe our early experience with artificial intelligence-assisted image analysis software for automatically identifying acute ischemic stroke in trauma patients. Methods Patients were retrospectively screened for (i) admission to the trauma service at a level one trauma center between 2020 and 2022, (ii) radiologist-conf"
+    },
+    {
+      "pmid": "37843210",
+      "pmcid": "PMC10664112",
+      "title": "Machine learning applications in stroke medicine: advancements, challenges, and future prospectives.",
+      "first_publication_date": "2024-04-01",
+      "abstract_start": "Stroke is a leading cause of disability and mortality worldwide, necessitating the development of advanced technologies to improve its diagnosis, treatment, and patient outcomes. In recent years, machine learning techniques have emerged as promising tools in stroke medicine, enabling efficient analysis of large-scale datasets and facilitating personalized and precision medicine approaches. This abstract provides a co"
+    },
+    {
+      "pmid": "38765212",
+      "pmcid": "PMC11100535",
+      "title": "New Diagnostic Tools for Pulmonary Embolism Detection.",
+      "first_publication_date": "2024-05-16",
+      "abstract_start": "The presentation of pulmonary embolism (PE) varies from asymptomatic to life-threatening, and management involves multiple specialists. Timely diagnosis of PE is based on clinical presentation, D-dimer testing, and computed tomography pulmonary angiogram (CTPA), and assessment by a Pulmonary Embolism Response Team (PERT) is critical to management. Artificial intelligence (AI) technology plays a key role in the PE wor"
+    },
+    {
+      "pmid": "37355255",
+      "pmcid": null,
+      "title": "Viz LVO versus Rapid LVO in detection of large vessel occlusion on CT angiography for acute stroke.",
+      "first_publication_date": "2024-05-21",
+      "abstract_start": " Background Endovascular thrombectomy improves outcomes and reduces mortality for large vessel occlusion (LVO) and is time-sensitive. Computer automation may aid in the early detection of LVOs, but false values may lead to alarm desensitization. We compared Viz LVO and Rapid LVO for automated LVO detection. Methods Data were retrospectively extracted from Rapid LVO and Viz LVO running concurrently from January 2022 t"
+    }
+  ]
+}

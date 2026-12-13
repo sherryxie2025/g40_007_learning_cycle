@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "full text [Introduction]",
+      "basis": "previously developed/validated",
+      "quote": "In prior studies, we have demonstrated the efficacy of a machine learning algorithm (MLA) developed by Dascena ... for the early prediction of sepsis, severe sepsis and septic shock."
+    },
+    "review": {
+      "status": "u",
+      "date": null,
+      "source": "full text [Enrolment and study design] / Ethics approval",
+      "basis": "UCSF IRB approval for this study",
+      "quote": "This study was approved by the UCSF Institutional Review Board with a waiver of informed consent for all patients.",
+      "outcome": "approved"
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2016-12",
+      "source": "full text [Methods] / [Enrolment and study design]",
+      "basis": "trial start stated in study period",
+      "quote": "We conducted a randomised controlled clinical trial ... from December 2016 to February 2017."
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2017-02",
+      "source": "full text [Methods] / [Enrolment and study design]",
+      "basis": "end of study period stated",
+      "quote": "We conducted a randomised controlled clinical trial ... from December 2016 to February 2017."
+    },
+    "reassess": {
+      "status": "D",
+      "date": "2017-07-01",
+      "source": "ClinicalTrials.gov candidate NCT03235193",
+      "basis": "earliest follow-on registry start after evaluation end",
+      "quote": "NCT03235193: Predictive algoRithm for EValuation and Intervention in SEpsis | start 2017-07-01 (ACTUAL) | COMPLETED | Dascena",
+      "kind": "continue",
+      "scope": "product/vendor"
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "The follow-on registry candidate does not explicitly say 'InSight'; it is treated as the same Dascena sepsis prediction tool family because it is a later Dascena sepsis-prediction trial and is the earliest dated public record after the evaluation period."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 5455,
+    "output_tokens": 1839
+  }
+}

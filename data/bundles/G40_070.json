@@ -1,0 +1,214 @@
+{
+  "paper_id": "G40_070",
+  "title": "Using Wearables and Machine Learning to Enable Personalized Lifestyle Recommendations to I",
+  "tool": "Personalized BP model + recommendation system (UCSD)",
+  "search_terms": [
+    "personalized BP model",
+    "BP recommendation system",
+    "personalized lifestyle recommendations"
+  ],
+  "pubmed_title_match": 1.0,
+  "pubmed": {
+    "pmid": "34765324",
+    "title": "Using Wearables and Machine Learning to Enable Personalized Lifestyle Recommendations to Improve Blood Pressure.",
+    "journal": "IEEE journal of translational engineering in health and medicine",
+    "abstract": "Background: Blood pressure (BP) is an essential indicator for human health and is known to be greatly influenced by lifestyle factors, like activity and sleep factors. However, the degree of impact of each lifestyle factor on BP is unknown and may vary between individuals. Our goal is to investigate the relationships between BP and lifestyle factors and provide personalized and precise recommendations to improve BP, as opposed to the current practice of general lifestyle recommendations. Method: Our proposed system consists of automated data collection using home BP monitors and wearable activity trackers and feature engineering techniques to address time-series data and enhance interpretability. We propose Random Forest with Shapley-Value-based Feature Selection to offer personalized BP modeling and top lifestyle factor identification, and subsequent generation of precise recommendations based on the top factors. Result: In collaboration with UC San Diego Health and Altman Clinical and Translational Research Institute, we performed a clinical study, applying our system to 25 patients with elevated BP or stage I hypertension for three consecutive months. Our study results validate our system's ability to provide accurate personalized BP models and identify the top features which can vary greatly between individuals. We also validate the effectiveness of personalized recommendations in a randomized controlled experiment. After receiving recommendations, the subjects in the experimental group decreased their BPs by 3.8 and 2.3 for systolic and diastolic BP, compared to the decrease of 0.3 and 0.9 for the subjects without recommendations. Conclusion: The study demonstrates the potential of using wearables and machine learning to develop personalized models and precise lifestyle recommendations to improve BP.",
+    "article_date_electronic": "2021-07-19",
+    "journal_issue_date": "2021",
+    "history": {
+      "received": "2021-03-26",
+      "revised": "2021-06-16",
+      "accepted": "2021-07-06",
+      "entrez": "2021-11-12",
+      "pubmed": "2021-11-13"
+    },
+    "doi": "10.1109/JTEHM.2021.3098173",
+    "pmcid": "PMC8577573",
+    "databank_ids": [],
+    "crossref_online": null
+  },
+  "fulltext_note": "PMC8577573: open-access full text",
+  "fulltext_snippets": [
+    "[Clinical Study Cohort and System Architecture] Our clinical study (protocol #181405) was reviewed and approved by UC San Diego Human Research Protections Program, which operates Institutional Review Boards (IRBs) at UC San Diego.",
+    "[Clinical Study Cohort and System Architecture] The selection criteria included subjects who were pre-hypertensive or with Stage I hypertension (SBP between 120-140/DBP under 90 per ACC/AHA 2017 guidelines [12]) and who were not taking any antihypertensive medications.",
+    "[BP Prediction Using RFSV] The possible reason why LSTM performs the worst of all methods is LSTM may overfit the small training dataset (~ 180 samples for each user)."
+  ],
+  "registries": [],
+  "followon_registry_candidates": [
+    {
+      "nct": "NCT02470936",
+      "title": "Web-based Lifestyle Trial Among Men With Prostate Cancer: Prostate 8",
+      "start": "2015-06",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "University of California, San Francisco"
+    },
+    {
+      "nct": "NCT04621656",
+      "title": "Sugar Challenge Study",
+      "start": "2017-11-01",
+      "start_type": "ACTUAL",
+      "status": "UNKNOWN",
+      "sponsor": "January, Inc."
+    },
+    {
+      "nct": "NCT04543656",
+      "title": "Personalized Blood Pressure Care Using IoMTs and Artificial Intelligence",
+      "start": "2020-10-01",
+      "start_type": "ACTUAL",
+      "status": "UNKNOWN",
+      "sponsor": "University of California, San Diego"
+    },
+    {
+      "nct": "NCT06337734",
+      "title": "An Artificial Intelligence-Assisted Digital Health Lifestyle Intervention for Adults With Hypertension",
+      "start": "2021-11-01",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "University of California, San Diego"
+    },
+    {
+      "nct": "NCT07922005",
+      "title": "Lifestyle Interventions and Genetic Scores for Weight Management",
+      "start": "2023-10-29",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "National and Kapodistrian University of Athens"
+    },
+    {
+      "nct": "NCT07160998",
+      "title": "An Active Health-Based Comprehensive Study on Diabetes Management",
+      "start": "2025-09-07",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "Li Huating"
+    },
+    {
+      "nct": "NCT06997510",
+      "title": "Better4All Personalized Intervention",
+      "start": "2025-10-01",
+      "start_type": "ESTIMATED",
+      "status": "NOT_YET_RECRUITING",
+      "sponsor": "Harokopio University"
+    },
+    {
+      "nct": "NCT06702293",
+      "title": "Use of a Digital Psychotherapeutic App to Reduce Symptom Burden in Dermatology Patients",
+      "start": "2026-02-23",
+      "start_type": "ACTUAL",
+      "status": "RECRUITING",
+      "sponsor": "National University Hospital, Singapore"
+    },
+    {
+      "nct": "NCT07551960",
+      "title": "Pilot Validation of the STELA Preventive Medicine Platform to Reduce Modifiable Health Risk Factors in Adults (CPM-STELA)",
+      "start": "2026-04-01",
+      "start_type": "ACTUAL",
+      "status": "ENROLLING_BY_INVITATION",
+      "sponsor": "Nemocnice AGEL Trinec-Podlesi a.s."
+    },
+    {
+      "nct": "NCT07725250",
+      "title": "Combining AI/ML and Personalized Medicine to Reduce Cardiovascular Risk",
+      "start": "2026-04-10",
+      "start_type": "ACTUAL",
+      "status": "RECRUITING",
+      "sponsor": "National Bureau of Economic Research, Inc."
+    },
+    {
+      "nct": "NCT07742917",
+      "title": "A Personalized Lifestyle Improvement Program for Abu Dhabi-Based Emirati Nationals",
+      "start": "2026-08-03",
+      "start_type": "ACTUAL",
+      "status": "RECRUITING",
+      "sponsor": "Institute for Healthier Living Abu Dhabi"
+    }
+  ],
+  "fda_510k_candidates": [],
+  "later_paper_candidates": [
+    {
+      "pmid": "32043786",
+      "pmcid": "PMC7011634",
+      "title": "Survivorship Care Plans in Cancer: A Meta-Analysis and Systematic Review of Care Plan Outcomes.",
+      "first_publication_date": "2019-10-25",
+      "abstract_start": " Background The Institute of Medicine recommends that survivorship care plans (SCPs) be included in cancer survivorship care. Our meta-analysis compares patient-reported outcomes between SCP and no SCP (control) conditions for cancer survivors. Our systematic review examines the feasibility of implementing SCPs from survivors' and health care professionals' perspectives and the impact of SCPs on health care professio"
+    },
+    {
+      "pmid": "32077764",
+      "pmcid": null,
+      "title": "Value-based healthcare delivery through metabolomics-based personalized health platform.",
+      "first_publication_date": "2020-02-20",
+      "abstract_start": "Type 2 diabetes is routinely identified in clinical practice by tests that rely on a hyperglycemic index. However, people at risk for developing type 2 diabetes may not present with hyperglycemia. We identified several underlying risks for type 2 diabetes, insulin resistance, and associated co-morbidities, using a liquid chromatography mass spectrometry-based analysis of blood metabolites, in participants with normog"
+    },
+    {
+      "pmid": "31647510",
+      "pmcid": "PMC7462250",
+      "title": "Additive and Multiplicative Interactions Between Genetic Risk Score and Family History and Lifestyle in Relation to Risk of Type 2 Diabetes.",
+      "first_publication_date": "2020-05-01",
+      "abstract_start": "We examined interactions between lifestyle factors and genetic risk of type 2 diabetes (T2D-GR), captured by genetic risk score (GRS) and family history (FH). Our initial study cohort included 20,524 European-ancestry participants, of whom 1,897 developed incident T2D, in the Nurses' Health Study (1984-2016), Nurses' Health Study II (1989-2016), and Health Professionals Follow-up Study (1986-2016). The analyses were "
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Analyze the Impact of Healthy Behavior on Weight Change with a Mathematical Model using the Harris-Benedict Equations",
+      "first_publication_date": "2021-06-03",
+      "abstract_start": " Abstract   Background: Lifestyle diseases are the leading cause of death worldwide. The gradual increase of negative behavior in humans because of physical inactivity, unhealthy habit, and improper nutrition expedites the growth of lifestyle diseases. Proper lifestyle management in the obesity context may help to reach personal weight goal or maintain a normal weight range with optimization of health behaviors (phys"
+    },
+    {
+      "pmid": "34616288",
+      "pmcid": "PMC8488387",
+      "title": "Leisure Activities, &lt;i&gt;APOE&lt;/i&gt; ε4, and Cognitive Decline: A Longitudinal Cohort Study.",
+      "first_publication_date": "2021-09-20",
+      "abstract_start": " Background:  Both leisure activities and the ε4 allele of the apolipoprotein E ( APOE  ε4) have been shown to affect cognitive health. We aimed to determine whether engagement in leisure activities protects against  APOE  ε4-related cognitive decline.  Methods:  We used the cohort data from the Chinese Longitudinal Healthy Longevity Survey. A total of 3,017 participants (mean age of 77.0 years, SD = 9.0; 49.3% femal"
+    },
+    {
+      "pmid": "34804915",
+      "pmcid": "PMC8596328",
+      "title": "Results of the ECHO (Eating habits CHanges in Oncologic patients) Survey: An Italian Cross-Sectional Multicentric Study to Explore Dietary Changes and Dietary Supplement Use, in Breast Cancer Survivors.",
+      "first_publication_date": "2021-11-01",
+      "abstract_start": "The role of a healthy diet in cancer prevention is well recognized. Recent data indicate that following the same advices can also improve cancer survivors' quality of life. Breast cancer (BC) patients are commonly concerned about diet and nutrition and frequently express the need to obtain health-related information and the will to change their diet and lifestyle. Hence, be aware of survivors' dietary changes and inf"
+    },
+    {
+      "pmid": "35323420",
+      "pmcid": "PMC8946827",
+      "title": "Intelligent Bio-Impedance System for Personalized Continuous Blood Pressure Measurement.",
+      "first_publication_date": "2022-02-28",
+      "abstract_start": "Continuous blood pressure (BP) measurement is crucial for long-term cardiovascular monitoring, especially for prompt hypertension detection. However, most of the continuous BP measurements rely on the pulse transit time (PTT) from multiple-channel physiological acquisition systems that impede wearable applications. Recently, wearable and smart health electronics have become significant for next-generation personalize"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Machine learning-based digital health application integrating wearable data and behavioral patterns improves metabolic health",
+      "first_publication_date": "2023-02-14",
+      "abstract_start": " Abstract   Lifestyle interventions aimed at reducing caloric intake and increasing physical activity have the potential to prevent Type 2 Diabetes (T2D). The use of new technologies may enhance the success of lifestyle interventions, improve metabolic health, and prevent T2D. 2,217 participants, ranging from normoglycemic to T2D, were enrolled in the Season-of-Me Program in which glucose patterns were captured over "
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Physical activity and fiber intake beneficial for muscle mass and strength preservation during aging: A Comprehensive Cross-Sectional Study in the UK Biobank cohort",
+      "first_publication_date": "2024-01-23",
+      "abstract_start": " ABSTRACT   Background  Aging triggers intricate physiological changes, particularly in muscle mass and strength, affecting overall health and independence. Despite existing research, the broader significance of how muscle health is affected by the intricate interplay of lifestyle factors simultaneously during aging needs more exploration. This study aims to examine how nutrition, exercise, and sleep independently an"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Personalized Diabetes Management with Digital Twins: A Patient-Centric Knowledge Graph Approach",
+      "first_publication_date": "2024-03-15",
+      "abstract_start": "Diabetes management requires constant monitoring and individualized adjustments. This study proposes a novel approach that leverages digital twins and Personal Health Knowledge Graphs (PHKGs) to revolutionize diabetes care. Our key contribution lies in developing a real-time, patient-centric digital twin framework built on PHKGs. This framework integrates data from diverse sources, adhering to HL7 standards and enabl"
+    },
+    {
+      "pmid": "39928934",
+      "pmcid": "PMC11851032",
+      "title": "Trends and Gaps in Digital Precision Hypertension Management: Scoping Review.",
+      "first_publication_date": "2025-02-10",
+      "abstract_start": " Background Hypertension (HTN) is the leading cause of cardiovascular disease morbidity and mortality worldwide. Despite effective treatments, most people with HTN do not have their blood pressure under control. Precision health strategies emphasizing predictive, preventive, and personalized care through digital tools offer notable opportunities to optimize the management of HTN. Objective This scoping review aimed t"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Multi-country Co-Creation of the WARIFA Mobile Health App for Chronic Disease Prevention and Type 1 Diabetes Support",
+      "first_publication_date": "2026-11-13",
+      "abstract_start": " Abstract   Non-communicable diseases (NCDs) are leading causes of premature mortality worldwide. Artificial intelligence (AI)-enhanced mobile health applications may support NCD prevention and self-management, but their effectiveness depends on user-centered and inclusive design. The EU-funded WARIFA project developed an AI-powered application to prevent NCDs in the general population through risk assessment and per"
+    }
+  ]
+}

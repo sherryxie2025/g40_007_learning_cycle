@@ -1,0 +1,108 @@
+{
+  "paper_id": "G40_051",
+  "title": "Artificial intelligence-enabled electrocardiograms for identification of patients with low",
+  "tool": "Mayo AI-ECG low EF algorithm (later Anumana ECG-AI LEF)",
+  "search_terms": [
+    "Anumana ECG-AI LEF",
+    "ECG-AI LEF",
+    "Mayo AI-ECG low EF"
+  ],
+  "pubmed_title_match": 1.0,
+  "pubmed": {
+    "pmid": "33958795",
+    "title": "Artificial intelligence-enabled electrocardiograms for identification of patients with low ejection fraction: a pragmatic, randomized clinical trial.",
+    "journal": "Nature medicine",
+    "abstract": "We have conducted a pragmatic clinical trial aimed to assess whether an electrocardiogram (ECG)-based, artificial intelligence (AI)-powered clinical decision support tool enables early diagnosis of low ejection fraction (EF), a condition that is underdiagnosed but treatable. In this trial ( NCT04000087 ), 120 primary care teams from 45 clinics or hospitals were cluster-randomized to either the intervention arm (access to AI results; 181 clinicians) or the control arm (usual care; 177 clinicians). ECGs were obtained as part of routine care from a total of 22,641 adults (N = 11,573 intervention; N = 11,068 control) without prior heart failure. The primary outcome was a new diagnosis of low EF (≤50%) within 90 days of the ECG. The trial met the prespecified primary endpoint, demonstrating that the intervention increased the diagnosis of low EF in the overall cohort (1.6% in the control arm versus 2.1% in the intervention arm, odds ratio (OR) 1.32 (1.01-1.61), P = 0.007) and among those who were identified as having a high likelihood of low EF (that is, positive AI-ECG, 6% of the overall cohort) (14.5% in the control arm versus 19.5% in the intervention arm, OR 1.43 (1.08-1.91), P = 0.01). In the overall cohort, echocardiogram utilization was similar between the two arms (18.2% control versus 19.2% intervention, P = 0.17); for patients with positive AI-ECGs, more echocardiograms were obtained in the intervention compared to the control arm (38.1% control versus 49.6% intervention, P < 0.001). These results indicate that use of an AI algorithm based on ECGs can enable the early diagnosis of low EF in patients in the setting of routine primary care.",
+    "article_date_electronic": "2021-05-06",
+    "journal_issue_date": "2021-05",
+    "history": {
+      "received": "2020-10-01",
+      "accepted": "2021-03-31",
+      "pubmed": "2021-05-08",
+      "entrez": "2021-05-07"
+    },
+    "doi": "10.1038/s41591-021-01335-4",
+    "pmcid": null,
+    "databank_ids": [
+      "NCT04000087"
+    ],
+    "crossref_online": [
+      "2021-05-06",
+      "published-online"
+    ]
+  },
+  "fulltext_note": "no PMCID",
+  "fulltext_snippets": [],
+  "registries": [
+    {
+      "nct": "NCT04000087",
+      "brief_title": "ECG AI-Guided Screening for Low Ejection Fraction",
+      "first_submitted": "2019-06-24",
+      "first_posted": "2019-06-27",
+      "start": "2019-06-26",
+      "start_type": "ACTUAL",
+      "primary_completion": "2020-03-31",
+      "primary_completion_type": "ACTUAL",
+      "completion": "2020-11-01",
+      "completion_type": "ACTUAL",
+      "overall_status": "COMPLETED",
+      "study_type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "intervention_model": "PARALLEL",
+      "sponsor": "Mayo Clinic",
+      "interventions": [
+        "AI-enabled ECG-based Screening Tool"
+      ],
+      "description_snippets": [
+        "This is a randomized controlled trial (RCT) to test a novel artificial intelligence (AI)-enabled electrocardiogram (ECG)-based screening tool for improving the diagnosis and management of left ventricular systolic dysfunction. "
+      ],
+      "role": "listed for this paper"
+    }
+  ],
+  "followon_registry_candidates": [],
+  "fda_510k_candidates": [],
+  "later_paper_candidates": [
+    {
+      "pmid": "41493294",
+      "pmcid": null,
+      "title": "Predicting Heart Failure From 12-Lead ECGs Using AI: A HeartShare/AMP-HF Pooled Cohort Analysis.",
+      "first_publication_date": "2025-11-08",
+      "abstract_start": " Background Artificial intelligence applied to electrocardiograms (ECG-AI) offers a scalable approach to identify individuals at risk for heart failure (HF) and guide preventive interventions. Objectives The purpose of this study was to assess whether ECG-AI designed to detect systolic and diastolic dysfunction enhances the prediction of incident HF over clinical risk estimation using the PREVENT-HF (Predicting Risk "
+    },
+    {
+      "pmid": "41377035",
+      "pmcid": "PMC12689177",
+      "title": "A Pragmatic Trial Evaluating the Impact of the Anumana Clinical Decision Support Tool for Guideline-Directed Management of Heart Failure (ACT-HF): Clinical trial design and methods.",
+      "first_publication_date": "2025-11-15",
+      "abstract_start": " Background Heart failure with reduced ejection fraction (HFrEF) is progressive and pervasive. Guidelines provide evidence-based recommendations to manage HFrEF, yet adherence to Guideline Directed Medical Therapy (GDMT) is low. An opportunity exists to improve adherence by delivering actionable data, reducing clinician information overload, and enhancing patient care. A Pragmatic Trial Evaluating the Impact of the A"
+    },
+    {
+      "pmid": "41547169",
+      "pmcid": "PMC12834901",
+      "title": "Multisite, External Validation of an AI-Enabled ECG Algorithm for Detection of Low Ejection Fraction.",
+      "first_publication_date": "2026-01-16",
+      "abstract_start": " Background Low left ventricular ejection fraction (LEF) can progress undiagnosed. Artificial intelligence-based electrocardiogram (ECG-AI) screening may provide a scalable means to detect LEF. Objectives The purpose of this study was to validate a complete ECG-AI software as a medical device for LEF detection. Methods Four geographically diverse sites in the United States identified patients with both ECGs and trans"
+    },
+    {
+      "pmid": "42126752",
+      "pmcid": "PMC13171939",
+      "title": "Emerging Artificial Intelligence Tools for the Screening of Structural and Valvular Heart Disease.",
+      "first_publication_date": "2026-05-13",
+      "abstract_start": " Purpose of review Structural heart disease (SHD) encompasses diseases involving the heart valves, chambers, walls, and muscles. Current diagnostic methods have limited accessibility and predictive value. This review aims to present recent advances in artificial intelligence (AI)-guided tools in the screening of SHD and valvular heart disease (VHD), and to present challenges and opportunities for their use in clinica"
+    },
+    {
+      "pmid": "42510031",
+      "pmcid": "PMC13408101",
+      "title": "Advances in the Interpretation of the Electrocardiogram by Artificial Intelligence.",
+      "first_publication_date": "2026-07-10",
+      "abstract_start": "The electrocardiogram (ECG) is essential for cardiovascular diagnosis but limited by inter-observer variability, low sensitivity for subclinical disease, and labor-intensive telemonitoring analysis. Artificial intelligence (AI), particularly deep learning, addresses these constraints by extracting high-dimensional patterns that correlate with arrhythmias, structural abnormalities, and systemic conditions. This integr"
+    },
+    {
+      "pmid": "42793799",
+      "pmcid": "PMC13605255",
+      "title": "Diagnostic Accuracy of Artificial Intelligence-Based Electrocardiography for the Detection of Heart Diseases: A Systematic Review and Meta-Analysis.",
+      "first_publication_date": "2026-09-17",
+      "abstract_start": " Background/Objectives : Electrocardiography augmented by artificial intelligence (AI-ECG) has been put forward as an inexpensive, scalable means of identifying a wide range of cardiac disorders, but reported performance differs markedly with the condition targeted, the algorithm, and the reference standard. Our pre-specified primary objective was to estimate the diagnostic accuracy of AI-ECG for heart failure/left v"
+    }
+  ]
+}

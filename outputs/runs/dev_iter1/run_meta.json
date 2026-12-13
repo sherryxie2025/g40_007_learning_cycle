@@ -1,0 +1,15 @@
+{
+  "label": "dev_iter1",
+  "rows": "dev",
+  "n": 10,
+  "utc": "2026-12-12T23:50:26.447368+00:00",
+  "git_commit": "e11f68dee037b7ba69a7dfcf32a8ca635b638734",
+  "working_tree_dirty": true,
+  "config": {
+    "pipeline_version": "0.1-dev",
+    "extract_model": "gpt-5.4-mini-2026-03-17",
+    "search_term_model": "gpt-5.4-mini-2026-03-17",
+    "reasoning_effort": "medium",
+    "workers": 6
+  }
+}

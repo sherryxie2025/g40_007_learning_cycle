@@ -46,7 +46,7 @@ def build(ex: Extraction, db_path: Path) -> sqlite3.Connection:
         db_path.unlink()
     con = sqlite3.connect(db_path)
     con.execute("PRAGMA foreign_keys = ON")
-    con.executescript((ROOT / "schema" / "a3_schema.sql").read_text())
+    con.executescript((ROOT / "schema" / "learning_cycle_schema.sql").read_text())
     obj_cols = ["object_id", "cycle_id", "object_type", "label", "external_id", "attributes"]
     con.executemany(f"INSERT INTO object VALUES ({','.join('?' * len(obj_cols))})",
                     [[o[c] for c in obj_cols] for o in ex.objects.values()])

@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "-",
+      "date": null,
+      "source": "PAPER G40_067 PubMed abstract",
+      "basis": "no evidence in bundle that the deployed model was built/validated here",
+      "quote": ""
+    },
+    "review": {
+      "status": "-",
+      "date": null,
+      "source": "PAPER G40_067 PubMed abstract",
+      "basis": "no ethics/IRB/governance approval or FDA decision stated for this study",
+      "quote": "",
+      "outcome": null
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2021-03-05",
+      "source": "PAPER G40_067 PubMed abstract",
+      "basis": "start of the evaluation period without the speedometer",
+      "quote": "patients ≥18 years undergoing colonoscopy between 5 March and 29 April 2021 were examined without the use of the speedometer"
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2021-06-30",
+      "source": "PAPER G40_067 PubMed abstract",
+      "basis": "end of the evaluation period with the speedometer",
+      "quote": "with the speedometer between 29 April and 30 June 2021"
+    },
+    "reassess": {
+      "status": "-",
+      "date": null,
+      "source": "PAPER G40_067 bundle",
+      "basis": "no later public record in bundle of revise/continue/retire decision for this tool after the evaluation ended",
+      "quote": "",
+      "kind": null,
+      "scope": null
+    },
+    "design_tier": "pre/post or other non-randomised",
+    "extensions": [],
+    "notes": "Sequential implementation study at one academic endoscopy center; no explicit IRB/ethics approval date or later reassessment record in the bundle."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 3788,
+    "output_tokens": 852
+  }
+}

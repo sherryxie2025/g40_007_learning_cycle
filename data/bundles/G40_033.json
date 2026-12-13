@@ -1,0 +1,443 @@
+{
+  "paper_id": "G40_033",
+  "title": "Effect of a machine learning-based severe sepsis prediction algorithm on patient survival",
+  "tool": "InSight (Dascena) via Epic APeX",
+  "search_terms": [
+    "InSight",
+    "Dascena InSight",
+    "InSight sepsis"
+  ],
+  "pubmed_title_match": 1.0,
+  "pubmed": {
+    "pmid": "29435343",
+    "title": "Effect of a machine learning-based severe sepsis prediction algorithm on patient survival and hospital length of stay: a randomised clinical trial.",
+    "journal": "BMJ open respiratory research",
+    "abstract": "INTRODUCTION: Several methods have been developed to electronically monitor patients for severe sepsis, but few provide predictive capabilities to enable early intervention; furthermore, no severe sepsis prediction systems have been previously validated in a randomised study. We tested the use of a machine learning-based severe sepsis prediction system for reductions in average length of stay and in-hospital mortality rate. METHODS: We conducted a randomised controlled clinical trial at two medical-surgical intensive care units at the University of California, San Francisco Medical Center, evaluating the primary outcome of average length of stay, and secondary outcome of in-hospital mortality rate from December 2016 to February 2017. Adult patients (18+) admitted to participating units were eligible for this factorial, open-label study. Enrolled patients were assigned to a trial arm by a random allocation sequence. In the control group, only the current severe sepsis detector was used; in the experimental group, the machine learning algorithm (MLA) was also used. On receiving an alert, the care team evaluated the patient and initiated the severe sepsis bundle, if appropriate. Although participants were randomly assigned to a trial arm, group assignments were automatically revealed for any patients who received MLA alerts. RESULTS: Outcomes from 75 patients in the control and 67 patients in the experimental group were analysed. Average length of stay decreased from 13.0 days in the control to 10.3 days in the experimental group (p=0.042). In-hospital mortality decreased by 12.4 percentage points when using the MLA (p=0.018), a relative reduction of 58.0%. No adverse events were reported during this trial. CONCLUSION: The MLA was associated with improved patient outcomes. This is the first randomised controlled trial of a sepsis surveillance system to demonstrate statistically significant differences in length of stay and in-hospital mortality. TRIAL REGISTRATION: NCT03015454.",
+    "article_date_electronic": "2017-11-09",
+    "journal_issue_date": "2017",
+    "history": {
+      "received": "2017-07-24",
+      "revised": "2017-10-18",
+      "entrez": "2018-02-14",
+      "pubmed": "2018-02-13"
+    },
+    "doi": "10.1136/bmjresp-2017-000234",
+    "pmcid": "PMC5687546",
+    "databank_ids": [
+      "NCT03015454"
+    ],
+    "crossref_online": [
+      "2017-11-09",
+      "published-online"
+    ]
+  },
+  "fulltext_note": "PMC5687546: open-access full text",
+  "fulltext_snippets": [
+    "[Methods] We conducted a randomised controlled clinical trial at two medical-surgical intensive care units at the University of California, San Francisco Medical Center, evaluating the primary outcome of average length of stay, and secondary outcome of in-hospital mortality rate from December 2016 to February 2017.",
+    "[Introduction] In prior studies, we have demonstrated the efficacy of a machine learning algorithm (MLA) developed by Dascena (Hayward, California, USA) for the early prediction of sepsis, severe sepsis and septic shock.9–11 Requiring inputs of only the most commonly recorded measurements in the electronic health record (EHR), primarily vital signs and age, the MLA predicted sepsis with accuracy which was superior to disease severity scoring systems in current use, such as the Sequential Organ Failure Assessment (SOFA),12 the Systemic Inflammatory Response Syndrome (SIRS) criteria13 and the Modified Early Warning Score (MEWS).14 At the time of severe sepsis onset, the MLA achieved an area under the receiver operating characteristic (AUROC) curve of 0.880 (SD=0.006) compared with 0.725, 0.609 and 0.803 for SOFA, SIRS and MEWS, respectively.9 Although these disease severity scoring systems were designed to predict patient risk, rather than specifically to identify sepsis, they are commonly used in severe sepsis diagnostic criteria due to their designed purposes of identifying systemic inflammation as a sign of possible infection and detecting possible organ dysfunction.",
+    "[Enrolment and study design] From December 2016 to February 2017, we conducted a randomised clinical trial (Trial Registration: ClinicalTrials.gov NCT03015454) in two mixed medical-surgical intensive care units (ICUs) at the UCSF Medical Center at Parnassus Heights.",
+    "[Enrolment and study design] This study was approved by the UCSF Institutional Review Board with a waiver of informed consent for all patients.",
+    "[Discussion] This aspect of the algorithm may have also contributed to improved outcomes in this randomised controlled trial.",
+    "[section] DWS, CWB, MDF, SJM and RD revised the manuscript and have approved it in this final form.",
+    "[section] The funder had no role in the conduct of the study; collection, management, analysis and interpretation of data; preparation, review and approval of the manuscript; and decision to submit the manuscript for publication.",
+    "[section] Ethics approval: This study was approved by the University of California, San Francisco Institutional Review Board with a waiver of informed consent for all patients."
+  ],
+  "registries": [
+    {
+      "nct": "NCT03015454",
+      "brief_title": "An Algorithm Driven Sepsis Prediction Biomarker",
+      "first_submitted": "2016-12-31",
+      "first_posted": "2017-01-10",
+      "start": "2016-12",
+      "start_type": null,
+      "primary_completion": "2017-02",
+      "primary_completion_type": "ACTUAL",
+      "completion": null,
+      "completion_type": null,
+      "overall_status": "COMPLETED",
+      "study_type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "intervention_model": "FACTORIAL",
+      "sponsor": "Dascena",
+      "interventions": [
+        "Severe Sepsis Prediction",
+        "Severe Sepsis Detection"
+      ],
+      "description_snippets": [
+        "A sepsis early warning predictive algorithm, InSight, has been developed and validated on a large, diverse patient cohort.",
+        "In this prospective study, the ability of InSight to predict severe sepsis patients is investigated."
+      ],
+      "role": "listed for this paper"
+    }
+  ],
+  "followon_registry_candidates": [
+    {
+      "nct": "NCT00756925",
+      "title": "Gender and Neural Substrates of Stress and Craving",
+      "start": "2009-02",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "Medical University of South Carolina"
+    },
+    {
+      "nct": "NCT01541150",
+      "title": "Impaired Decision Making in Pedophilic Offenders",
+      "start": "2011-08",
+      "start_type": null,
+      "status": "UNKNOWN",
+      "sponsor": "University Hospital, Montpellier"
+    },
+    {
+      "nct": "NCT02929043",
+      "title": "Psychophysical Characterization and Brain Correlates of Dentine Hypersensitivity",
+      "start": "2015-07",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "University of Zurich"
+    },
+    {
+      "nct": "NCT02609217",
+      "title": "Parents' Expectations and Experiences Around Cesarean Section in Belgium",
+      "start": "2015-11",
+      "start_type": null,
+      "status": "UNKNOWN",
+      "sponsor": "Universitaire Ziekenhuizen KU Leuven"
+    },
+    {
+      "nct": "NCT02679768",
+      "title": "Electronic Self-monitoring on Regulation of the Sleep-wake Cycle to Reduce Relapse of Depression After Discharge",
+      "start": "2016-09-01",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "University Hospital Bispebjerg and Frederiksberg"
+    },
+    {
+      "nct": "NCT03960203",
+      "title": "Effect of a Sepsis Prediction Algorithm on Clinical Outcomes",
+      "start": "2017-01",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "Dascena"
+    },
+    {
+      "nct": "NCT03235193",
+      "title": "Predictive algoRithm for EValuation and Intervention in SEpsis",
+      "start": "2017-07-01",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "Dascena"
+    },
+    {
+      "nct": "NCT03356925",
+      "title": "Improving TB Diagnosis and Treatment Through Basic, Applied and Health Systems Research",
+      "start": "2018-02-06",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "University of Stellenbosch"
+    },
+    {
+      "nct": "NCT03685890",
+      "title": "Evaluating the Effect of Nivolumab for Patients With In-transit Metastases Treated With Isolated Limb Perfusion",
+      "start": "2019-04-01",
+      "start_type": "ACTUAL",
+      "status": "RECRUITING",
+      "sponsor": "Vastra Gotaland Region"
+    },
+    {
+      "nct": "NCT03882476",
+      "title": "RCT of Sepsis Machine Learning Algorithm",
+      "start": "2020-01-01",
+      "start_type": "ESTIMATED",
+      "status": "WITHDRAWN",
+      "sponsor": "Dascena"
+    },
+    {
+      "nct": "NCT04533360",
+      "title": "Prevalence of COVID-19 Antibodies Kingman AZ",
+      "start": "2020-09-28",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "Kingman Regional Medical Center"
+    },
+    {
+      "nct": "NCT04641585",
+      "title": "Brugada Syndrome and Artificial Intelligence Applications to Diagnosis",
+      "start": "2021-01-15",
+      "start_type": "ESTIMATED",
+      "status": "UNKNOWN",
+      "sponsor": "Istituto di Fisiologia Clinica CNR"
+    },
+    {
+      "nct": "NCT04005001",
+      "title": "Machine Learning Sepsis Alert Notification Using Clinical Data",
+      "start": "2021-09-25",
+      "start_type": "ACTUAL",
+      "status": "UNKNOWN",
+      "sponsor": "Dascena"
+    },
+    {
+      "nct": "NCT03752489",
+      "title": "Unsupervised Machine Learning for Clustering of Septic Patients to Determine Optimal Treatment",
+      "start": "2022-04-01",
+      "start_type": "ESTIMATED",
+      "status": "UNKNOWN",
+      "sponsor": "Dascena"
+    },
+    {
+      "nct": "NCT03734484",
+      "title": "Gram Type Infection-Specific Sepsis Identification Using Machine Learning",
+      "start": "2022-05-01",
+      "start_type": "ESTIMATED",
+      "status": "WITHDRAWN",
+      "sponsor": "Dascena"
+    }
+  ],
+  "fda_510k_candidates": [
+    {
+      "k_number": "K811345",
+      "decision_date": "1981-07-10",
+      "date_received": "1981-05-12",
+      "device_name": "INSIGHT",
+      "applicant": "Staodynamics, Inc.",
+      "decision": "Substantially Equivalent"
+    },
+    {
+      "k_number": "K905625",
+      "decision_date": "1991-02-21",
+      "date_received": "1990-12-14",
+      "device_name": "CVIS INSIGHT IMAGING CATHETER",
+      "applicant": "Cardiovascular Imaging Systems, Inc.",
+      "decision": "Substantially Equivalent"
+    },
+    {
+      "k_number": "K904618",
+      "decision_date": "1991-04-12",
+      "date_received": "1990-10-11",
+      "device_name": "CVIS INSIGHT IMAGING CATHETER",
+      "applicant": "Cardiovascular Imaging Systems, Inc.",
+      "decision": "Substantially Equivalent"
+    },
+    {
+      "k_number": "K911414",
+      "decision_date": "1991-09-11",
+      "date_received": "1991-04-01",
+      "device_name": "CVIS INSIGHT IMAGING CATHETERS",
+      "applicant": "Cardiovascular Imaging Systems, Inc.",
+      "decision": "Substantially Equivalent"
+    },
+    {
+      "k_number": "K921147",
+      "decision_date": "1992-06-16",
+      "date_received": "1992-03-11",
+      "device_name": "CVIS INSIGHT IMAGING CATHETER FOR INTRALUMINAL USE",
+      "applicant": "Cardiovascular Imaging Systems, Inc.",
+      "decision": "Substantially Equivalent"
+    },
+    {
+      "k_number": "K921148",
+      "decision_date": "1992-06-16",
+      "date_received": "1992-03-11",
+      "device_name": "CVIS INSIGHT CATHETERS FOR INTRACARDIAC USE",
+      "applicant": "Cardiovascular Imaging Systems, Inc.",
+      "decision": "Substantially Equivalent"
+    },
+    {
+      "k_number": "K921631",
+      "decision_date": "1992-07-02",
+      "date_received": "1992-04-06",
+      "device_name": "CVIS INSIGHT IMAGING CATHETER FOR INTRALUMINAL",
+      "applicant": "Cardiovascular Imaging Systems, Inc.",
+      "decision": "Substantially Equivalent"
+    },
+    {
+      "k_number": "K921826",
+      "decision_date": "1992-08-26",
+      "date_received": "1992-04-16",
+      "device_name": "KODAK INSIGHT PORTABLE IMAGING SYSTEM",
+      "applicant": "Eastman Kodak Company",
+      "decision": "Substantially Equivalent"
+    },
+    {
+      "k_number": "K924922",
+      "decision_date": "1993-06-29",
+      "date_received": "1992-08-03",
+      "device_name": "CVIS INSIGHT IMAGING CATHETER",
+      "applicant": "Cardiovascular Imaging Systems, Inc.",
+      "decision": "Substantially Equivalent"
+    },
+    {
+      "k_number": "K930232",
+      "decision_date": "1993-07-21",
+      "date_received": "1993-01-19",
+      "device_name": "CVIS INSIGHT IMAGING GUIDE CATHETER",
+      "applicant": "Cardiovascular Imaging Systems, Inc.",
+      "decision": "Substantially Equivalent"
+    },
+    {
+      "k_number": "K942909",
+      "decision_date": "1994-07-29",
+      "date_received": "1994-06-21",
+      "device_name": "KODAK INSIGHT TWIN-LOAD INSERT",
+      "applicant": "Eastman Kodak Company",
+      "decision": "Substantially Equivalent"
+    },
+    {
+      "k_number": "K972340",
+      "decision_date": "1997-08-21",
+      "date_received": "1997-06-24",
+      "device_name": "INSIGHT 7000 PHASED ARRAY TORSO COIL",
+      "applicant": "Usa Instruments, Inc.",
+      "decision": "Substantially Equivalent"
+    },
+    {
+      "k_number": "K982535",
+      "decision_date": "1998-12-21",
+      "date_received": "1998-07-20",
+      "device_name": "INSIGHT DIAGNOSTIC IMAGING WORKSTATION",
+      "applicant": "Neo Imagery Technologies, Inc.",
+      "decision": "Substantially Equivalent"
+    },
+    {
+      "k_number": "K984444",
+      "decision_date": "1999-01-11",
+      "date_received": "1998-12-14",
+      "device_name": "INSIGHT GASTROINTESTINAL MOTILITY SYSTEM, MODEL S980000",
+      "applicant": "Sandhill Scientific, Inc.",
+      "decision": "Substantially Equivalent"
+    },
+    {
+      "k_number": "K990778",
+      "decision_date": "1999-06-03",
+      "date_received": "1999-03-09",
+      "device_name": "INSIGHT MILLENNIUM",
+      "applicant": "Fasstech",
+      "decision": "Substantially Equivalent"
+    },
+    {
+      "k_number": "K000252",
+      "decision_date": "2000-10-17",
+      "date_received": "2000-01-27",
+      "device_name": "INSIGHT 4000 ENDOSCOPE",
+      "applicant": "Insight Instruments Mfg., Inc.",
+      "decision": "Substantially Equivalent"
+    },
+    {
+      "k_number": "K011983",
+      "decision_date": "2001-08-30",
+      "date_received": "2001-06-26",
+      "device_name": "INSIGHT GENESIS",
+      "applicant": "Fasstech",
+      "decision": "Substantially Equivalent"
+    },
+    {
+      "k_number": "K012232",
+      "decision_date": "2002-06-07",
+      "date_received": "2001-07-16",
+      "device_name": "INSIGHT, MODEL S980000",
+      "applicant": "Sandhill Scientific, Inc.",
+      "decision": "Substantially Equivalent"
+    },
+    {
+      "k_number": "K023209",
+      "decision_date": "2003-10-10",
+      "date_received": "2002-09-26",
+      "device_name": "INSIGHT MILLENNIUM III",
+      "applicant": "Fasstech",
+      "decision": "Substantially Equivalent"
+    },
+    {
+      "k_number": "K061281",
+      "decision_date": "2006-06-19",
+      "date_received": "2006-05-08",
+      "device_name": "INSIGHT HEAD COIL",
+      "applicant": "Insight Neuroimaging Systems, LLC",
+      "decision": "Substantially Equivalent"
+    }
+  ],
+  "later_paper_candidates": [
+    {
+      "pmid": "27694098",
+      "pmcid": "PMC5065680",
+      "title": "Prediction of Sepsis in the Intensive Care Unit With Minimal Electronic Health Record Data: A Machine Learning Approach.",
+      "first_publication_date": "2016-09-30",
+      "abstract_start": " Background Sepsis is one of the leading causes of mortality in hospitalized patients. Despite this fact, a reliable means of predicting sepsis onset remains elusive. Early and accurate sepsis onset predictions could allow more aggressive and targeted therapy while maintaining antimicrobial stewardship. Existing detection methods suffer from low performance and often require time-consuming laboratory test results. Ob"
+    },
+    {
+      "pmid": "32166288",
+      "pmcid": "PMC7063939",
+      "title": "Retrospective Observational Study of the Clinical Performance Characteristics of a Machine Learning Approach to Early Sepsis Identification.",
+      "first_publication_date": "2019-09-13",
+      "abstract_start": "To estimate performance characteristics and impact on care processes of a machine learning, early sepsis recognition tool embedded in the electronic medical record. Design Retrospective review of electronic medical records and outcomes to determine sepsis prevalence among patients about whom a warning was received in real time and timing of that warning compared with clinician recognition of potential sepsis as deter"
+    },
+    {
+      "pmid": "33364604",
+      "pmcid": "PMC7752690",
+      "title": "Coronavirus Disease 2019 Calls for Predictive Analytics Monitoring-A New Kind of Illness Scoring System.",
+      "first_publication_date": "2020-12-18",
+      "abstract_start": "Coronavirus disease 2019 can lead to sudden and severe respiratory failure that mandates endotracheal intubation, a procedure much more safely performed under elective rather than emergency conditions. Early warning of rising risk of this event could benefit both patients and healthcare providers by reducing the high risk of emergency intubation. Current illness severity scoring systems, which usually update only whe"
+    },
+    {
+      "pmid": "40817344",
+      "pmcid": "PMC12356899",
+      "title": "Independent prognostic importance of blood urea nitrogen to albumin ratio in critically ill patients with congestive heart failure.",
+      "first_publication_date": "2025-08-15",
+      "abstract_start": "New studies have revealed an association between chronic heart failure, the severity of septic shock, and the blood urea nitrogen to albumin ratio (BAR). Nevertheless, its role in congestive heart failure patients admitted to the intensive care unit remains unclear. This study aimed to investigate the association between BAR and mortality among these patients. The present study analyzed data from the MIMIC-IV (versio"
+    },
+    {
+      "pmid": "42254015",
+      "pmcid": "PMC13236496",
+      "title": "Neutrophil immunometabolism in ACLF and sepsis: mechanisms, dysfunction, and therapeutic opportunities.",
+      "first_publication_date": "2026-05-22",
+      "abstract_start": "Innate immune cells, undergo profound metabolic changes in critical illnesses. In both, acute-on-chronic liver failure (ACLF) and sepsis, these alterations underpin the paradoxical coexistence of hyperinflammation and immune dysfunction. Here, we present a comparative framework to examine how immune metabolic circuits are reshaped across these two syndromes. We focus primarily on neutrophil function while also consid"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Cryo-EM and cryo-ET reveal organelle-scale spiral filaments of a malaria parasite dynamin-related protein for membrane fission",
+      "first_publication_date": "2026-12-10",
+      "abstract_start": "Dynamin-related proteins (Drps) catalyze membrane fission in key processes including endocytosis and organelle division, acting at sites ranging from narrow necks of endocytic vesicles to large multi-membrane organelles. However, the structural principles governing how Drps assemble large-diameter filaments for organelle fission remain unknown. Here, we show the malaria parasite Drp, PfDyn2, forms large spiral filame"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Integrating UK Biobank proteomics and Mendelian randomisation to investigate cognitive function and Alzheimer's disease",
+      "first_publication_date": "2026-12-10",
+      "abstract_start": " Background:   Circulating proteins may provide insight into biological pathways underlying individual differences in cognitive function and their relationship with Alzheimer's disease (AD) risk. We integrated observational proteomics with bidirectional Mendelian randomisation (MR) and Bayesian colocalisation to identify cognition-associated plasma proteins and investigate their potential causal relationships with co"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Dissecting the effects of calcium and temperature on the structural gating transitions of a mammalian TRPM5 channel",
+      "first_publication_date": "2026-12-11",
+      "abstract_start": "Transient Receptor Potential Melastatin 5 (TRPM5) plays a well-documented role in taste, insulin secretion, metabolic function, and feeding. It is primarily activated by Ca2+ binding to two distinct sites, one in the cytoplasmic domain and the other within the transmembrane Voltage Sensing Like Domain (VSLD). TRPM5 activity is also modulated by other stimuli, such as warm temperatures and voltage. However, it remains"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Reliance on an Individuals Longitudinal Data Relative to Population Data in General Precision Health Settings",
+      "first_publication_date": "2026-12-11",
+      "abstract_start": "Precision medicine focuses on tailoring preventive and disease treatment interventions to an individual's basic genomic, pathophysiologic, environmental exposure, and behavioral profile. Tailoring new, or matching existing, interventions to an individual's profile requires an in-depth understanding of the state of the processes and measures underlying that individual's health profile as well as their trajectories. Al"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "How Does Data Collection Influence Student Project Ownership in a Course-Based Undergraduate Research Experience?",
+      "first_publication_date": "2026-12-11",
+      "abstract_start": "Research experiences provide numerous benefits for undergraduates, including improved research skills, project ownership, and science identity. Although course-based undergraduate research experiences (CUREs) produce many of these benefits, less is known about how specific activities influence outcomes. In this study, we investigated the relationship between collecting data and students' sense of project ownership. W"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Aging Enhances Oculo-Neural Coupling During Speech Processing Under Competing Speech",
+      "first_publication_date": "2026-12-11",
+      "abstract_start": "Aging affects auditory processing and speech comprehension, particularly under challenging listening conditions. Recent evidence has highlighted the role of temporally aligned eye movements during speech processing (Ocular Speech Tracking), as well as their involvement in neural processing of speech (Oculo-Neural Coupling). However, the functional relevance of both processes remains unclear. Investigating how these m"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "A telomere-to-telomere genome of the African Trypanosome provides insight into the small chromosomes critical for antigenic variation",
+      "first_publication_date": "2026-12-11",
+      "abstract_start": "Pathogen immune evasion is critical to parasite survival. Many pathogens, particularly those which specialize in antigenic variation, dedicate a large portion of their genome to antigen-encoding genes. The parasite, Trypanosoma brucei, has an extensive repertoire of antigens and numerous antigen expression sites, but these have never been fully characterized in a single parasite strain due to their proximity to exten"
+    }
+  ]
+}

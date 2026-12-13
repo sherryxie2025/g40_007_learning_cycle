@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "-",
+      "date": null,
+      "source": "PubMed abstract",
+      "basis": "No statement that the ANN model was built or validated in this report",
+      "quote": ""
+    },
+    "review": {
+      "status": "-",
+      "date": null,
+      "source": "PubMed abstract",
+      "basis": "No IRB/ethics/governance approval or exemption for this study is stated in the bundle",
+      "quote": "",
+      "outcome": null
+    },
+    "deploy_start": {
+      "status": "u",
+      "date": null,
+      "source": "PubMed abstract",
+      "basis": "Randomized study clearly took place, but no study start date is given",
+      "quote": "One hundred fifteen patients were randomized 1:1 to either conventional CPAP titration (n = 58) or to an ANN-guided CPAP titration (n = 57)."
+    },
+    "evaluation_end": {
+      "status": "u",
+      "date": null,
+      "source": "PubMed abstract",
+      "basis": "Study results are reported, but no end date for enrollment/follow-up is stated",
+      "quote": "Patients in the ANN-guided CPAP titration arm were able to achieve optimal CPAP at a shorter time interval compared to the conventional group..."
+    },
+    "reassess": {
+      "status": "-",
+      "date": null,
+      "source": "bundle overall",
+      "basis": "No dated later public record in the bundle shows revision, continued use, or retirement of this specific CPAP ANN tool after the evaluation",
+      "quote": "",
+      "kind": null,
+      "scope": null
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "The bundle contains a randomized human study but no explicit dates for study start/end, no explicit ethics/IRB statement, and no clear later public record specific to this tool."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 3853,
+    "output_tokens": 859
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "paper_id": "G40_067",
+  "title": "Speedometer for withdrawal time monitoring during colonoscopy: a clinical implementation t",
+  "tool": "Speedometer (AI-aided withdrawal speed monitor)",
+  "search_terms": [
+    "Speedometer",
+    "AI speedometer",
+    "withdrawal speed monitor"
+  ],
+  "pubmed_title_match": 1.0,
+  "pubmed": {
+    "pmid": "36519564",
+    "title": "Speedometer for withdrawal time monitoring during colonoscopy: a clinical implementation trial.",
+    "journal": "Scandinavian journal of gastroenterology",
+    "abstract": "OBJECTIVES: Meticulous inspection of the mucosa during colonoscopy, represents a lengthier withdrawal time, but has been shown to increase adenoma detection rate (ADR). We investigated if artificial intelligence-aided speed monitoring can improve suboptimal withdrawal time. METHODS: We evaluated the implementation of a computer-aided speed monitoring device during colonoscopy at a large academic endoscopy center. After informed consent, patients ≥18 years undergoing colonoscopy between 5 March and 29 April 2021 were examined without the use of the speedometer, and with the speedometer between 29 April and 30 June 2021. All colonoscopies were recorded, and withdrawal time was assessed based on the recordings in a blinded fashion. We compared mean withdrawal time, percentage of withdrawal time ≥6 min, and ADR with and without the speedometer. RESULTS: One hundred sixty-six patients in each group were eligible for analyses. Mean withdrawal time was 9 min and 6.6 s (95% CI: 8 min and 34.8 s to 9 min and 39 s) without the use of the speedometer, and 9 min and 9 s (95% CI: 8 min and 45 s to 9 min and 33.6 s) with the speedometer; difference 2.3 s (95% CI: -42.3-37.7, p = 0.91). The ADRs were 45.2% (95% CI: 37.6-52.8) without the speedometer as compared to 45.8% (95% CI: 38.2-53.4) with the speedometer (p = 0.91). The proportion of colonoscopies with withdrawal time ≥6 min without the speedometer was 85.5% (95% CI: 80.2-90.9) versus 86.7% (95% CI: 81.6-91.9) with the speedometer (p = 0.75). CONCLUSIONS: Use of speed monitoring during withdrawal did not increase withdrawal time or ADR in colonoscopy. CLINICALTRIALS.GOV IDENTIFIER: NCT04710251.",
+    "article_date_electronic": "2022-12-15",
+    "journal_issue_date": "2023-06",
+    "history": {
+      "pubmed": "2022-12-16",
+      "entrez": "2022-12-15"
+    },
+    "doi": "10.1080/00365521.2022.2154616",
+    "pmcid": null,
+    "databank_ids": [
+      "NCT04710251"
+    ],
+    "crossref_online": [
+      "2022-12-15",
+      "published-online"
+    ]
+  },
+  "fulltext_note": "no PMCID",
+  "fulltext_snippets": [],
+  "registries": [
+    {
+      "nct": "NCT04710251",
+      "brief_title": "Effectiveness of Using the Speedometer During Colonoscopy",
+      "first_submitted": "2021-01-11",
+      "first_posted": "2021-01-14",
+      "start": "2021-03-01",
+      "start_type": "ESTIMATED",
+      "primary_completion": "2021-06-30",
+      "primary_completion_type": "ESTIMATED",
+      "completion": "2022-12-31",
+      "completion_type": "ESTIMATED",
+      "overall_status": "UNKNOWN",
+      "study_type": "INTERVENTIONAL",
+      "allocation": "NON_RANDOMIZED",
+      "intervention_model": "SEQUENTIAL",
+      "sponsor": "Norwegian Department of Health and Social Affairs",
+      "interventions": [
+        "Speedometer"
+      ],
+      "description_snippets": [
+        "Endpoint: Withdrawal time difference between colonoscopies done without the speedometer (control period) and colonoscopies done with the speedometer (intervention period). "
+      ],
+      "role": "listed for this paper"
+    }
+  ],
+  "followon_registry_candidates": [
+    {
+      "nct": "NCT04980846",
+      "title": "Design and Implementation of a Drunk Driving Detection System",
+      "start": "2021-08-15",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "University of Bern"
+    }
+  ],
+  "fda_510k_candidates": [],
+  "later_paper_candidates": [
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "The WTO Waiver on COVID-19 Vaccine Patents",
+      "first_publication_date": "2022-02-24",
+      "abstract_start": "In 2020, India and South Africa proposed a waiver (TRIPS Waiver) to temporarily suspend the protection of COVID-19 related intellectual property rights of countries belonging to the World Trade Organization (WTO). Disagreements between developing and developed countries over how to proceed stalled the adoption of the TRIPS Waiver until 2022. This was not the first time such a disagreement between the protection of in"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "The Impact of United States Engagement with Uruguay: 2000-2020",
+      "first_publication_date": "2022-03-01",
+      "abstract_start": "This study examines the diversity, scale, and impacts of efforts undertaken by the U.S. government and civil society to boost prosperity in Uruguay. It provides quantitative assessments of resource flows from the U.S. through such channels as investment, trade, and programs of direct and indirect assistance. It also presents qualitative information on flows of knowledge and expertise – through such mechanisms as tech"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "The Impact of United States Engagement with Chile: 2000-2020",
+      "first_publication_date": "2022-04-26",
+      "abstract_start": "This study examines the diversity, scale, and impacts of efforts undertaken by the U.S. government and civil society to boost prosperity in Chile. It provides quantitative assessments of resource flows from the U.S. through such channels as investment, trade, and programs of direct and indirect assistance. It also presents qualitative information on flows of knowledge and expertise – through such mechanisms as techno"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "What was Hybrid? A Systematic Review of Hybrid Collaboration and Meetings Research",
+      "first_publication_date": "2022-06-24",
+      "abstract_start": "Interest in hybrid collaboration and meetings (HCM), where several co-located participants engage in coordinated work with remote participants, is gaining unprecedented momentum after the rapid shift in working from home due to the COVID-19 pandemic. However, while the interest is new, researchers have been exploring HCM phenomena for decades, albeit dispersed across diverse research traditions, using different terms"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Resilience Decoded: The Role of Firms, Global Value Chains and the State in COVID-19 Medical Supplies",
+      "first_publication_date": "2022-09-28",
+      "abstract_start": "This paper examines the impacts of the COVID-19 pandemic on resilience. We argue that resilience is not a one-dimensional concept but has different meanings at the levels of the firm (operational efficiency), global value chains (appropriate governance), and the nation-state (national security). To decode and illustrate resilience dynamics, we draw lessons from case studies of four medical supply products— rubber glo"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Neural Mechanisms of Feedback Processing and Regulation Recalibration during Neurofeedback Training",
+      "first_publication_date": "2024-08-19",
+      "abstract_start": "The acquisition of new skills is facilitated by providing individuals with feedback that reflects their performance. This process creates a closed loop that involves feedback processing and regulation recalibration to promote effective training. Functional magnetic resonance imaging (fMRI)-based neurofeedback is unique in applying this principle by delivering direct feedback on the self-regulation of brain activity. "
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Analysis of the Influence of the Driving Modes in a Hybrid Vehicle During Urban Trips to Determine the Fuel Consumption Rate per Kilometer Driven",
+      "first_publication_date": "2025-02-03",
+      "abstract_start": "Due to the growth of pollutant emissions caused by the burning of fossil fuels (CO2) produced by internal combustion vehicles, the automotive industry aims to increasingly reduce fuel consumption in vehicles. In the present investigation, we analyzed how the different driving modes of an HEV influence the rate of fuel consumption per kilometer traveled during urban trips in the city of Guayaquil, Ecuador. A 2022 Toyo"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Impact of Psychosocial Stress in Early Life on Pace of Aging in Young Adulthood",
+      "first_publication_date": "2025-05-23",
+      "abstract_start": " Abstract   Background: Early-life psychosocial stress is increasingly recognized as a contributor to accelerated biological aging and health disparities, yet its impact during young adulthood remains underexplored.​ Existing studies often focus on one or two dimensions of stress exposure and rely on retrospective assessments. Utilizing data from a longitudinal cohort initiated in 1989, we aim to examine the impact o"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "Drivers’ Attention to Dash-based Human-Machine Interfaces: The Effect of Partial Automation and Cognitive Load",
+      "first_publication_date": "2025-06-24",
+      "abstract_start": " A vehicle’s dash-based Human-Machine Interface (HMI) provides critical information to drivers. However, the location of these displays can take drivers' visual attention away from the forward view and compromise safety. As vehicle automation becomes increasingly common, its impact on drivers’ visual attention to dash-based HMI remains under-explored. Moreover, drivers tend to engage more frequently in non-driving-re"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "An epigenetic speedometer to measure Pace of Aging: FraminghamPACE",
+      "first_publication_date": "2026-07-09",
+      "abstract_start": " ABSTRACT  Geroscience clinical trials need biomarker surrogate endpoints for healthspan. Leading candidates are omics-based composites developed from machine learning analysis of aging phenotypes including calendar age, survival, functional capacity, and Pace of Aging. Existing Pace of Aging biomarkers were developed in the Dunedin Longitudinal Study, limiting inference about the strengths and weaknesses of the meth"
+    }
+  ]
+}

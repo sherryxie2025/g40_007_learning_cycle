@@ -1,0 +1,1 @@
+{"version":"6.9","hitCount":0,"request":{"queryString":"\"BP recommendation system\" AND PUB_YEAR:[2020 TO 2026]","resultType":"core","cursorMark":"*","pageSize":15,"sort":"P_PDATE_D asc","synonym":false},"resultList":{"result":[]}}

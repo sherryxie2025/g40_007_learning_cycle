@@ -1,0 +1,290 @@
+{
+  "paper_id": "G40_007",
+  "title": "Artificial intelligence-assisted clinical decision support for childhood asthma management",
+  "tool": "Asthma-Guidance and Prediction System (A-GPS)",
+  "search_terms": [
+    "A-GPS",
+    "Asthma-Guidance and Prediction System"
+  ],
+  "pubmed_title_match": 1.0,
+  "pubmed": {
+    "pmid": "34339438",
+    "title": "Artificial intelligence-assisted clinical decision support for childhood asthma management: A randomized clinical trial.",
+    "journal": "PloS one",
+    "abstract": "RATIONALE: Clinical decision support (CDS) tools leveraging electronic health records (EHRs) have been an approach for addressing challenges in asthma care but remain under-studied through clinical trials. OBJECTIVES: To assess the effectiveness and efficiency of Asthma-Guidance and Prediction System (A-GPS), an Artificial Intelligence (AI)-assisted CDS tool, in optimizing asthma management through a randomized clinical trial (RCT). METHODS: This was a single-center pragmatic RCT with a stratified randomization design conducted for one year in the primary care pediatric practice of the Mayo Clinic, MN. Children (<18 years) diagnosed with asthma receiving care at the study site were enrolled along with their 42 primary care providers. Study subjects were stratified into three strata (based on asthma severity, asthma care status, and asthma diagnosis) and were blinded to the assigned groups. MEASUREMENTS: Intervention was a quarterly A-GPS report to clinicians including relevant clinical information for asthma management from EHRs and machine learning-based prediction for risk of asthma exacerbation (AE). Primary endpoint was the occurrence of AE within 1 year and secondary outcomes included time required for clinicians to review EHRs for asthma management. MAIN RESULTS: Out of 555 participants invited to the study, 184 consented for the study and were randomized (90 in intervention and 94 in control group). Median age of 184 participants was 8.5 years. While the proportion of children with AE in both groups decreased from the baseline (P = 0.042), there was no difference in AE frequency between the two groups (12% for the intervention group vs. 15% for the control group, Odds Ratio: 0.82; 95%CI 0.374-1.96; P = 0.626) during the study period. For the secondary end points, A-GPS intervention, however, significantly reduced time for reviewing EHRs for asthma management of each participant (median: 3.5 min, IQR: 2-5), compared to usual care without A-GPS (median: 11.3 min, IQR: 6.3-15); p<0.001). Mean health care costs with 95%CI of children during the trial (compared to before the trial) in the intervention group were lower than those in the control group (-$1,036 [-$2177, $44] for the intervention group vs. +$80 [-$841, $1000] for the control group), though there was no significant difference (p = 0.12). Among those who experienced the first AE during the study period (n = 25), those in the intervention group had timelier follow up by the clinical care team compared to those in the control group but no significant difference was found (HR = 1.93; 95% CI: 0.82-1.45, P = 0.10). There was no difference in the proportion of duration when patients had well-controlled asthma during the study period between the intervention and the control groups. CONCLUSIONS: While A-GPS-based intervention showed similar reduction in AE events to usual care, it might reduce clinicians' burden for EHRs review resulting in efficient asthma management. A larger RCT is needed for further studying the findings. TRIAL REGISTRATION: ClinicalTrials.gov Identifier: NCT02865967.",
+    "article_date_electronic": "2021-08-02",
+    "journal_issue_date": "2021",
+    "history": {
+      "received": "2021-04-06",
+      "accepted": "2021-07-08",
+      "entrez": "2021-08-02",
+      "pubmed": "2021-08-03"
+    },
+    "doi": "10.1371/journal.pone.0255261",
+    "pmcid": "PMC8328289",
+    "databank_ids": [
+      "NCT02865967"
+    ],
+    "crossref_online": [
+      "2021-08-02",
+      "published-online"
+    ]
+  },
+  "fulltext_note": "PMC8328289: open-access full text",
+  "fulltext_snippets": [
+    "[Methods] This was a single-center pragmatic RCT with a stratified randomization design conducted for one year in the primary care pediatric practice of the Mayo Clinic, MN.",
+    "[Trial registration] ClinicalTrials.gov Identifier: NCT02865967.",
+    "[Introduction] While many AI algorithms have been developed [10–12] and even approved for Software as Medical Device (SaMD) by the FDA [12, 13], few AI algorithms have been tested and shown to have an actual improvement in health outcomes in a randomized clinical trial (RCT) [14, 15].",
+    "[Study design and subjects] The study was designed as a single-center pragmatic RCT with a stratified randomization design for one year (Dec 13, 2016, to Dec 12, 2017) which assessed the effectiveness of A-GPS on asthma outcomes (Figs 1 and 2).",
+    "[Study design and subjects] This study was registered at the Clinical Trial Registration (NCT02865967).",
+    "[Study design and subjects] This study (IRB number:15–004435) was approved by the Mayo Clinic Institutional Review Board (IRB) on July 8, 2016.",
+    "[Study population and setting] However, Olmsted County has been becoming more diverse as indicated by the racial and ethnic characteristics of children enrolled in public schools (In 2019, 35.2% reported to be a non-white).",
+    "[Study population and setting] Mayo Clinic Primary Care Pediatric Practices offer primary care service at four locations within Olmsted County, and this study was conducted in the primary care practice site (i.e., including teaching pediatric faculty, residents, and nurse practitioners).",
+    "[Study intervention] Inclusion criteria were as follows: children 1) under age 18 living in Olmsted County, 2) who had received medical care from pediatric primary care practice, Mayo Clinic, Rochester, between 2013 and 2016 and 3) research authorization using medical record for research.",
+    "[Study intervention] Our study coordinators obtained and recorded the signed Health Insurance Portability and Accountability Act (HIPAA) form and the Mayo Clinic Institutional Review Board-approved verbal consent (See S1 File) from a parent or a guardian for study participation for their children given the nature of this minimal risk study."
+  ],
+  "registries": [
+    {
+      "nct": "NCT02865967",
+      "brief_title": "Developing and Implementing Asthma-Guidance and Prediction System (a-GPS) for Better Asthma Management",
+      "first_submitted": "2016-07-20",
+      "first_posted": "2016-08-15",
+      "start": "2016-08",
+      "start_type": "ACTUAL",
+      "primary_completion": "2017-12",
+      "primary_completion_type": "ACTUAL",
+      "completion": "2017-12",
+      "completion_type": "ACTUAL",
+      "overall_status": "COMPLETED",
+      "study_type": "INTERVENTIONAL",
+      "allocation": "RANDOMIZED",
+      "intervention_model": "PARALLEL",
+      "sponsor": "Mayo Clinic",
+      "interventions": [
+        "Usual care + a-GPS",
+        "Usual care"
+      ],
+      "description_snippets": [
+        "The primary goal of this clinical trial is to implement the asthma-Guidance and Prediction System (a-GPS) on the Asthma Management Program (AMP, a current care coordination program for asthma care of children aged 5-17 years at Mayo Clinic).",
+        "Primary hypothesis: The implementation of a-GPS in the current care is logistically feasible.",
+        "Despite the availability of evidence-based guidelines for asthma management and effective asthma therapies, asthma continues to cause a significant morbidity and burden to our society.",
+        "Growing deployments of Electronic Health Records (EHRs) systems have established large practice-based longitudinal datasets, which allow for the identification of patient cohorts for epidemiological investigations and population-based management.",
+        "For example, we recently developed an NLP algorithm for the Predetermined Asthma Criteria (PAC) that can ascertain asthma status without manual chart review.",
+        "The primary goals of this proposed clinical trial are 1) to implement the asthma-Guidance and Prediction System (a-GPS) on Asthma Management Program (AMP, a current care coordination program for asthma care of children aged 5-17 years at Mayo Clinic) and 2) assess the impact of a-GPS on the primary and secondary end points for a one-year study period.",
+        "These goals will be accomplished by conducting a randomized clinical trial with block design for three groups of children as the groups (blocks) of children are significantly heterogeneous in terms of receiving asthma care.",
+        "The primary end points include asthma outcome using quarterly measured age-appropriate asthma control questionnaire (ie, Asthma Control Test (ACT; validated for children aged ≥ 4 years) scores for children ≥ 4 years: a total duration of ACT scores \\> 19, or Test for Respiratory and Asthma Control in Kids (TRACK; validated for children under 5 years) scores for children \\<4 years: a total duration of TRACK scores \\< 80), care quality (timely care in response to asthma-related events), and costs (total costs per member).",
+        "For those in Block 3, the rate of a physician diagnosis of asthma during the study will be also compared between the intervention and control groups as a measure for quality care."
+      ],
+      "role": "listed for this paper"
+    }
+  ],
+  "followon_registry_candidates": [
+    {
+      "nct": "NCT01736748",
+      "title": "Dynamo: a Tailored Lifestyle Promotion Intervention Among Pediatric Patients With Cardiometabolic Risk Factors",
+      "start": "2012-08",
+      "start_type": "ACTUAL",
+      "status": "RECRUITING",
+      "sponsor": "St. Justine's Hospital"
+    },
+    {
+      "nct": "NCT02852499",
+      "title": "Following of Atmospheric Pollution Exposure During Pregnancy and Effects on Health",
+      "start": "2014-07",
+      "start_type": null,
+      "status": "UNKNOWN",
+      "sponsor": "University Hospital, Grenoble"
+    },
+    {
+      "nct": "NCT02573454",
+      "title": "Prosocial Exercise: Does Exercising for Charity Result in Greater Well-Being and Physical Activity?",
+      "start": "2015-02",
+      "start_type": null,
+      "status": "COMPLETED",
+      "sponsor": "University of British Columbia"
+    },
+    {
+      "nct": "NCT03469414",
+      "title": "Manual Wheelchair Speed, Maneuverability, and Endurance and Community Access",
+      "start": "2018-03-31",
+      "start_type": "ACTUAL",
+      "status": "TERMINATED",
+      "sponsor": "Allina Health System"
+    },
+    {
+      "nct": "NCT04267484",
+      "title": "What Are my Options to Stay Safe at Home: Technology For Aging at Home",
+      "start": "2018-11-28",
+      "start_type": "ACTUAL",
+      "status": "UNKNOWN",
+      "sponsor": "CHU de Quebec-Universite Laval"
+    },
+    {
+      "nct": "NCT05264155",
+      "title": "Evaluation of the Impact of Adaptive Goal Setting on Engagement Levels of Government Staff With a Gamified mHealth Tool",
+      "start": "2019-10-14",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "Eindhoven University of Technology"
+    },
+    {
+      "nct": "NCT04041973",
+      "title": "Study to Assess Efficacy of Artemether-lumefantrine Prophylaxis Against Forest Malaria in Cambodia (PAL_Cambodia)",
+      "start": "2020-03-11",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "University of Oxford"
+    },
+    {
+      "nct": "NCT05096000",
+      "title": "InterMob: a Randomized Controlled Trial Aimed at Reducing Car Use in Regular Car Users",
+      "start": "2021-09-21",
+      "start_type": "ACTUAL",
+      "status": "UNKNOWN",
+      "sponsor": "Aina Chalabaev"
+    },
+    {
+      "nct": "NCT04014348",
+      "title": "Geospatial Analysis of Neighborhood Environmental Stress in Relation to Biological Markers of Cardiovascular Health and Health Behaviors in Women",
+      "start": "2021-10-20",
+      "start_type": "ACTUAL",
+      "status": "RECRUITING",
+      "sponsor": "National Heart, Lung, and Blood Institute (NHLBI)"
+    },
+    {
+      "nct": "NCT05080972",
+      "title": "Mobile HIV Prevention App for Black Women",
+      "start": "2022-02-05",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "Emory University"
+    },
+    {
+      "nct": "NCT05625685",
+      "title": "Equitable Smoking Relapse Prevention",
+      "start": "2023-10-02",
+      "start_type": "ESTIMATED",
+      "status": "WITHDRAWN",
+      "sponsor": "Bryan W. Heckman"
+    },
+    {
+      "nct": "NCT06307197",
+      "title": "HAAL: HeAlthy Ageing Eco-system for peopLe With Dementia",
+      "start": "2023-10-02",
+      "start_type": "ACTUAL",
+      "status": "UNKNOWN",
+      "sponsor": "Istituto Nazionale di Ricovero e Cura per Anziani"
+    },
+    {
+      "nct": "NCT05450159",
+      "title": "The Refreshing Older Adults' Driving Skills (ROADSkills) Program",
+      "start": "2023-10-17",
+      "start_type": "ACTUAL",
+      "status": "UNKNOWN",
+      "sponsor": "McMaster University"
+    },
+    {
+      "nct": "NCT05044013",
+      "title": "Training in mHealth Prevention With MSM",
+      "start": "2023-11-15",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "University of Connecticut"
+    },
+    {
+      "nct": "NCT06062433",
+      "title": "A Study of Remote Asthma Management Using an Integrated Artificial Intelligence-assisted EHR Dashboard and Mobile Device Compared With Usual Asthma Care to Treat 6-17 Year Old Patients",
+      "start": "2023-12-05",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "Mayo Clinic"
+    }
+  ],
+  "fda_510k_candidates": [],
+  "later_paper_candidates": [
+    {
+      "pmid": "33371009",
+      "pmcid": "PMC7011897",
+      "title": "Expert artificial intelligence-based natural language processing characterises childhood asthma.",
+      "first_publication_date": "2020-02-01",
+      "abstract_start": " Introduction The lack of effective, consistent, reproducible and efficient asthma ascertainment methods results in inconsistent asthma cohorts and study results for clinical trials or other studies. We aimed to assess whether application of expert artificial intelligence (AI)-based natural language processing (NLP) algorithms for two existing asthma criteria to electronic health records of a paediatric population sy"
+    },
+    {
+      "pmid": "35854754",
+      "pmcid": "PMC9285150",
+      "title": "A Technical Performance Study and Proposed Systematic and Comprehensive Evaluation of an ML-based CDS Solution for Pediatric Asthma.",
+      "first_publication_date": "2022-05-23",
+      "abstract_start": "Achieving optimal care for pediatric asthma patients depends on giving clinicians efficient access to pertinent patient information. Unfortunately, adherence to guidelines or best practices has shown to be challenging, as relevant information is often scattered throughout the patient record in both structured data and unstructured clinical notes. Furthermore, in the absence of supporting tools, the onus of consolidat"
+    },
+    {
+      "pmid": "35396996",
+      "pmcid": "PMC9196683",
+      "title": "Assessing socioeconomic bias in machine learning algorithms in health care: a case study of the HOUSES index.",
+      "first_publication_date": "2022-06-01",
+      "abstract_start": " Objective Artificial intelligence (AI) models may propagate harmful biases in performance and hence negatively affect the underserved. We aimed to assess the degree to which data quality of electronic health records (EHRs) affected by inequities related to low socioeconomic status (SES), results in differential performance of AI models across SES. Materials and methods This study utilized existing machine learning m"
+    },
+    {
+      "pmid": "38013156",
+      "pmcid": "PMC11089647",
+      "title": "Rural Health Disparities in Allergy, Asthma, and Immunologic Diseases: The Current State and Future Direction for Clinical Care and Research.",
+      "first_publication_date": "2023-11-25",
+      "abstract_start": "Rural health disparities are well documented and continue to jeopardize the long-term health and wellness for the millions of individuals who live in rural America. The disparities observed between urban and rural residents encompass numerous morbidity and mortality measures for several chronic diseases and have been referred to as the \"rural mortality penalty.\" Although the unmet health needs of rural communities ar"
+    },
+    {
+      "pmid": "38224482",
+      "pmcid": "PMC10825767",
+      "title": "Clinical Needs Assessment of a Machine Learning-Based Asthma Management Tool: User-Centered Design Approach.",
+      "first_publication_date": "2024-01-15",
+      "abstract_start": " Background Personalized asthma management depends on a clinician's ability to efficiently review patient's data and make timely clinical decisions. Unfortunately, efficient and effective review of these data is impeded by the varied format, location, and workflow of data acquisition, storage, and processing in the electronic health record. While machine learning (ML) and clinical decision support tools are well-posi"
+    },
+    {
+      "pmid": "38534906",
+      "pmcid": "PMC10969561",
+      "title": "Artificial-Intelligence-Based Clinical Decision Support Systems in Primary Care: A Scoping Review of Current Clinical Implementations.",
+      "first_publication_date": "2024-03-13",
+      "abstract_start": "Primary Care Physicians (PCPs) are the first point of contact in healthcare. Because PCPs face the challenge of managing diverse patient populations while maintaining up-to-date medical knowledge and updated health records, this study explores the current outcomes and effectiveness of implementing Artificial Intelligence-based Clinical Decision Support Systems (AI-CDSSs) in Primary Healthcare (PHC). Following the PRI"
+    },
+    {
+      "pmid": "39190449",
+      "pmcid": "PMC11387921",
+      "title": "Exploring Machine Learning Applications in Pediatric Asthma Management: Scoping Review.",
+      "first_publication_date": "2024-08-27",
+      "abstract_start": " Background The integration of machine learning (ML) in predicting asthma-related outcomes in children presents a novel approach in pediatric health care. Objective This scoping review aims to analyze studies published since 2019, focusing on ML algorithms, their applications, and predictive performances. Methods We searched Ovid MEDLINE ALL and Embase on Ovid, the Cochrane Library (Wiley), CINAHL (EBSCO), and Web of"
+    },
+    {
+      "pmid": "40091884",
+      "pmcid": "PMC11908553",
+      "title": "AI model for predicting asthma prognosis in children.",
+      "first_publication_date": "2025-01-31",
+      "abstract_start": " Background Childhood asthma often continues into adulthood, but some children experience remission. Utilizing electronic health records (EHRs) to predict asthma prognosis can aid health care providers and patients in developing effective prioritized care plans. Objective We aimed to develop artificial intelligence (AI) models using various clinical variables extracted from EHRs to predict childhood asthma prognosis "
+    },
+    {
+      "pmid": "40251545",
+      "pmcid": "PMC12008861",
+      "title": "Applications of machine learning approaches for pediatric asthma exacerbation management: a systematic review.",
+      "first_publication_date": "2025-04-18",
+      "abstract_start": " Background Pediatric asthma is a common chronic respiratory disease worldwide, and its acute exacerbation events significantly impact children's health and quality of life. Machine learning, an advanced data analysis technique, has shown great potential in healthcare applications in recent years. This systematic review aims to assess the application of ML techniques in pediatric asthma exacerbation and explore their"
+    },
+    {
+      "pmid": "40851769",
+      "pmcid": "PMC12367921",
+      "title": "Artificial Intelligence in the Management of Asthma: A Review of a New Frontier in Patient Care.",
+      "first_publication_date": "2025-08-16",
+      "abstract_start": "Asthma, a chronic respiratory condition, impacts over 339 million individuals globally, including 25 million in the United States, contributing to significant morbidity and healthcare costs. Despite advances, challenges persist in managing exacerbations, ensuring medication adherence, and patient education. This narrative review explores the transformative potential of artificial intelligence (AI) in improving asthma"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "General practitioners’ experiences of providing palliative care for people with chronic obstructive pulmonary disease or heart failure: a qualitative evidence synthesis protocol",
+      "first_publication_date": "2026-12-02",
+      "abstract_start": " Introduction:   Most palliative care needs of people with non-malignant chronic conditions, such as chronic obstructive pulmonary disease (COPD) and heart failure, can be met using a non-specialist palliative care approach. Non-specialist palliative care delivered in primary care settings is known as primary palliative care, with general practitioners (GPs) well-positioned to provide this level of care. Understandin"
+    },
+    {
+      "pmid": null,
+      "pmcid": null,
+      "title": "YOLOv8-Based Detection of Potholes and Cracks: A Real-Time Approach for Road Infrastructure Monitoring",
+      "first_publication_date": "2026-12-03",
+      "abstract_start": " Abstract   High-quality road infrastructure is essential for ensuring safe transportation, fostering economic growth, and enabling sustainable urban development. Road surface defects such as potholes, longitudinal cracks, transverse cracks, and alligator cracks pose significant safety risks, accelerate vehicle deterioration, and increase infrastructure maintenance challenges. Conventional manual inspection methods a"
+    }
+  ]
+}

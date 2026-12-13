@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "-",
+      "date": null,
+      "source": "PubMed abstract; registry NCT04555135",
+      "basis": "no statement that the deployed model was built or validated in the bundle",
+      "quote": ""
+    },
+    "review": {
+      "status": "-",
+      "date": null,
+      "source": "PubMed abstract; registry NCT04555135",
+      "basis": "no IRB/ethics/governance approval or FDA authorization for this study/tool is stated in the bundle",
+      "quote": "",
+      "outcome": null
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2020-09-28",
+      "source": "registry NCT04555135",
+      "basis": "actual study start date",
+      "quote": "start 2020-09-28 (ACTUAL)"
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2021-09-24",
+      "source": "registry NCT04555135; PubMed abstract",
+      "basis": "actual primary completion date / end of study period",
+      "quote": "primary completion 2021-09-24 (ACTUAL)"
+    },
+    "reassess": {
+      "status": "-",
+      "date": null,
+      "source": "follow-on registry candidates; later papers mentioning the tool",
+      "basis": "no dated public record after evaluation end showing revision, continued use, or retirement of this specific tool",
+      "quote": "",
+      "kind": null,
+      "scope": null
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "The trial was randomized and parallel (block-randomized). No public record in the bundle documents model development/validation, ethics review, or a post-evaluation reassessment decision for EndoVigilant."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 3420,
+    "output_tokens": 843
+  }
+}

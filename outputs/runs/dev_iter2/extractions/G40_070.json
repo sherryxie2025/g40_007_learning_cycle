@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "PubMed abstract; full text [Clinical Study Cohort and System Architecture]",
+      "basis": "the deployed BP modeling/recommendation system had to be built and validated before it could be applied in the clinical study, but no build/validation date is stated",
+      "quote": "\"Our proposed system consists of automated data collection ... We propose Random Forest ... and subsequent generation of precise recommendations\""
+    },
+    "review": {
+      "status": "u",
+      "date": null,
+      "source": "full text [Clinical Study Cohort and System Architecture]",
+      "basis": "UC San Diego IRB review/approval is stated for this study, but no approval date is given",
+      "quote": "\"Our clinical study (protocol #181405) was reviewed and approved by UC San Diego Human Research Protections Program, which operates Institutional Review Boards (IRBs) at UC San Diego.\"",
+      "outcome": "approved"
+    },
+    "deploy_start": {
+      "status": "u",
+      "date": null,
+      "source": "PubMed abstract",
+      "basis": "the clinical study using the system clearly occurred, but no start date is stated",
+      "quote": "\"we performed a clinical study, applying our system to 25 patients with elevated BP or stage I hypertension for three consecutive months\""
+    },
+    "evaluation_end": {
+      "status": "u",
+      "date": null,
+      "source": "PubMed abstract",
+      "basis": "the evaluation period ended after three consecutive months, but no calendar end date is stated",
+      "quote": "\"for three consecutive months\""
+    },
+    "reassess": {
+      "status": "-",
+      "date": null,
+      "source": "none",
+      "basis": "no dated public record after the evaluation showing revision, continued use, or retirement of this exact tool",
+      "quote": "",
+      "kind": null,
+      "scope": null
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "The paper reports a randomized controlled experiment for the recommendation component; however, the bundle gives no calendar dates for study start or end. No later record in the bundle clearly documents a post-study revise/continue/retire decision for this exact UCSD BP system."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 3949,
+    "output_tokens": 934
+  }
+}

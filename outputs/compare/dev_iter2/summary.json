@@ -1,0 +1,48 @@
+{
+  "dev_iter2": {
+    "event_recall": 0.889,
+    "recall_n": 54,
+    "recall_by_event_type": {
+      "develop_validate": "10/10",
+      "review": "4/8",
+      "deploy_start": "10/10",
+      "evaluation_end": "10/10",
+      "disseminate": "10/10",
+      "reassess": "4/6"
+    },
+    "status_agreement": 0.833,
+    "status_kappa": 0.723,
+    "dates_both_D": 29,
+    "dates_within_30d": 0.966,
+    "intervals": {
+      "T1": {
+        "reference_computable": 1,
+        "pipeline_computable_too": 1,
+        "within_30d": 1
+      },
+      "T2": {
+        "reference_computable": 8,
+        "pipeline_computable_too": 8,
+        "within_30d": 7
+      },
+      "T3": {
+        "reference_computable": 8,
+        "pipeline_computable_too": 8,
+        "within_30d": 8
+      },
+      "T4": {
+        "reference_computable": 8,
+        "pipeline_computable_too": 8,
+        "within_30d": 8
+      }
+    },
+    "interval_cycles_within_30d": "24/25",
+    "interval_share_within_30d": 0.96,
+    "C1_S1_agreement": "16/20",
+    "direction_of_disagreement": {
+      "reference found, pipeline '-'": 6,
+      "pipeline dated, reference undated": 3,
+      "reference dated, pipeline undated": 1
+    }
+  }
+}

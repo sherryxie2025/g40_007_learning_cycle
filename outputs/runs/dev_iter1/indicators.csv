@@ -1,0 +1,71 @@
+cycle_id,indicator,value,note
+G40_007,T1,,"not computable: develop_validate=u, deploy_start=D"
+G40_025,T1,,"not computable: develop_validate=-, deploy_start=u"
+G40_033,T1,,"not computable: develop_validate=u, deploy_start=D"
+G40_049,T1,,"not computable: develop_validate=-, deploy_start=D"
+G40_051,T1,,"not computable: develop_validate=-, deploy_start=D"
+G40_064,T1,,"not computable: develop_validate=u, deploy_start=D"
+G40_067,T1,,"not computable: develop_validate=-, deploy_start=D"
+G40_070,T1,,"not computable: develop_validate=u, deploy_start=u"
+G40_090,T1,,"not computable: develop_validate=-, deploy_start=D"
+G40_101,T1,,"not computable: develop_validate=-, deploy_start=D"
+G40_007,T2,364,2016-12-13 -> 2017-12-12
+G40_025,T2,,"not computable: deploy_start=u, evaluation_end=u"
+G40_033,T2,60,2016-12-16 -> 2017-02-14
+G40_049,T2,361,2020-09-28 -> 2021-09-24
+G40_051,T2,279,2019-06-26 -> 2020-03-31
+G40_064,T2,422,2021-01-01 -> 2022-02-27
+G40_067,T2,117,2021-03-05 -> 2021-06-30
+G40_070,T2,,"not computable: deploy_start=u, evaluation_end=u"
+G40_090,T2,456,2019-08-19 -> 2020-11-17
+G40_101,T2,245,2014-05-16 -> 2015-01-16
+G40_007,T3,1329,2017-12-12 -> 2021-08-02
+G40_025,T3,,"not computable: evaluation_end=u, disseminate=D"
+G40_033,T3,268,2017-02-14 -> 2017-11-09
+G40_049,T3,531,2021-09-24 -> 2023-03-09
+G40_051,T3,401,2020-03-31 -> 2021-05-06
+G40_064,T3,568,2022-02-27 -> 2023-09-18
+G40_067,T3,533,2021-06-30 -> 2022-12-15
+G40_070,T3,,"not computable: evaluation_end=u, disseminate=D"
+G40_090,T3,829,2020-11-17 -> 2023-02-24
+G40_101,T3,923,2015-01-16 -> 2017-07-27
+G40_007,T4,27,2016-07-20 -> 2016-08-16
+G40_025,T4,,"not computable: register=-, deploy_start=-"
+G40_033,T4,-15,2016-12-31 -> 2016-12-16
+G40_049,T4,17,2020-09-11 -> 2020-09-28
+G40_051,T4,2,2019-06-24 -> 2019-06-26
+G40_064,T4,-836,2023-04-17 -> 2021-01-01
+G40_067,T4,49,2021-01-11 -> 2021-03-01
+G40_070,T4,,"not computable: register=-, deploy_start=-"
+G40_090,T4,77,2019-06-03 -> 2019-08-19
+G40_101,T4,-952,2016-12-23 -> 2014-05-16
+G40_007,C1,unknown,
+G40_025,C1,unknown,
+G40_033,C1,yes,2017-07-01 (ClinicalTrials.gov candidate NCT03235193: earliest follow-on registry start after evaluation end)
+G40_049,C1,unknown,
+G40_051,C1,yes,2021-08-30 (registry NCT04963218: earliest later follow-on study listed after primary completion; treated as continued evaluation of the same low-LVEF ECG-AI tool)
+G40_064,C1,yes,2022-10-21 (FDA 510(k) candidates: post-evaluation FDA decision for the Viz LVO product family)
+G40_067,C1,unknown,
+G40_070,C1,unknown,
+G40_090,C1,unknown,
+G40_101,C1,yes,2017-09-27 (registry NCT03015389: follow-on study start date after the evaluation ended)
+G40_007,R1,RCT,RANDOMIZED / PARALLEL
+G40_025,R1,RCT,
+G40_033,R1,RCT,RANDOMIZED / FACTORIAL
+G40_049,R1,RCT,RANDOMIZED / PARALLEL
+G40_051,R1,cluster RCT,RANDOMIZED / PARALLEL
+G40_064,R1,stepped-wedge,RANDOMIZED / CROSSOVER
+G40_067,R1,pre/post or other non-randomised,NON_RANDOMIZED / SEQUENTIAL
+G40_070,R1,RCT,
+G40_090,R1,stepped-wedge,RANDOMIZED / CROSSOVER
+G40_101,R1,RCT,
+G40_007,S1,unknown, 
+G40_025,S1,unknown, bundle overall
+G40_033,S1,yes,2017-07-01 ClinicalTrials.gov candidate NCT03235193
+G40_049,S1,unknown, follow-on registry candidates; later papers mentioning the tool
+G40_051,S1,yes,2021-08-30 registry NCT04963218
+G40_064,S1,yes,2022-10-21 FDA 510(k) candidates
+G40_067,S1,unknown, PAPER G40_067 bundle
+G40_070,S1,unknown, bundle
+G40_090,S1,unknown, Later papers; follow-on registry candidates
+G40_101,S1,yes,2017-09-27 registry NCT03015389

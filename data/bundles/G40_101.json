@@ -1,0 +1,203 @@
+{
+  "paper_id": "G40_101",
+  "title": "Increased detection of Barrett's esophagus-associated neoplasia using wide-area trans-epit",
+  "tool": "WATS3D (CDx Diagnostics)",
+  "search_terms": [
+    "WATS3D",
+    "WATS 3D"
+  ],
+  "pubmed_title_match": 1.0,
+  "pubmed": {
+    "pmid": "28757316",
+    "title": "Increased detection of Barrett's esophagus-associated neoplasia using wide-area trans-epithelial sampling: a multicenter, prospective, randomized trial.",
+    "journal": "Gastrointestinal endoscopy",
+    "abstract": "BACKGROUND AND AIMS: Wide-area transepithelial sampling (WATS) with computer-assisted 3-dimensional analysis is a sampling technique that combines abrasive brushing of the Barrett's esophagus (BE) mucosa followed by neural network analysis to highlight abnormal-appearing cells. METHODS: We performed a randomized trial of referred BE patients undergoing surveillance at 16 medical centers. Subjects received either biopsy sampling followed by WATS or WATS followed by biopsy sampling. The primary outcome was rate of detection of high-grade dysplasia/esophageal adenocarcinoma (HGD/EAC) using WATS in conjunction with biopsy sampling compared with biopsy sampling alone using standard histopathologic criteria. Secondary aims included evaluating neoplasia detection rates based on the procedure order (WATS vs biopsy sampling first), of each procedure separately, and the additional time required for WATS. RESULTS: One hundred sixty patients (mean age, 63.4 years; 76% men; 95% white) completed the trial. The median circumferential and maximal BE extents were 1.0 cm (interquartile range: .0-5.0) and 4.0 cm (interquartile range, 2.0-8.0), respectively. The diagnostic yield for biopsy sampling alone was as follows: HGD/EAC, 7 (4.4%); low-grade dysplasia (LGD), 28 (17.5%); nondysplastic BE (NDBE), 106 (66.25%); and no BE, 19 (11.9%). The addition of WATS to biopsy sampling yielded an additional 23 cases of HGD/EAC (absolute increase, 14.4%; 95% confidence interval, 7.5%-21.2%). Among these 23 patients, 11 were classified by biopsy sampling as NDBE and 12 as LGD/indefinite for dysplasia (IND); 14 received biopsy sampling first and 9 WATS first (not significant) and most (n = 21; 91.7%) had a prior dysplasia history. WATS added an average of 4.5 minutes to the procedure. CONCLUSION: Results of this multicenter, prospective, randomized trial demonstrate that the use of WATS in a referral BE population increases the detection of HGD/EAC. (Clinical trial registration number: NCT03008980.).",
+    "article_date_electronic": "2017-07-27",
+    "journal_issue_date": "2018-02",
+    "history": {
+      "received": "2017-05-12",
+      "accepted": "2017-07-18",
+      "pubmed": "2017-08-02",
+      "entrez": "2017-08-01"
+    },
+    "doi": "10.1016/j.gie.2017.07.039",
+    "pmcid": null,
+    "databank_ids": [
+      "NCT03008980"
+    ],
+    "crossref_online": null
+  },
+  "fulltext_note": "no PMCID",
+  "fulltext_snippets": [],
+  "registries": [
+    {
+      "nct": "NCT03008980",
+      "brief_title": "WATS3D for the Detection of Esophageal Dysplasia",
+      "first_submitted": "2016-12-23",
+      "first_posted": "2017-01-04",
+      "start": "2014-05",
+      "start_type": "ACTUAL",
+      "primary_completion": "2015-01",
+      "primary_completion_type": "ACTUAL",
+      "completion": "2018-12",
+      "completion_type": "ACTUAL",
+      "overall_status": "COMPLETED",
+      "study_type": "OBSERVATIONAL",
+      "allocation": null,
+      "intervention_model": null,
+      "sponsor": "CDx Diagnostics",
+      "interventions": [
+        "Diagnostic Test"
+      ],
+      "description_snippets": [
+        "Patients will be recruited from participating institutions prior to planned routine care EGD with WATS3D brush samples and forceps biopsies."
+      ],
+      "role": "listed for this paper"
+    }
+  ],
+  "followon_registry_candidates": [
+    {
+      "nct": "NCT02988934",
+      "title": "The WATS3D (Wide Area Transepithelial Sample Biopsy With 3-Dimensional Computer-Assisted Analysis) U.S. Registry",
+      "start": "2016-04",
+      "start_type": null,
+      "status": "TERMINATED",
+      "sponsor": "CDx Diagnostics"
+    },
+    {
+      "nct": "NCT03015389",
+      "title": "Wide Area Transepithelial Sample Esophageal Biopsy Combined With Computer Assisted 3-Dimensional Tissue Analysis (WATS3D) For the Detection of High Grade Esophageal Dysplasia and Adenocarcinoma",
+      "start": "2017-09-27",
+      "start_type": "ACTUAL",
+      "status": "COMPLETED",
+      "sponsor": "CDx Diagnostics"
+    },
+    {
+      "nct": "NCT04312633",
+      "title": "Clinical Utility of WATS3D: A 5-Year Prospective Study",
+      "start": "2020-04-01",
+      "start_type": "ACTUAL",
+      "status": "RECRUITING",
+      "sponsor": "CDx Diagnostics"
+    },
+    {
+      "nct": "NCT05056051",
+      "title": "Wide-Area Transepithelial Sampling in Endoscopic Eradication Therapy for Barrett's Esophagus",
+      "start": "2020-10-01",
+      "start_type": "ACTUAL",
+      "status": "UNKNOWN",
+      "sponsor": "Northwestern University"
+    },
+    {
+      "nct": "NCT05530343",
+      "title": "Seattle Biopsy Protocol Versus Wide-Area Transepithelial Sampling in Patients With Barrett's Esophagus Undergoing Surveillance",
+      "start": "2022-10-03",
+      "start_type": "ACTUAL",
+      "status": "RECRUITING",
+      "sponsor": "University of Colorado, Denver"
+    },
+    {
+      "nct": "NCT05642338",
+      "title": "A Multicenter Prospective Cohort Study Comparing Random Biopsies Versus Wide-Area Transepithelial Brush-Sampling (WATS) for Surveillance of Barrett's Esophagus, the WATS-EURO2 Study",
+      "start": "2022-11-01",
+      "start_type": "ACTUAL",
+      "status": "RECRUITING",
+      "sponsor": "Academisch Medisch Centrum - Universiteit van Amsterdam (AMC-UvA)"
+    },
+    {
+      "nct": "NCT05753748",
+      "title": "Surveillance vs. Endoscopic Therapy for Barrett's Esophagus With Low-grade Dysplasia",
+      "start": "2023-01-24",
+      "start_type": "ACTUAL",
+      "status": "RECRUITING",
+      "sponsor": "University of Colorado, Denver"
+    }
+  ],
+  "fda_510k_candidates": [],
+  "later_paper_candidates": [
+    {
+      "pmid": "27421285",
+      "pmcid": "PMC4969631",
+      "title": "MRI T1ρ and T2 mapping for the assessment of articular cartilage changes in patients with medial knee osteoarthritis after hemicallotasis osteotomy.",
+      "first_publication_date": "2016-07-01",
+      "abstract_start": " Objectives The purpose of this study was to clarify the appearance of the reparative tissue on the articular surface and to analyse the properties of the reparative tissue after hemicallotasis osteotomy (HCO) using MRI T1ρ and T2 mapping. Methods Coronal T1ρ and T2 mapping and three-dimensional gradient-echo images were obtained from 20 subjects with medial knee osteoarthritis. We set the regions of interest (ROIs) "
+    },
+    {
+      "pmid": "29881608",
+      "pmcid": "PMC5987273",
+      "title": "Increased detection of Barrett's esophagus and esophageal dysplasia with adjunctive use of wide-area transepithelial sample with three-dimensional computer-assisted analysis (WATS).",
+      "first_publication_date": "2017-11-28",
+      "abstract_start": " Background Barrett's esophagus (BE) and esophageal dysplasia (ED) are frequently missed during screening and surveillance esophagoscopy because of sampling error associated with four-quadrant random forceps biopsy (FB). Aim The aim of this article is to determine if wide-area transepithelial sampling with three-dimensional computer-assisted analysis (WATS) used adjunctively with FB can increase the detection of BE a"
+    },
+    {
+      "pmid": "30178283",
+      "pmcid": "PMC6541486",
+      "title": "A Survey of Expert Practice and Attitudes Regarding Advanced Imaging Modalities in Surveillance of Barrett's Esophagus.",
+      "first_publication_date": "2018-09-03",
+      "abstract_start": " Background Published guidelines do not address what the minimum incremental diagnostic yield (IDY) for detection of dysplasia/cancer is required over the standard Seattle protocol for an advanced imaging modality (AIM) to be implemented in routine surveillance of Barrett's esophagus (BE) patients. We aimed to report expert practice patterns and attitudes, specifically addressing the minimum IDY in the use of AIMs in"
+    },
+    {
+      "pmid": "30937155",
+      "pmcid": "PMC6435879",
+      "title": "Barrett's esophagus: novel strategies for screening and surveillance.",
+      "first_publication_date": "2019-03-26",
+      "abstract_start": "Barrett's esophagus is the precursor lesion for esophageal adenocarcinoma. Screening and surveillance of Barrett's esophagus are undertaken with the goal of earlier detection and lowering the mortality from esophageal adenocarcinoma. The widely used technique is standard esophagogastroduodenoscopy with biopsies per the Seattle protocol for screening and surveillance of Barrett's esophagus. Surveillance intervals vary"
+    },
+    {
+      "pmid": "31114132",
+      "pmcid": "PMC6506582",
+      "title": "Evolving screening and surveillance techniques for Barrett's esophagus.",
+      "first_publication_date": "2019-05-01",
+      "abstract_start": "Barrett's esophagus (BE) is a change in the esophageal lining and is known to be the major precursor lesion for most cases of esophageal adenocarcinoma (EAC). Despite an understanding of its association with BE for many years and the falling incidence rates of squamous cell carcinoma of the esophagus, the incidence for EAC continues to rise exponentially. In association with this rising incidence, if the delay in dia"
+    },
+    {
+      "pmid": "31833863",
+      "pmcid": "PMC6970552",
+      "title": "Adjunctive Yield of Wide-Area Transepithelial Sampling for Dysplasia Detection After Advanced Imaging and Random Biopsies in Barrett's Esophagus.",
+      "first_publication_date": "2019-12-01",
+      "abstract_start": " Introduction Little is known about the additive yield of wide-area transepithelial sampling with computer-assisted three-dimensional analysis (WATS-3D) after a thorough examination with advanced imaging. The aim was to evaluate the adjunctive yield of WATS-3D after advanced imaging. Methods This is an observational cohort study from January 2017 to December 2018 for consecutive patients who underwent an examination "
+    },
+    {
+      "pmid": "31930136",
+      "pmcid": "PMC6942759",
+      "title": "Clinical Results and MRI Evaluation of Patellar Osteochondral Fracture Fixation following Patellar Dislocation.",
+      "first_publication_date": "2019-12-17",
+      "abstract_start": " Aim The aim of the study was to analyze the clinical results and MRI scans after transpatellar osteochondral fracture fixation following patellar dislocation. Methods Our study group comprised 17 patients with patellar dislocation followed by osteochondral fracture of the articular surface of the patella. All patients underwent surgery where the fractured osteochondral fragments of the patella were attached using th"
+    },
+    {
+      "pmid": null,
+      "pmcid": "PMC7569358",
+      "title": "Highlights der Digestive Disease Week: gastrointestinale Endoskopie",
+      "first_publication_date": "2020-01-01",
+      "abstract_start": ""
+    },
+    {
+      "pmid": "32162125",
+      "pmcid": null,
+      "title": "SAGES TAVAC safety and efficacy analysis WATS&lt;sup&gt;3D&lt;/sup&gt; (CDx Diagnostics, Suffern, NY).",
+      "first_publication_date": "2020-03-11",
+      "abstract_start": " Background Wide-area transepithelial sampling of the esophagus with computer-assisted three-dimensional analysis (WATS3D, CDx Diagnostics, Suffern, NY) is an adjunctive technique to random biopsies for early detection of Barrett's esophagus. The aim of the SAGES Technology and Value Assessment Committee aims is to evaluate the efficacy, value, and safety of WATS3D. Methods Clinical studies involving WATS3D were iden"
+    },
+    {
+      "pmid": "31909783",
+      "pmcid": "PMC7150654",
+      "title": "Liquid nitrogen spray cryotherapy-based multimodal endoscopic management of dysplastic Barrett's esophagus and early esophageal neoplasia: retrospective review and long-term follow-up at an academic tertiary care referral center.",
+      "first_publication_date": "2020-04-01",
+      "abstract_start": " Background Endoscopic eradication therapy of dysplastic Barrett's esophagus (BE) and early esophageal neoplasia has emerged as an effective treatment option. Data for the role of spray cryotherapy (SCT) in this setting is relatively limited. Objective To evaluate the safety and long-term outcomes of SCT-based multimodal therapy in the management of dysplastic BE and early esophageal neoplasia. Design Single-center, "
+    },
+    {
+      "pmid": "32460165",
+      "pmcid": "PMC7251385",
+      "title": "Aneuploidy in targeted endoscopic biopsies outperforms other tissue biomarkers in the prediction of histologic progression of Barrett's oesophagus: A multi-centre prospective cohort study.",
+      "first_publication_date": "2020-05-24",
+      "abstract_start": " Background The cancer risk in Barrett's oesophagus (BO) is difficult to estimate. Histologic dysplasia has strong predictive power, but can be missed by random biopsies. Other clinical parameters have limited utility for risk stratification. We aimed to assess whether a molecular biomarker panel on targeted biopsies can predict neoplastic progression of BO. Methods 203 patients with BO were tested at index endoscopy"
+    },
+    {
+      "pmid": "32487852",
+      "pmcid": "PMC9275014",
+      "title": "Endoscopic eradication therapy for Barrett's oesophagus: state of the art.",
+      "first_publication_date": "2020-07-01",
+      "abstract_start": " Purpose of review Barrett's oesophagus is the only identifiable precursor lesion to oesophageal adenocarcinoma. The stepwise progression of Barrett's oesophagus to dysplasia and invasive carcinoma provides the opportunity to intervene and reduce the morbidity and mortality associated with this lethal cancer. Several studies have demonstrated the efficacy and safety of endoscopic eradication therapy (EET) for the man"
+    }
+  ]
+}

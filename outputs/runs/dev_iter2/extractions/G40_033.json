@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "u",
+      "date": null,
+      "source": "registry NCT03015454",
+      "basis": "tool developed/validated before this study; no date stated",
+      "quote": "A sepsis early warning predictive algorithm, InSight, has been developed and validated on a large, diverse patient cohort."
+    },
+    "review": {
+      "status": "u",
+      "date": null,
+      "source": "full text [Enrolment and study design]/[Ethics approval]",
+      "basis": "UCSF IRB approval mentioned, but undated",
+      "quote": "This study was approved by the UCSF Institutional Review Board with a waiver of informed consent for all patients.",
+      "outcome": "approved"
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2016-12",
+      "source": "full text [Methods]",
+      "basis": "trial period began",
+      "quote": "From December 2016 to February 2017, we conducted a randomised clinical trial"
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2017-02",
+      "source": "full text [Methods]",
+      "basis": "trial period ended",
+      "quote": "From December 2016 to February 2017, we conducted a randomised clinical trial"
+    },
+    "reassess": {
+      "status": "D",
+      "date": "2017-07-01",
+      "source": "registry candidate NCT03235193",
+      "basis": "follow-on Dascena sepsis-algorithm study started after this evaluation ended",
+      "quote": "Predictive algoRithm for EValuation and Intervention in SEpsis | start 2017-07-01 (ACTUAL) | COMPLETED | Dascena",
+      "kind": "continue",
+      "scope": "product/vendor"
+    },
+    "design_tier": "RCT",
+    "extensions": [],
+    "notes": "Reassess is based on the follow-on Dascena sepsis-algorithm registry record; the bundle does not explicitly name InSight in that record, so the same-tool link is inferred from the sponsor/topic context."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 5505,
+    "output_tokens": 2982
+  }
+}

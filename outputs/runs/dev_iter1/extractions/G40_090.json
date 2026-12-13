@@ -1,0 +1,50 @@
+{
+  "extraction": {
+    "develop_validate": {
+      "status": "-",
+      "date": null,
+      "source": "PubMed abstract; registry NCT03976297",
+      "basis": "no model build/validation date stated in the bundle",
+      "quote": ""
+    },
+    "review": {
+      "status": "-",
+      "date": null,
+      "source": "PubMed abstract; registry NCT03976297",
+      "basis": "no IRB/ethics approval, exemption, or FDA decision for this study/tool in the bundle",
+      "quote": "",
+      "outcome": null
+    },
+    "deploy_start": {
+      "status": "D",
+      "date": "2019-08-19",
+      "source": "PubMed abstract; registry NCT03976297",
+      "basis": "study period start / registry actual start",
+      "quote": "between August 19, 2019, and November 17, 2020"
+    },
+    "evaluation_end": {
+      "status": "D",
+      "date": "2020-11-17",
+      "source": "PubMed abstract",
+      "basis": "study period end",
+      "quote": "between August 19, 2019, and November 17, 2020"
+    },
+    "reassess": {
+      "status": "-",
+      "date": null,
+      "source": "Later papers; follow-on registry candidates",
+      "basis": "no dated public record in the bundle showing this tool was revised, continued, or retired after the evaluation ended",
+      "quote": "",
+      "kind": null,
+      "scope": null
+    },
+    "design_tier": "stepped-wedge",
+    "extensions": [],
+    "notes": "The trial is described as a pragmatic, cluster-randomized, stepped-wedge clinical trial; stepped-wedge was selected as the more specific design tier. The bundle does not state when the model itself was developed or validated, nor any IRB/FDA decision date for this study."
+  },
+  "usage": {
+    "model_served": "gpt-5.4-mini-2026-03-17",
+    "input_tokens": 2874,
+    "output_tokens": 1502
+  }
+}

@@ -1,0 +1,176 @@
+[
+  {
+    "paper_id": "G40_001",
+    "title": "Patient-Centered Pain Care Using Artificial Intelligence and Mobile Health Tools: A Random",
+    "tool": "AI-CBT-CP (reinforcement-learning IVR CBT personalization engine)",
+    "registry": "NCT02464449"
+  },
+  {
+    "paper_id": "G40_004",
+    "title": "Stepped-wedge randomised trial to evaluate population health intervention designed to incr",
+    "tool": "EHR machine-learning AF identification algorithm (Wang et al.) + pharmacist outreach",
+    "registry": "NCT02734875"
+  },
+  {
+    "paper_id": "G40_007",
+    "title": "Artificial intelligence-assisted clinical decision support for childhood asthma management",
+    "tool": "Asthma-Guidance and Prediction System (A-GPS)",
+    "registry": "NCT02865967"
+  },
+  {
+    "paper_id": "G40_008",
+    "title": "Artificial intelligence application versus physical therapist for squat evaluation: a rand",
+    "tool": "Kaia Health app (computer-vision motion coach)",
+    "registry": "NCT04624594"
+  },
+  {
+    "paper_id": "G40_011",
+    "title": "Artificial Intelligence Algorithm Improves Radiologist Performance in Skeletal Age Assessm",
+    "tool": "Deep-learning bone age model (2017 RSNA Pediatric Bone Age Challenge winner)",
+    "registry": "NCT03530098"
+  },
+  {
+    "paper_id": "G40_012",
+    "title": "Effect of Integrating Machine Learning Mortality Estimates With Behavioral Nudges to Clini",
+    "tool": "Penn 180-day mortality ML algorithm + behavioral nudges",
+    "registry": "NCT03984773;NCT04867850 (follow-on trial)"
+  },
+  {
+    "paper_id": "G40_016",
+    "title": "Behavioral Nudges as Patient Decision Support for Medication Adherence: The ENCOURAGE Rand",
+    "tool": "CareCentra personalized nudge platform (ML-driven)",
+    "registry": "NCT02490423"
+  },
+  {
+    "paper_id": "G40_019",
+    "title": "Computer-Aided Detection Improves Adenomas per Colonoscopy for Screening and Surveillance",
+    "tool": "SKOUT (Iterative Scopes/Iterative Health)",
+    "registry": "NCT04754347"
+  },
+  {
+    "paper_id": "G40_020",
+    "title": "Impact of Artificial Intelligence on Miss Rate of Colorectal Neoplasia",
+    "tool": "GI Genius (CB-17-08 CADe, Cosmo AI/Medtronic)",
+    "registry": "NCT03954548"
+  },
+  {
+    "paper_id": "G40_022",
+    "title": "Incidental Coronary Artery Calcium: Opportunistic Screening of Previous Nongated Chest Com",
+    "tool": "Stanford deep-learning CAC algorithm (later Bunkerhill iCAC)",
+    "registry": "NCT04789278;NCT05394181;NCT05588895"
+  },
+  {
+    "paper_id": "G40_024",
+    "title": "System for High-Intensity Evaluation During Radiation Therapy (SHIELD-RT): A Prospective R",
+    "tool": "SHIELD-RT ML acute-care risk model (Duke)",
+    "registry": "NCT04277650"
+  },
+  {
+    "paper_id": "G40_025",
+    "title": "Predicting optimal CPAP by neural network reduces titration failure: a randomized study",
+    "tool": "Artificial neural network CPAP pressure predictor (academic)",
+    "registry": null
+  },
+  {
+    "paper_id": "G40_026",
+    "title": "Effect of Wearable Digital Intervention for Improving Socialization in Children With Autis",
+    "tool": "Superpower Glass (Google Glass emotion-recognition app)",
+    "registry": "NCT03569176"
+  },
+  {
+    "paper_id": "G40_031",
+    "title": "Impact of Artificial Intelligence Assistance on Chest CT Interpretation Times: A Prospecti",
+    "tool": "AI-Rad Companion (Siemens Healthineers) - identified via secondary web summary, not abstract",
+    "registry": null
+  },
+  {
+    "paper_id": "G40_033",
+    "title": "Effect of a machine learning-based severe sepsis prediction algorithm on patient survival",
+    "tool": "InSight (Dascena) via Epic APeX",
+    "registry": "NCT03015454"
+  },
+  {
+    "paper_id": "G40_046",
+    "title": "Long-term Effect of Machine Learning-Triggered Behavioral Nudges on Serious Illness Conver",
+    "tool": "Penn Medicine gradient-boosted 180-day mortality ML algorithm + behavioral nudges",
+    "registry": "NCT03984773"
+  },
+  {
+    "paper_id": "G40_049",
+    "title": "Evaluation of Computer-Aided Detection During Colonoscopy in the Community (AI-SEE): A Mul",
+    "tool": "EndoVigilant",
+    "registry": "NCT04555135"
+  },
+  {
+    "paper_id": "G40_051",
+    "title": "Artificial intelligence-enabled electrocardiograms for identification of patients with low",
+    "tool": "Mayo AI-ECG low EF algorithm (later Anumana ECG-AI LEF)",
+    "registry": "NCT04000087"
+  },
+  {
+    "paper_id": "G40_053",
+    "title": "Deep Learning Computer-aided Polyp Detection Reduces Adenoma Miss Rate: A United States Mu",
+    "tool": "EndoScreener (Shanghai Wision AI)",
+    "registry": "NCT03925337"
+  },
+  {
+    "paper_id": "G40_058",
+    "title": "Blinded, randomized trial of sonographer versus AI cardiac function assessment",
+    "tool": "EchoNet-Dynamic (AI LVEF)",
+    "registry": "NCT05140642"
+  },
+  {
+    "paper_id": "G40_064",
+    "title": "Automated Large Vessel Occlusion Detection Software and Thrombectomy Treatment Times: A Cl",
+    "tool": "Viz LVO (Viz.ai)",
+    "registry": "NCT05838456"
+  },
+  {
+    "paper_id": "G40_067",
+    "title": "Speedometer for withdrawal time monitoring during colonoscopy: a clinical implementation t",
+    "tool": "Speedometer (AI-aided withdrawal speed monitor)",
+    "registry": "NCT04710251"
+  },
+  {
+    "paper_id": "G40_070",
+    "title": "Using Wearables and Machine Learning to Enable Personalized Lifestyle Recommendations to I",
+    "tool": "Personalized BP model + recommendation system (UCSD)",
+    "registry": null
+  },
+  {
+    "paper_id": "G40_073",
+    "title": "Randomized controlled trial of OnTrack, a just-in-time adaptive intervention designed to e",
+    "tool": "OnTrack (smartphone JITAI, ML lapse prediction)",
+    "registry": null
+  },
+  {
+    "paper_id": "G40_076",
+    "title": "Randomized controlled trial of an online machine learning-driven risk assessment and inter",
+    "tool": "Koko ML crisis classifiers + automated Barrier Reduction Intervention (BRI)",
+    "registry": "NCT03633825"
+  },
+  {
+    "paper_id": "G40_086",
+    "title": "Impact of a Collective Intelligence Tailored Messaging System on Smoking Cessation: The Pe",
+    "tool": "PERSPeCT (Patient Experience Recommender System for Persuasive Communication Tailoring)",
+    "registry": "NCT02200432"
+  },
+  {
+    "paper_id": "G40_090",
+    "title": "Effect of an Artificial Intelligence Decision Support Tool on Palliative Care Referral in",
+    "tool": "Mayo Clinic palliative care need prediction model (ML web service)",
+    "registry": "NCT03976297"
+  },
+  {
+    "paper_id": "G40_096",
+    "title": "Effect of a Predictive Model on Planned Surgical Duration Accuracy, Patient Wait Time, and",
+    "tool": "MSK machine-learning surgical case duration model (in-house)",
+    "registry": "NCT03471377"
+  },
+  {
+    "paper_id": "G40_101",
+    "title": "Increased detection of Barrett's esophagus-associated neoplasia using wide-area trans-epit",
+    "tool": "WATS3D (CDx Diagnostics)",
+    "registry": "NCT03008980"
+  }
+]
