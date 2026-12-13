@@ -1,7 +1,7 @@
 """Phase 4 observability, Phase 5 (sufficiency) and Phase 6 (validity) on the adjudicated reference.
 
 Run after unsealing:  python3 analysis/phase5_6.py
-Reads: data/reference/dev_*.csv, ../verification/adjudication/sealed/heldout_*_SEALED.csv,
+Reads: data/reference/dev_*.csv, ../verification/adjudication/amended/heldout_*_AMENDED.csv,
        ../verification/adjudication/adjudicated_reference.xlsx is NOT needed (CSV only, stdlib).
 Writes: outputs/analysis/*.csv, outputs/analysis/summary.json, outputs/reference_log/event_log.sqlite
 """
@@ -20,7 +20,8 @@ sys.path.insert(0, str(ROOT))
 from src.dates import parse_date  # noqa: E402
 from src.indicators import run_all  # noqa: E402
 
-SEALED = ROOT.parent / "verification" / "adjudication" / "sealed"
+# Held-out reference: the sealed files with the three post-unsealing amendments (docs/amendments.md, 2026-12-13).
+SEALED = ROOT.parent / "verification" / "adjudication" / "amended"
 OUT = ROOT / "outputs" / "analysis"
 OUT.mkdir(parents=True, exist_ok=True)
 STEPS = {"obs_develop_validate": "develop_validate", "obs_approve": "review", "obs_deploy_or_start": "deploy_start",
@@ -32,8 +33,8 @@ def rcsv(p):
     return list(csv.DictReader(open(p, encoding="utf-8")))
 
 
-ref = rcsv(ROOT / "data/reference/dev_reference.csv") + rcsv(SEALED / "heldout_reference_SEALED.csv")
-der = rcsv(ROOT / "data/reference/dev_derived_indicators.csv") + rcsv(SEALED / "heldout_derived_indicators_SEALED.csv")
+ref = rcsv(ROOT / "data/reference/dev_reference.csv") + rcsv(SEALED / "heldout_reference_AMENDED.csv")
+der = rcsv(ROOT / "data/reference/dev_derived_indicators.csv") + rcsv(SEALED / "heldout_derived_indicators_AMENDED.csv")
 R = {(r["paper_id"], r["step"]): r for r in ref}
 DER = {r["paper_id"]: r for r in der}
 PIDS = sorted({r["paper_id"] for r in ref})

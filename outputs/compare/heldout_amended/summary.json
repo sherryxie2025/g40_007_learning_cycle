@@ -1,0 +1,164 @@
+{
+  "locked_run1": {
+    "event_recall": 0.865,
+    "recall_n": 104,
+    "recall_by_event_type": {
+      "develop_validate": "19/19",
+      "review": "6/17",
+      "deploy_start": "19/19",
+      "evaluation_end": "19/19",
+      "disseminate": "19/19",
+      "reassess": "8/11"
+    },
+    "status_agreement": 0.833,
+    "status_kappa": 0.711,
+    "dates_both_D": 62,
+    "dates_within_30d": 0.952,
+    "intervals": {
+      "T1": {
+        "reference_computable": 1,
+        "pipeline_computable_too": 0,
+        "within_30d": 0
+      },
+      "T2": {
+        "reference_computable": 18,
+        "pipeline_computable_too": 18,
+        "within_30d": 18
+      },
+      "T3": {
+        "reference_computable": 18,
+        "pipeline_computable_too": 18,
+        "within_30d": 17
+      },
+      "T4": {
+        "reference_computable": 17,
+        "pipeline_computable_too": 17,
+        "within_30d": 17
+      }
+    },
+    "interval_cycles_within_30d": "52/54",
+    "interval_share_within_30d": 0.963,
+    "C1_S1_agreement": "30/38",
+    "direction_of_disagreement": {
+      "reference found, pipeline '-'": 14,
+      "pipeline dated, reference undated": 2,
+      "reference dated, pipeline undated": 2,
+      "pipeline found, reference '-'": 1
+    }
+  },
+  "locked_run2": {
+    "event_recall": 0.865,
+    "recall_n": 104,
+    "recall_by_event_type": {
+      "develop_validate": "19/19",
+      "review": "6/17",
+      "deploy_start": "19/19",
+      "evaluation_end": "19/19",
+      "disseminate": "19/19",
+      "reassess": "8/11"
+    },
+    "status_agreement": 0.833,
+    "status_kappa": 0.712,
+    "dates_both_D": 62,
+    "dates_within_30d": 0.952,
+    "intervals": {
+      "T1": {
+        "reference_computable": 1,
+        "pipeline_computable_too": 0,
+        "within_30d": 0
+      },
+      "T2": {
+        "reference_computable": 18,
+        "pipeline_computable_too": 18,
+        "within_30d": 18
+      },
+      "T3": {
+        "reference_computable": 18,
+        "pipeline_computable_too": 18,
+        "within_30d": 17
+      },
+      "T4": {
+        "reference_computable": 17,
+        "pipeline_computable_too": 17,
+        "within_30d": 17
+      }
+    },
+    "interval_cycles_within_30d": "52/54",
+    "interval_share_within_30d": 0.963,
+    "C1_S1_agreement": "30/38",
+    "direction_of_disagreement": {
+      "reference found, pipeline '-'": 14,
+      "reference dated, pipeline undated": 3,
+      "pipeline dated, reference undated": 1,
+      "pipeline found, reference '-'": 1
+    }
+  },
+  "locked_run3": {
+    "event_recall": 0.865,
+    "recall_n": 104,
+    "recall_by_event_type": {
+      "develop_validate": "19/19",
+      "review": "6/17",
+      "deploy_start": "19/19",
+      "evaluation_end": "19/19",
+      "disseminate": "19/19",
+      "reassess": "8/11"
+    },
+    "status_agreement": 0.825,
+    "status_kappa": 0.697,
+    "dates_both_D": 61,
+    "dates_within_30d": 0.951,
+    "intervals": {
+      "T1": {
+        "reference_computable": 1,
+        "pipeline_computable_too": 0,
+        "within_30d": 0
+      },
+      "T2": {
+        "reference_computable": 18,
+        "pipeline_computable_too": 18,
+        "within_30d": 18
+      },
+      "T3": {
+        "reference_computable": 18,
+        "pipeline_computable_too": 18,
+        "within_30d": 17
+      },
+      "T4": {
+        "reference_computable": 17,
+        "pipeline_computable_too": 17,
+        "within_30d": 17
+      }
+    },
+    "interval_cycles_within_30d": "52/54",
+    "interval_share_within_30d": 0.963,
+    "C1_S1_agreement": "30/38",
+    "direction_of_disagreement": {
+      "reference found, pipeline '-'": 14,
+      "pipeline dated, reference undated": 2,
+      "reference dated, pipeline undated": 3,
+      "pipeline found, reference '-'": 1
+    }
+  },
+  "run_to_run": {
+    "runs": [
+      "outputs/runs/locked_run1",
+      "outputs/runs/locked_run2",
+      "outputs/runs/locked_run3"
+    ],
+    "fleiss_kappa_status": 0.974,
+    "pairwise_cohen_kappa_status": [
+      0.971,
+      0.98,
+      0.971
+    ],
+    "status_all_runs_identical": "170/174",
+    "date_pairs_within_30d": "283/290",
+    "date_share_within_30d": 0.976,
+    "interval_pairs_within_30d": "234/234",
+    "human_baseline": {
+      "kappa_status": 0.7,
+      "dates_within_30d": 0.872
+    }
+  }
+}

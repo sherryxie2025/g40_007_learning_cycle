@@ -11,12 +11,12 @@
     },
     {
       "event": "review",
-      "present_D_or_u": 26,
-      "dated_D": 7,
-      "no_evidence": 3,
+      "present_D_or_u": 25,
+      "dated_D": 4,
+      "no_evidence": 4,
       "n": 29,
-      "share_present": 0.897,
-      "share_dated": 0.241
+      "share_present": 0.862,
+      "share_dated": 0.138
     },
     {
       "event": "deploy_start",
@@ -100,7 +100,7 @@
     }
   ],
   "representation": {
-    "reference_events_present": 159,
+    "reference_events_present": 158,
     "extension_queue_items_manual": 6,
     "extension_queue_items_pipeline_runs": {
       "1": 1,

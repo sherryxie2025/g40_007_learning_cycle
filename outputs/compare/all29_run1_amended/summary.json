@@ -1,0 +1,49 @@
+{
+  "locked_run1": {
+    "event_recall": 0.873,
+    "recall_n": 158,
+    "recall_by_event_type": {
+      "develop_validate": "29/29",
+      "review": "10/25",
+      "deploy_start": "29/29",
+      "evaluation_end": "29/29",
+      "disseminate": "29/29",
+      "reassess": "12/17"
+    },
+    "status_agreement": 0.828,
+    "status_kappa": 0.704,
+    "dates_both_D": 91,
+    "dates_within_30d": 0.956,
+    "intervals": {
+      "T1": {
+        "reference_computable": 2,
+        "pipeline_computable_too": 1,
+        "within_30d": 1
+      },
+      "T2": {
+        "reference_computable": 26,
+        "pipeline_computable_too": 26,
+        "within_30d": 25
+      },
+      "T3": {
+        "reference_computable": 26,
+        "pipeline_computable_too": 26,
+        "within_30d": 25
+      },
+      "T4": {
+        "reference_computable": 25,
+        "pipeline_computable_too": 25,
+        "within_30d": 25
+      }
+    },
+    "interval_cycles_within_30d": "76/79",
+    "interval_share_within_30d": 0.962,
+    "C1_S1_agreement": "44/58",
+    "direction_of_disagreement": {
+      "reference found, pipeline '-'": 20,
+      "pipeline dated, reference undated": 5,
+      "reference dated, pipeline undated": 3,
+      "pipeline found, reference '-'": 2
+    }
+  }
+}
